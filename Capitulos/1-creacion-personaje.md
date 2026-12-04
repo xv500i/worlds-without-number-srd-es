@@ -377,7 +377,7 @@ Chosen targets who hear y understand must make a Mental save or perform that act
 Devil's Bargain: As a Acción Principal, consecrate a deal you've made with an uncoerced person.
 If they violate the deal or its spirit, you know instantly y may inflict 1d6 damage per level on them if desired.
 
-Dire Pact: Foes suffer a penalty equal to your Magic habilidad on all saves versus your Accursed artes.
+Dire Pact: Adversarios suffer a penalty equal to your Magic habilidad on all saves versus your Accursed artes.
 If they succeed, however, you gain one Estrés Corporal.
 
 Lying Face: Commit Effort as a Acción Principal; while it remains Committed, you can disguise yourself as any humanoid of the same general size, including clothing, scent, y voice.
@@ -517,7 +517,7 @@ This art can be used only once per ronda.
 
 Evoke Emotion: Commit Effort for the día as a Acción Principal while performing.
 You evoke a desired emotion in listeners, whether intelligent or animal, granting a +1 bonus to relevant social pruebas de habilidad for the escena for you y your allies.
-If desired, you can force a new Reaction Roll, taking it if it's more favorable than the original.
+If desired, you can force a new Reacción Roll, taking it if it's more favorable than the original.
 This art does not work in combate y can be used only once per escena.
 
 Inspire Dread: Commit Effort for the día as an Instantánea action when your enemies are forced to make a Moral check.
@@ -3217,7 +3217,7 @@ As with any power, the group should be willing to reconsider the gift if it turn
 You have a striking ability to charm y pacify people y creatures you've just met.
 Once they get to know you, however, their opinions are more likely to be based on experience; this Foco works only once on a target.
 
-Level 1: Reaction rolls made by those the party meets are given a +1 bonus so long as you are present, whether or not you do the talking.
+Level 1: Reacción rolls made by those the party meets are given a +1 bonus so long as you are present, whether or not you do the talking.
 Even hostile encountered beings will usually give the party a ronda to parley before attacking unless they're in ambush or have a clear reason for immediate violence.
 
 Level 2: Once per game session, when a reaction roll is made, cause the subject to be as friendly y helpful to you y your party as it's plausibly possible for them to be.
@@ -3331,7 +3331,7 @@ Obtaining native fluency is at the GM's discretion.
 You can either pick a starting equipo package provided by your GM, or roll 3d6 x 10 to find out your starting piezas de plata to spend on gear or keep in your pocket.
 The starting packages will generally give you more equipo than the random roll would, but items can be swapped at the GM's discretion.
 
-### Record Arma y Armadura Statistics
+### Record Arma y Armadura Estadísticas
 
 Now that you know what kind of weaponry or armor your hero has, take a moment to record the total hit bonus for your weaponry.
 This is equal to your base attack bonus plus your relevant Cortar, Disparar, or Golpear habilidad, y the relevant attribute modifier for the weapon given on the weapon table.

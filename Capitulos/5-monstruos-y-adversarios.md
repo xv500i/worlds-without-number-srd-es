@@ -63,6 +63,55 @@ Los adversarios poderosos tendrán habilidades especiales relacionadas con sus a
 Enemigos poderosos sin habilidades especiales no suelen ser un peligro para un grupo de aventureros.
 Dar múltiples acciones por ronda y una buena selección de habilidades especiales es necesario para que sean un oponente digno para un grupo de aventureros veteranos.
 
+| Normal Humans           | Dados de Golpe | CA  | Ataque | Daño   | Shock    | Movimiento | Moral | Instinto | Habilidad | Salvación |
+| ----------------------- | -------------- | --- | ------ | ------ | -------- | ---------- | ----- | -------- | --------- | --------- |
+| Humano pacífico         | 1              | 10  | +0     | Arma   | Arma     | 30'        | 7     | 5        | +1        | 15+       |
+| Milicia o ladrón        | 1              | 13a | +1     | Arma   | Arma     | 30'        | 8     | 4        | +1        | 15+       |
+| Guerrero bárbaro        | 1              | 13a | +2     | Arma+1 | Arma+1   | 30'        | 8     | 5        | +1        | 15+       |
+| Soldado veterano        | 1              | 13a | +2     | Arma+1 | Arma+1   | 30'        | 8     | 3        | +1        | 15+       |
+| Veterano habilidoso     | 2              | 15a | +3     | Arma+1 | Arma+1   | 30'        | 9     | 2        | +1        | 14+       |
+| Guardias de élite       | 3              | 18a | +4     | Arma+2 | Arma+2   | 30'        | 10    | 2        | +2        | 14+       |
+| Caballero o héroe menor | 4              | 18a | +6     | Arma+2 | Arma+2   | 30'        | 10    | 1        | +2        | 13+       |
+| Barón guerrero          | 6              | 18a | +8     | Arma+3 | Arma+3   | 30'        | 9     | 1        | +2        | 12+       |
+| Jefe de guerra bárbaro  | 8              | 16a | +10 x2 | Arma+4 | Arma+4/- | 30'        | 10    | 3        | +2        | 11+       |
+| General intrépido       | 8              | 18a | +10    | Arma+4 | Arma+4/- | 30'        | 10    | 1        | +3        | 11+       |
+| Héroe mayor             | 10             | 18a | +12 x2 | Arma+5 | Arma+5/- | 30'        | 10    | 2        | +3        | 10+       |
+| Gran rey guerrero       | 12             | 18a | +14 x2 | Arma+5 | Arma+5/- | 30'        | 10    | 1        | +3        | 9+        |
+
+| Lanzadores de hechizos | Dados de Golpe | CA  | Ataque | Daño   | Shock  | Movimiento | Moral | Instinto | Habilidad | Salvación |
+| ---------------------- | -------------- | --- | ------ | ------ | ------ | ---------- | ----- | -------- | --------- | --------- |
+| Mago iniciado          | 2              | 10  | +1     | Arma   | Arma   | 30'        | 8     | 4        | +1        | 14+       |
+| Chamán tribal          | 4              | 10  | +3     | Arma+1 | Arma+1 | 30'        | 9     | 4        | +1        | 13+       |
+| Hechicero habilidoso   | 5              | 10  | +1     | Arma   | Arma   | 30'        | 9     | 4        | +2        | 13+       |
+| Maestro mago           | 8              | 13  | +1     | Arma   | Arma   | 30'        | 9     | 3        | +2        | 11+       |
+| Archimago famoso       | 10             | 13  | +2     | Arma   | Arma   | 30'        | 9     | 2        | +3        | 10+       |
+
+Los magos suelen tener artes y hechizos según la tradición de mago del nivel igual a sus dados de golpe y un esfuerzo igual a su bono de habilidad mas 2.
+
+| Animales                  | Dados de Golpe | CA  | Ataque | Daño | Shock | Movimiento | Moral | Instinto | Habilidad | Salvación |
+| ------------------------- | -------------- | --- | ------ | ---- | ----- | ---------- | ----- | -------- | --------- | --------- |
+| Depredador pequeño        | 1              | 12  | +2     | 1d4  | 1/13  | 40'        | 7     | 6        | +1        | 15+       |
+| Gran depredador solitario | 5              | 13  | +6     | 1d8  | 2/13  | 30'        | 8     | 6        | +1        | 13+       |
+| Depredador ápex           | 6              | 13  | +6 x2  | 1d8  | 2/13  | 40'        | 8     | 6        | +2        | 12+       |
+| Bestia de tiro            | 2              | 11  | +2     | 1d4  | None  | 40'        | 7     | 6        | +1        | 14+       |
+| Herbívoro grande agresivo | 4              | 13  | +5     | 1d10 | 1/13  | 40'        | 9     | 6        | +1        | 13+       |
+| Elefante                  | 6              | 13  | +5     | 2d8  | None  | 40'        | 7     | 6        | +1        | 12+       |
+
+| Entidades sobrenaturales     | Dados de Golpe | CA  | Ataque | Daño   | Shock | Movimiento | Moral | Instinto | Habilidad | Salvación |
+| ---------------------------- | -------------- | --- | ------ | ------ | ----- | ---------- | ----- | -------- | --------- | --------- |
+| Autómata humano              | 2              | 13  | +2     | Arma   | Arma  | 30'        | 12    | 3        | +1        | 14+       |
+| Autómata trabajador          | 2              | 15  | +2     | 1d6    | 1/13  | 30'        | 12    | 3        | +1        | 14+       |
+| Autómata militar             | 4              | 18  | +5     | 1d10+2 | 4/15  | 30'        | 12    | 3        | +1        | 13+       |
+| Autómata de guerra           | 10             | 20  | +12 x3 | 1d12+5 | 7/-   | 40'        | 12    | 2        | +2        | 10+       |
+| Limo                         | 6              | 10  | +6 x2  | 1d8    | 1/-   | 20'        | 12    | 5        | +1        | 12+       |
+| Depredador peligroso pequeño | 1              | 14  | +1     | 1d4    | 1/13  | 30'        | 7     | 5        | +1        | 15+       |
+| Depredador peligroso grande  | 6              | 13  | +7 x2  | 2d6    | 2/15  | 40'        | 9     | 5        | +2        | 13+       |
+| Depredador gigante           | 10             | 15  | +12 x2 | 2d6+3  | 6/15  | 30'        | 10    | 4        | +1        | 10+       |
+| Depredador del infierno      | 10             | 18  | +12 x4 | 1d10+5 | 6/-   | 60'        | 11    | 4        | +3        | 10+       |
+| Enjambre de criaturas        | 4              | 10  | +6 x3  | 1d6    | 1/-   | 30'        | 10    | 5        | +1        | 13+       |
+| Bestia de guerra terrible    | 8              | 15  | +10 x2 | 2d6+4  | 7/15  | 40'        | 9     | 4        | +2        | 11+       |
+| Titán legendario             | 20             | 22  | +20 x3 | 2d10+5 | 10/-  | 40'        | 10    | 3        | +3        | 2+        |
+
 ## Tiradas de Reacción y Parlamento
 
 Las reglas no promueven que haya encuentros de combate constantemente.

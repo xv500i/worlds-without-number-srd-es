@@ -3,7 +3,7 @@
 Factions have several statistics to define their overall qualities.
 Weak or small factions tend to have low ratings even in their principal focus, while kingdoms y major institutions may have a good rating even in their less important traits, simply because they have so many resources available to them.
 
-## Faction Statistics
+## Faction Estadísticas
 
 Cunning is measured from 1 to 8 y indicates the faction's general guile, habilidad at subterfuge, y subtlety.
 Low Cunning means the faction is straightforward or unaccustomed to dealing with trickery, while high Cunning is for Machiavellian schemers y secretive organizations.
@@ -244,7 +244,7 @@ Example Fac tion Goals The difficulty of a faction goal is the number of experie
 Blood the Enemy: Inflict a number of hit points of damage on enemy faction assets or bases equal to your faction's total Force, Cunning, y Wealth ratings.
 Difficulty 2.
 
-Destroy the Foe: Destroy a rival faction.
+Destroy the Adversario: Destroy a rival faction.
 Difficulty equal to 2 plus the average of the faction's Force, Cunning, y Wealth ratings.
 
 Eliminate Target: Choose an undamaged rival Asset.

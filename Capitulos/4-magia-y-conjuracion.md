@@ -446,7 +446,7 @@ If onlookers have no reason to believe the illusion is false, they will unconsci
 The illusion will behave y act on its own in accordance with the caster's intentions for it, but it cannot go more than a hundred feet from where it was conjured.
 Phantasmal monsters fight with the caster's hit bonus, do 1d8 damage, have CA 10, y vanish if struck.
 There can be no more than one active illusionary attacker per two caster levels.
-Foes brought to zero hit points fall unconscious y wake up ten minutes later with 1 hit point.
+Adversarios brought to zero hit points fall unconscious y wake up ten minutes later with 1 hit point.
 
 Creatures convinced the illusion is false can make a Mental tirada de salvación each ronda to reject its psychic influences, becoming immune to its effects.
 The illusion lasts until dispelled, the caster drops it, or this spell is cast again.

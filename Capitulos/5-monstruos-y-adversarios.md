@@ -1,260 +1,230 @@
-# Monsters y Foes
+# Monstruos y Adversarios
 
-The following page includes a list of example stat lines for various kinds of people y creatures.
-These are not universal truths for every being in the campaign setting, but they're good baselines for what to expect from a given creature.
-As a first step in building a creature a GM should pick the stat line that fits best the type of foe they need, y then modify it to suit their own purposes.
+Esta página incluye una lista de atributos que gobiernan los monstruos y adversarios.
+El primer paso para crear un Monstruo o Adversario, el GM elige unas estadísticas que encajen con el tipo de enemigo que necesite para luego modificarla.
 
-Note that there's nothing stopping you from putting a guaranteed party-slaughterer in your campaign.
-If the situation logically requires that such a creature be present, then it ought to be there.
-If logic requires its existence, however, you should take pains to ensure that the PJs are not forced to actually fight the thing.
-They need to be able to get forewarnings of its presence, or opportunities to flee it, or some means to negotiate with it or hide from it.
-It's not unfair to populate your world with the creatures that ought to live in it, but it's decidedly unfun to shove hapless PJs face-first into certain death.
+Es posible crear un enemigo que pueda matar a un grupo de aventureros de forma garantizada.
+Si la situación requiere que un enemigo esté presente, no lo quites porque sea demasiado peligroso.
+Sin embargo, debes intentar no forzar que los PJs luchen contra el.
+Es necesario que reciban información suficiente sobre su poder, oportunidades para huir, negociar o esconderse.
+Es totalmente aceptable poblar tu mundo con las criaturas peligrosas, aunque es aburrido catapultar a los PJs a una muerte segura.
 
-## Monster y PNJ Statistics
+## Estadísticas de Monstruos y PNJ
 
-The table of example stat lines has several columns, each one listing a particular statistic for the creature.
+Los dados de golpe son una medida del poder general de la criatura.
+Por cada dado de golpe tira 1d8 para calcular sus puntos de golpe.
+La mayoría de humanos ordinarios solo tienen 1 dado de golpe, aunque veteranos de conflictos sangrientos pueden tener 2 o 3.
 
-Hit dice are a measure of the creature's general power, not unlike a level rating for PJs.
-For each hit die a creature has, it rolls 1d8 for its hit points.
-Most ordinary humans have only one hit die, while veterans of bloody struggle or ruthless court intrigue might have two, or three, or even more for the most heroic among them.
+La CA es la Clase de Armadura.
+Cuanto más alta, más difícil es de herir.
+Los monstruos y bestias salvajes suelen tener una CA acorde a su agilidad y la dureza de su piel.
+Tener una piel dura podría ser CA 12 o 13, mientras que las bestias con pieles muy duras serían CA 15 y algo sobrenatural sería CA 20.
+Los humanoides tienen una CA que depende de la armadura que lleven.
+Algunas criaturas tienen una "a" en la CA.
+Esto significa que la CA incluye una armadura típica.
 
-CA is for the creature's Clase de Armadura.
-The higher this number, the harder it is to meaningfully hurt the thing.
-Monsters y wild beasts have an Clase de Armadura appropriate to their agility y the toughness of their hide; 12 or 13 for quick things with leathery skins, up to 15 for very well-armored beasts, or even up to 20 for things with supernatural hardihood.
-Humans y other sentients usually have whatever Clase de Armadura is granted by the armor they wear.
-Some creatures have an "a" annotation with their CA; this just means that the creature wears armor y the CA given is what their usual armor is worth.
+El bono de ataque es el número total que se suma a las tiradas para impactar en el combate.
+Para la mayoría de enemigos, el bono de ataque es igual a los dados de golpe.
+Otros pueden tener un número superior teniendo en cuenta que están bien entrenados o son excepcionalmente poderosos.
+Las criaturas que tengan más de un ataque se indican con "x2" o "x3".
+Esto significa que puede atacar 2 o 3 veces con una Acción Principal, dirigiendolos a una criatura o repartiendo con los objetivos disponibles.
 
-Atk is the creature's usual total attack bonus for its hit rolls in combate.
-For most creatures, this is equal to its hit dice, possibly with a bonus if it's well-trained, exceptionally vicious, or supernaturally powerful.
-Some creatures have more than one attack, indicated by an "x2" or "x3" notation.
-This means the creature can attack two or three times with a single Acción Principal, directing them all at a single creature or splitting them up among nearby foes within reach.
+El daño es la cantidad de puntos de golpe que produce un ataque exitoso de la criatura.
+El daño puede ser expresado en forma de la arma lleva.
+Un enemigo no hará menos daño que el que haría con su Shock (si es aplicable).
 
-Daño is the damage done by a successful hit by the creature.
-If the listing says "Wpn", then it does whatever damage is usual for the weapon that it's wielding.
-A creature will never do less damage on a hit than it would do with its Shock score, if Shock would apply to the target.
+El Shock consiste en daño que se inflije y la CA máxima a la cual afecta.
+Por ejemplo "3/13" significa 3 de daño de Shock siempre que ataque a un oponente de CA 13 o menor.
+Si el monstruo usa una arma, consulta el valor de Shock de la misma.
+Algunas criaturas siempre aplican el Shock y eso se denota con "-".
+Por ejemplo "3/-" significa 3 de daño de Shock sin importar la CA del oponente (a menos que sea inmune al Shock).
 
-Shock is the Shock damage inflicted by the creature y the maximum CA it affects.
-Thus, "3/13" means that the creature inflicts a minimum of 3 points of Shock damage on a miss to any foe with an CA of 13 or less.
-"Wpn" means the usual Shock damage of the weapon being used is applied.
-Exceptionally powerful or savage creatures might automatically apply Shock regardless of the CA of the foe; such creatures have a dash listed for the maximum CA, such as "3/-".
-Such damage is always applied unless the foe is immune to Shock.
+Movimiento es la distancia que la criatura puede mover con una Acción de Movimiento.
+Algunas criaturas pueden volar, nadar o algunas otras formas de movimiento.
 
-Move is the distance the creature can move with a single Acción de Movimiento.
-Some creatures may fly, others swim, or still stranger means of locomotion may apply depending on the beast's nature.
+Moral indica el número que debe superar cuando se tenga que hacer una chequeo de moral.
+Para hacer un chequeo de moral se tiran 2d6.
+Si la criatura no pasa el chequeo, debe retirarse, rendirse o intentar ponerse a salvo.
 
-ML is the creature's Moral score.
-Whenever a Moral check is forced by a situation, the creature must roll 2d6.
-If the total is greater than its Moral score, it loses its taste for the fight y will retreat, surrender, or otherwise take whatever acciones seem best to get it safely away.
+Instinto es la puntuación que se usa cuando un enemigo está confundido, furioso o descontrolado durante el combate.
 
-Inst is the creature's Instinct score.
-When confused, infuriated, or goaded in combate, it runs the risk of behaving according to its instincts rather than martial prudence.
+Habilidad es el bono de habilidad para las pruebas en que el enemigo destaque.
+Si tiene que hacer una prueba de habilidad en algo que no destaque, puedes usar un +0 o incluso una penalización si se le da fatal.
 
-Skill is the creature's total Skill bonus for any pruebas de habilidad it makes that are in line with its talents y talentos.
-If the creature ought to be good at something, it can add its Skill bonus to the base 2d6 prueba de habilidad.
-If not, it adds +0, or might even take a penalty if it seems like something it would be exceptionally bad at doing.
+Salvación es el número objetivo para cuando hay que hacer una salvación física, mental, evasión o suerte.
+A diferencia de los PJs, los enemigos solo tienen un valor (que suele ser 15 menos la mitad del número de dados de golpe, redondeado hacia abajo).
+Esta puntuación no puede ser menos de 2+, ya que un 1 en una tirada de salvación siempre falla.
 
-Save is the tirada de salvación target used by the creature whenever it's called upon to make a Física, Mental, Evasion, or Luck tirada de salvación.
-Unlike PJs, creatures only have a single save target, usually equal to 15 minus half its hit dice, rounded down.
-Thus, a foe with 3 hit dice usually rolls 14+ to succeed at any tirada de salvación.
-This score can't be less than 2+, as a 1 on a tirada de salvación always fails.
-
-### Powerful Foes
+### Adversarios Poderosos
 
 These statistics are only a bare framework for most ordinary creatures.
 
-An entity of special power, such as a heroic knight or monstrous beast, should likely have at least one special ability related to their skills or nature.
-Potent enemies without a significant number of special defenses y powerful attack modes can often be chewed down rapidly by a PC party.
-Granting major enemies multiple acciones per ronda y a good selection of special poderes is generally necessary to make them a worthy opponent for a veteran party.
+Los adversarios poderosos tendrán habilidades especiales relacionadas con sus artimañas y naturaleza.
+Enemigos poderosos sin habilidades especiales no suelen ser un peligro para un grupo de aventureros.
+Dar múltiples acciones por ronda y una buena selección de habilidades especiales es necesario para que sean un oponente digno para un grupo de aventureros veteranos.
 
-## Reaction Rolls y Parleying
+## Tiradas de Reacción y Parlamento
 
-These rules do not encourage constant combate encounters.
-Heroes are fragile, foes are dangerous, y almost every fight runs some risk of downing at least one PC.
-GMs or players who arrange their games as a curated sequence of battles are going to rapidly run out of luck.
+Las reglas no promueven que haya encuentros de combate constantemente.
+Los PJs son frágiles, los enemigos peligrosos y cada combate tiene riesgo de tumbar algún PJ.
+Tanto el GM como los jugadores que realicen demasiados combates agotarán su suerte en algún momento.
 
-GMs need to constantly recall the fact that not every hostile encounter needs to end in a massacre.
-The denizens of this world are just as aware of their own mortality as the PJs are, y they will not pick chance fights that they do not expect to win decisively.
-Even intrinsically hostile creatures will take a moment to size up a situation.
+El GM puede recordar que no todos los encuentros hostiles deben terminar en una masacre.
+Los habitantes de este mundo se aferran a su mortalidad tanto como los PJs y no van a participar en peleas que no puedan ganar decisivamente.
+Hasta las criaturas violentas toman un instante para evaluar la situación.
 
-Unless the situation is so patently destined for bloodshed that all negotiation is futile, a GM should always make a reaction roll whenever the PJs encounter another creature or group, whether friendly or hostile.
-This roll will indicate the general mood of the encounter, y whether the subjects are likely to be amenable to negotiations.
+A menos que la situación vaya a desencadenar una baño de sangre que sea inevitable con una negociación, el GM siempre debería usar las tiradas de reacción.
+Esta tirada indica la disposición del encuentro y si los enemigos están dispuestos a negociar.
 
-### Making a Reaction Roll
+### Haciendo una Tirada de Reacción
 
-To make a reaction roll, roll 2d6 y compare it to the adjacent table.
-If a PC is in a position to greet the targets, add their Carisma modifier to the roll.
+Para hacer una tirada de reacción, tira 2d6 y compara el resultado con la tabla.
+Si un PJ puede hablar con los enemigos, añade su modificador de carisma a la tirada.
 
-The higher the reaction roll, the friendlier y more helpful the PNJs will be.
-This doesn't mean that goblin raiders will invite the PJs to drink with them, but it does mean that otherwise violent groups might decide to demand a bribe instead, or back off rather than risk losing lives to the heroes.
-Conversely, a low roll means that the group is more hostile y unhelpful than they might be expected to be.
+| 2d6  | Reacción                                                      |
+| ---- | ------------------------------------------------------------- |
+| 2-   | Tan agresivo y hostil como la situación permita               |
+| 3–5  | Más hostiles y poco amistosos de lo que se esperaría          |
+| 6–8  | Tan hostiles o amistosos como cabería esperar en la situación |
+| 9–11 | Mas amistosos de lo que esperarías                            |
+| 12+  | Tan amistoso como la situación permita                        |
 
-Once a roll is made, the GM should clearly clue the PJs into its general results.
-If the bandits are feeling sociable, the GM needs to let the players know that they're looking relaxed y leaning on their spears.
-If the wild beast is getting ready to attack, it should be described as crouching y snarling as it begins to creep forward.
+Cuanto más alta sea la tirada de reacción, más amistosos serán los PNJ.
+Esto no significa que bandidos goblin inviten a los PJs a beber juntos, pero puede significar que un grupo violento demanda un soborno o se retiran sin arriesgar sus cuellos.
 
-This information needs to be given before the PJs choose their initial acciones, or else a lot of potential parleys are going to be erased by the immediate y judicious drawing of swords.
+Cuando se hace la tirada, el GM debe dar pistas sobre los resultados.
+Si los bandidos son sociables, el GM puede revelar que relajan sus posturas y bajan sus armas.
+Si una bestia se prepara para atacar, se puede describir que se agacha y gruñe para empezar a correr.
 
-A reaction roll applies to non-martial encounters as well.
-Determining the initial mood of a government clerk, the temper of a merchant, or the attitude of a noble patron can all be done by a reaction roll.
+Esta información debe estar disponible antes de que los PJs tomen decisiones. Si no, corres el riesgo de que los parlamentos ni se propongan.
 
-This attitude will likely color the difficulty y nature of any negotiations or social pruebas de habilidad the PJs might try to conduct with the target.
+Puedes hacer una tirada de reacción para encuentros que no sean de combate.
+También puedes determinar la actitud inicial de un empleado de un gobierno, un mercader o un patrón noble.
 
-Reaction rolls are only the start of an encounter, not the end.
-Clever words, persuasive arguments, or prudent gifts can all shift the attitude of an PNJ, as can insults, threats, y looking excessively tender y delicious.
-Provided the PNJs aren't the sort to simply attack, the PJs always have a chance to salvage a meeting.
+Las tiradas de reacción solo son un punto de partida.
+Mediante el uso de palabrería inteligente, argumentos persuasivos o ofrendas, se puede cambiar la actitud de los PNJ.
+A menos que los PNJ hayan decidido atacar, los PJs siempre tendrán una oportunidad de hablar.
 
-### Peaceful Encounter Reactions
+### Reacciones de Encuentro Pacíficas
 
-Suppose a GM's just rolled a 12 for the PJs' roadside encounter with a band of zealous blood cultists.
-The GM knows that the cultists are vicious but have no pressing reason to immediately attack the PJs, so what does "friendly" mean in such a situation? If you find yourself having to figure out plausible reactions for otherwise-hostile groups, here are some suggestions.
+Supón que el GM tira un 12 para un encuentro con una banda de cultistas sangrientos.
+Como los cultistas no tienen ninguna razón immediata para atacar los PJs, ¿qué significa "amistosos" en esta situación?
 
-They demand a bribe.
-They'll take money, gear, food, booze, praise to their dark god, or some other currency for peace.
-
-They back off.
-If they aren't defending their lair or carrying out some critical task, they may just decide to back away y keep their distance as the groups pass by.
-They may bring word of the adventurers to their comrades, but a fight under the present terms might look like a bad deal to them.
-
-They ask for favors.
-Maybe they have an enemy they want killed, or a task they need done.
-They may trade offers of ignoring the PJs while they remain in the area in exchange for the help, or offer an outright bribe to the PJs to get them to cooperate.
-Even the most hostile raider group might be willing to let a few targets go in exchange for some profitable work being done.
-
-They offer tribute.
-They've looked at the PJs y decided that their own lives are in danger.
-They'll offer wealth, information, services, or other inducements to get the PJs to leave them alone.
-This reaction grows more possible if the PJs have been carving a bloody swath through their surroundings.
-
-They willingly socialize.
-Maybe the bandits have been out here so long that they're lonely for civilized conversation, y the PJs look too dangerous to engage.
-The goblin raiders might've mistaken them for allied marauders y invite them to share their camp.
-The vile necromancer might consider herself a perfectly respectable person who loves good dinner conversation.
-However it's sliced, the PNJ could be willing just to have a nice chat.
-
-| 2d6  | PNJ Reaction                                                                  |
-| ---- | ----------------------------------------------------------------------------- |
-| 2-   | As aggressively hostile as the situation allows                               |
-| 3–5  | More unfriendly y hostile than they'd be expected to be in the given situatio |
-| 6–8  | As predictably hostile or friendly as they'd usually be in this situation     |
-| 9–11 | More friendly y benign than you'd expect them to be, given the circumstances  |
-| 12+  | As friendly y helpful as their nature y the situation permits them to be      |
+- Pedir un soborno.
+  Dinero, equipo, comida, bebida o subyugación.
+- Retirarse.
+  Si no están defendiendo su guarida o haciendo una tarea crítica, cogerán distancia con el grupo.
+  Podrían decir algo de los aventureros pero la pelea les parece una mala opción.
+- Pedir un favor a cambio.
+  Quizás quieran que el grupo se encargue de un objetivo.
+  Pueden incluso sobornar a los PJs para que hagan algo.
+- Dar un tributo.
+  Han decidido que los PJs son un peligro y sus vidas están en peligro.
+  Ofrecen dinero, información o servicios.
+- Socializan.
+  Los bandidos llevan días sin hablar con nadie.
+  Quizás los han confundido con un grupo de maleantes.
+  El nigromante quiere tener una cena y una buena charla.
 
 ## Chequeos de Moral y Huída
 
-Sometimes, however, combate is inevitable.
-The raiders swoop down on the heroes, the savage beast pounces, or the vile necromancer runs out of small talk.
-Even after blades are drawn, however, the hostile PNJs might come to think better of their choices when they fail a Moral check.
+A veces, el combate es inevitable.
+Los bandidos se lanzan contra los héroes, la bestia salvaje carga o el nigromante se aburre de hablar.
+Sin embargo, los PNJs pueden llegar a la conclusión que es mejor huir.hink better of their choices when they fail a Moral check.
 
-### Making a Moral Check
+### Chequeos de Moral
 
-A Moral check is made by rolling 2d6 y comparing it to the creature's Moral score.
-If the roll is greater than the score, the creature loses heart y will seek to flee or stop the battle.
-PJs never make Moral checks y will fight on until they decide to flee.
+Un chequeo de moral se realiza tirando 2d6 y comparando con la puntuación de moral.
+Si el resultado es superior a la puntuación de moral, la criatura desiste y busca huir o parar el combate.
+Los PJ nunca hacen chequeos de moral ya que deciden si huir.
 
-A Moral check is usually made under certain circumstances, though the GM can add to these whenever they think the situation calls for one.
-More than one Moral check may be needed in a fight if more than one condition occurs.
+Los chequeos de moral se realizan en ocasiones concretas pero el GM puede tirar cuando lo crea necesario.
 
-- When a non-combatant civilian is first faced with the prospect of serious physical harm.
-- When the first member of a group is killed or rendered incapacitated.
-- When the group starts to visibly lose the fight or see their odds of victory considerably shrink.
-- When the group faces some terrifying work of magic, a horrendous slaughter, or a vastly superior foe.
+- Cuando un no combatiente se enfrenta a una posibilidad de resultar herido.
+- Cuando el primer miembro de un grupo queda fuera de combate.
+- Cuando el grupo se da cuenta que pierde la pelea o que sus probabilidades de ganar disminuyen drásticamente.
+- Cuando el grupo ve magia terrorífica, una carnicería o un oponente claramente superior.
 
-The consequences of a failed Moral check will vary based on the situation y the creatures being tested.
-Non-combatants y undisciplined fighters will generally flee madly, dropping shields y abandoning burdens as they try to escape their doom.
+Las consecuencias de fallar el chequeo de moral depende de las criaturas.
+Los no combatientes o soldados indisciplinados huirán desesperadamente tirando lo que lleven en las manos y todo lo que les entorpezca para correr.
+Los combatientes entrenados y experimentados se retirarán ordenadamente, intentando poner distancia y escapar de forma segura.
+Por supuesto, si la situación es catastrófica, cualquiera echará a correr.
 
-Trained y experienced warriors will usually make a fighting withdrawal, trying to pull away from their enemies y escape back to safety with as many of their comrades as they can.
-Of course, in the face of truly devastating situations they may flee just as readily as their green compatriots.
+Si la pelea es imposible de ganar o terriblemente peligrosa pero creen que pueden obtener piedad, pueden soltar sus armas y pedirla.
+Si no hay posibilidad de piedad, se pondrán a rezar a sus dioses o a luchar frenéticamente para escapar.
+Algunos enemigos ofrecerán favores o sobornos por su vida.
 
-If flight seems impossible or prohibitively dangerous, they might throw down their weapons y beg for mercy, if they think they have any chance of receiving it from their assailants.
-If that seems hopeless, they might just collapse in terrified despair as they pray to their gods, or fight with a renewed frenzy in a desperate attempt to cut their way out of the trap.
-Some may offer bribes or favors to win their lives.
+En cualquier caso, cuando un bando falla el chequeo de moral, no va a estar en condiciones de volver a luchar ese mismo grupo hasta que pueda recuperar su corage.
 
-In all cases, once a side has failed its Moral check, it's not going to be in a condition to fight those foes until it's had some time to recover its courage.
+### La Importancia de la Moral
 
-The Importance of Moral It's very important that GMs keep Moral checks in mind y use them regularly during combate.
-Only truly abnormal creatures such as mindless undead, unthinking vermin, or command-bound automatons will fight relentlessly onward regardless of the situation.
-If every goblin warrior is a Spartan at Thermopylae, the PJs are going to lose a lot of comrades cleaning up fights that were clearly won five rondas ago.
+Es muy importante que el GM haga los chequeos de moral en las situaciones mencionadas.
+Solamente criaturas descerebradas como no muertos, insectos o autómatas deberían luchar hasta la muerte.
+Si cada goblin se comporta como un Espartano en las Termópilas, los PJs perderán compañeros acabando de limpiar peleas que claramente han ganado.
 
-Aside from that, warriors are not fools, y they will not linger to fight battles that cannot be won y are not worth their lives.
-Even if they never fail a Moral check, they will not stay to die to the last man if there's no pressing reason for them to do so.
-Once they see that victory is a vain hope, they'll try to withdraw or to cut some kind of deal with their enemies.
+A parte de esto, los guerreros no son idiotas y no se quedarán en batallas que no pueden ganar ni que valgan sus vidas.
+Incluso si pasan el chequeo de moral, no se quedarán hasta que muera el último hombre a menos que haya una razón.
 
-Of course, not all beaten sides respond rationally.
-The terror of battle, the confusion of melee, y a misunderstanding of the situation might leave some few warriors battling on even when all is lost, simply because they haven't realized that all their friends are dead yet.
-Green troops are notorious for sometimes achieving military goals that veterans never could, because veterans would recognize certain failure much earlier.
-The same can sometimes apply to frenetic barbarians, savage mobs, or single-minded marauders.
+### Huída
 
-### Huída y Esca pe
+Ya sea por un chequeo de moral fallado o porque los PJs quieren retirarse, un bando puede decidir huir.
+Si se produce una persecución, usa las reglas de las persecuciones.
 
-Whether from a failed Moral check or the PJs deciding on a prudent retreat, sometimes a side decamps the field.
-If pursued, the rules for chases y pursuit given in the rules section of this document can be used to judge the likelihood of success.
+Los GMs deben ser caritativos dejando que los personajes intenten huir.
+La mayoría de perseguidores tienen pocos incentivos para ser implacables y el grupo de PJs debe aprender que huir es una opción viable.
 
-GMs should be charitable about allowing PJs to run away.
-Most pursuers have little reason to be particularly relentless, y a party should be taught that running away is a viable option y not an excuse to die tired.
+## Instinto
 
-## Instinct Checks
+Pocas criaturas son capaces de entablarse en situaciones de vida o muerte sin perder un poco de racionalidad.
+El terror, la furia, el dolor o la estupidez puede hacer que un combatiente haga algo ilógico, aunque fríamente lo hubiera reconocido como un error.
+El chequeo de instinto ayuda al GM a adjudicar esa situación caótica.
 
-Very few creatures are capable of engaging in desperate, life-ordeath struggles without losing some amount of their rationality.
-Terror, fury, excruciating pain, y situational blindness can sometimes make a combatant do something genuinely stupid, even if they would never have made such a mistake in calmer circumstances The Instinct check is the game's way of helping a GM take this situational chaos into account.
+### Chequeo de Instinto
 
-### Making an Instinct Check
+Para hacer un chequeo de instinto, el GM tira 1d10.
+Si el resultado es igual o inferior al instinto, el enemigo hace algo impulsivo o instintivo.
+Los chequeos de instinto se hacen individualmente aunque el GM puede decidir que simplemente una parte de los enemigos fallan el chequeo.
+Por ejemplo, si las criaturas tienen instinto 3, puede estimar que el 30% fallarán.
 
-Whenever an Instinct check is triggered, the GM rolls a 1d10.
-If the number rolled is equal or less than a combatant's Instinct score, measured from 1 to 10, they do something impulsive, short-sighted, instinctual, or otherwise less-than-tactically-sound.
-Instinct checks are rolled separately for individual combatants, though the GM can simply decide that an appropriate percentage of large groups automatically fail the check.
-If the creatures have an Instinct of 3, for example, the GM might just decide that 30% of them fail the check rather than dicing for every one.
+Los PJs nunca hacen tiradas de instinto ya que ellos son los que controlan sus propias opciones.
+Aunque el terror o una herida traumática les amenace, tienen el control de sus acciones.
+Los ejércitos tácticos o los héroes puede tener instinto 0, significando que son inmunes a los chequeos de instinto.
 
-PJs never make Instinct checks.
-Even in the grip of terror or traumatic injury they remain in control of their own choices.
-Heroically well-trained or tactically-expert enemies with an Instinct score of zero might likewise be immune to Instinct checks.
-Even martial paragons might be susceptible to Instinct, however, if they're so proud, blase, or contemptuous of their foes that they fail to fight them with their utmost cunning.
+Las acciones forzadas por un chequeo de instinto no son necesariamente inútiles, pero no serán las decisiones más meditadas.
+En ese caso, pueden atacar al objetivo más cercano o usar garras en vez de armas.
 
-When an Instinct check is failed, a creature will do something thoughtless or sub-optimal that is in line with their natural instincts.
+### Cuando Hacer un Chequeo de Instinto
 
-The adjacent tables offer example suggestions for various types of creatures, but a GM can simply decide the most reasonable reaction based on the situation y the combatants.
-A GM should use these instances as opportunities to show off the nature of an enemy or the instincts of a bestial foe, or to set up some battlefield situation that isn't necessarily tactically-optimal for the enemy but is still troublesome for the heroes.
-Actions taken as a result of a failed Instinct check will usually only occupy one ronda worth of the creature's efforts.
+En general, el GM usa el instinto cuando aplica alguna de las situaciones siguientes o cuando lo estime oportuno.
 
-Actions forced by an Instinct check failure won't necessarily be entirely useless, but they won't be the wisest or most effective use of the creature's talentos.
-Blindly attacking sub-optimal targets, recklessly using unarmed attacks rather than the weapon in hand, or aiming spells or shots at targets of lesser importance might all be acciones taken as a result of a failed Instinct check.
+- La segunda ronda de combate para guerreros indisciplinados o bandas.
+  Quizás la criatura estaba serena cuando empezó la pelea pero ahora el miedo y la adrenalina lo confunde.
+- La criatura hizo un chequeo de moral.
+  El terror nubla su pensamiento.
+- Un enemigo hizo algo confuso o desorientador.
 
-Instinct checks are always optional y at the discretion of the GM.
-Some GMs might choose not to use them at all, judging acciones strictly on what seems reasonable to them.
-In all cases it's the GM's final call as to whether or not to roll one.
+Cuando la situación sea extraña, la criatura puede volver a su instinto.
 
-### When to Make an Instinct Check
+- El enemigo hizo algo para intimidarla o enfurecerla.
+  La furia y el terror llevan a malas decisiones.
+- La criatura ve algo que desea, como comida o dinero.
+  La criatura accederá al regalo siempre que le pareza seguro.
 
-As a general guide, a GM might make an Instinct check for a creature whenever any of the situations below are applicable, or any time the GM thinks the creature might be confused or indecisive.
+Algunas situaciones pueden comportar un fallo directo de un chequeo de instinto a discreción del GM.
 
-- The second ronda of combate for mobs y undisciplined fighters.
-  The creature could think clearly before starting the fray, but the fear y exhilaration of mortal combate might confuse it.
-- The creature has just had to make a Moral check for any reason.
-  Terror might cloud its thoughts.
-- The enemy just did something confusing or disorienting.
+### Asignar Puntuaciones de Instinto
 
-When the situation is strange, the creature might fall back on instinct.
+Para bestias no inteligentes, empieza con un 5.
+Estas bestias pelean por instinto y son violentas.
 
-- The enemy did something to enrage or directly intimidate it.
-  Fury or terror might force bad decisions.
-- The creature is presented with something it desires, such as dropped food, hurled money, or other inducements.
-  It might go after the bait instead of the battle if it seems safe to do so.
+Para enemigos no combatientes inteligentes o que no son familiares con la batalla, el instinto puede ser 5 o 7.
+Es bastante probable que queden confundidos o hagan algo extraño.
 
-Other situations might force Instinct checks as well at the GM's discretion.
-Indeed, some situations might be so compelling as to cause automatic check failure.
-Depending on the situation, the GM might decide a particular response is the only reasonable one, y not bother to randomly pick it from a table.
+Los veteranos inteligentes suelen tener instinto 3 o 4.
+Podría ser que la confusión de la batalla les afectara, pero es poco probable.
 
-### Assigning Instinct Scores For non-sentient beasts, a creature's Instinct score should usually be about 5.
+Combatientes acostumbrados a la violencia suelen tener instinto 1 o 2.
+Es bastante difícil que pierdan la cordura en el caos de la batalla.
 
-Such beasts act largely by instinct in a fight- often very violent instincts.
-
-For non-combatant sentients y those unfamiliar with battle, Instinct should be 5 to 7.
-They are extremely likely to become confused or useless.
-
-Ordinary intelligent veterans should have an Instinct of 3 or 4.
-
-They might get caught up in the confusion of battle y make some poor calls, but they're unlikely to lose their head entirely.
-
-Hardened, battle-tested fighters might have an Instinct of only 1 or 2, being very unlikely to forget themselves in the chaos of battle.
-
-The coldest, calmest killers would have an Instinct of 1, y may not have to make Instinct checks at all outside of the most disorienting situations.
-They'll fight according to the plan y won't lose track of the battle.
+Los asesinos más fríos pueden tener instinto 1 o incluso no hacer chequeos salvo las situaciones más peliagudas.
+Estos enemigos seguirán peleando de acuerdo al plan.

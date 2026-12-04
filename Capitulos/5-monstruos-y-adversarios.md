@@ -63,7 +63,7 @@ Los adversarios poderosos tendrán habilidades especiales relacionadas con sus a
 Enemigos poderosos sin habilidades especiales no suelen ser un peligro para un grupo de aventureros.
 Dar múltiples acciones por ronda y una buena selección de habilidades especiales es necesario para que sean un oponente digno para un grupo de aventureros veteranos.
 
-| Normal Humans           | Dados de Golpe | CA  | Ataque | Daño   | Shock    | Movimiento | Moral | Instinto | Habilidad | Salvación |
+| Humanos normales        | Dados de Golpe | CA  | Ataque | Daño   | Shock    | Movimiento | Moral | Instinto | Habilidad | Salvación |
 | ----------------------- | -------------- | --- | ------ | ------ | -------- | ---------- | ----- | -------- | --------- | --------- |
 | Humano pacífico         | 1              | 10  | +0     | Arma   | Arma     | 30'        | 7     | 5        | +1        | 15+       |
 | Milicia o ladrón        | 1              | 13a | +1     | Arma   | Arma     | 30'        | 8     | 4        | +1        | 15+       |

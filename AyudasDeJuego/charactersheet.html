@@ -27,18 +27,45 @@
         padding: 5mm;
       }
 
-      .caja-cabecera {
-        border: 1px solid black;
-        margin: 1mm;
+      table {
+        border-collapse: collapse;
       }
 
-      .caja-cabecera p {
-        margin: 1mm;
+      table,
+      th,
+      td {
+        border: 1px solid black;
       }
 
       h1 {
         margin: 0;
         text-align: center;
+      }
+
+      .columns-3 {
+        display: grid;
+        grid-template-columns: 2fr 6fr 1fr;
+        grid-gap: 0.5em;
+      }
+
+      .attribute-table {
+        display: grid;
+        grid-template-columns: auto 1fr 1.5fr;
+        border: 1px solid black;
+      }
+
+      .attribute-table > div {
+        border: 1px solid black;
+      }
+
+      .skill-table {
+        display: grid;
+        grid-template-columns: 3fr 1fr 3fr 1fr 3fr 1fr;
+        border: 1px solid black;
+      }
+
+      .skill-table > div {
+        border: 1px solid black;
       }
     </style>
   </head>
@@ -50,48 +77,49 @@
     <!-- "padding-**mm" is optional: you can set 10, 15, 20 or 25 -->
     <section class="sheet">
       <h1>Worlds Without Number</h1>
-      <table>
-        <tbody>
-          <tr>
-            <td>Nombre:</td>
-            <td>___________</td>
-          </tr>
-          <tr>
-            <td>Jugador:</td>
-            <td>___________</td>
-          </tr>
-          <tr>
-            <td>Tierra natal:</td>
-            <td>___________</td>
-          </tr>
-          <tr>
-            <td>Ocupación:</td>
-            <td>___________</td>
-          </tr>
-          <tr>
-            <td>Raza/Especie:</td>
-            <td>___________</td>
-          </tr>
-          <tr>
-            <td>Meta:</td>
-            <td>___________</td>
-          </tr>
-          <tr>
-            <td>Descripción:</td>
-            <td>___________</td>
-          </tr>
-        </tbody>
-      </table>
-      <div class="caja-cabecera">
-        <p>Trasfondo</p>
-        <hr />
-        <p>&nbsp;</p>
+      <div>
+        <table>
+          <tbody>
+            <tr>
+              <td>Nombre</td>
+              <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+              </td>
+            </tr>
+            <tr>
+              <td>Clase</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Trasfondo</td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
       </div>
-      <div class="caja-cabecera">
-        <p>Clase</p>
-        <hr />
-        <p>&nbsp;</p>
+      <div class="columns-3">
+        <div>
+          <h2>Atributos</h2>
+          <div class="attribute-table">
+            <div>FUE</div>
+            <div></div>
+            <div></div>
+          </div>
+        </div>
+        <div>
+          <h2>Habilidades</h2>
+          <div class="skill-table">
+            <div>Administrar</div>
+            <div></div>
+            <div>Liderar</div>
+            <div></div>
+            <div>Navegar</div>
+            <div></div>
+          </div>
+        </div>
+        <div><h2>Salvaciones</h2></div>
       </div>
     </section>
+    <section class="sheet"></section>
   </body>
 </html>

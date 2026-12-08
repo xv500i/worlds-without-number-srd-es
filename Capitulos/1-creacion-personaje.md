@@ -218,7 +218,7 @@ PJs use the tables for the class they choose.
 
 There are two kinds of classes: No Parciales classes y Parciales classes.
 A PC may choose to pick a single No Parciales class, committing completely to that class' profession, or they may choose to become an Aventurero y pick two Parciales classes instead, mixing their talentos.
-The Guerrero, Experto, High Mago, Necromancer, Invoker, y Elementalist classes may be taken either as a No Parciales class or as a Parciales class.
+The Guerrero, Experto, Alto Mago, Nigromante, Invoker, y Elementalista classes may be taken either as a No Parciales class or as a Parciales class.
 In the former case, the PC gains the full range of poderes granted to the profession.
 If taken as a Parciales class, a more restricted range of talentos are granted.
 The Healer, Juramentado, Bard, Thought Noble, Accursed, Wise, Mageslayer, Skinshifter, Duelist, Beastmaster, y Blood Priest can only be taken as Parciales classes.
@@ -228,13 +228,13 @@ These classes are limited in scope, y must be paired with another Parciales clas
 
 The Aventurero is a special class that allows the PC to take two Parciales classes y mix them together.
 These may be Parciales-only classes, such as a Healer/Juramentado, or they may be Parciales versions of Guerrero, Experto, or Mago classes, such as a Parciales Experto/Thought Noble.
-A dual-specialization spellcaster is also possible by mixing a Parciales High Mago/Parciales Elementalist together, for example.
+A dual-specialization spellcaster is also possible by mixing a Parciales Alto Mago/Parciales Elementalista together, for example.
 
 ### Clases y Esfuerzo
 
 Some classes have special talentos that are fueled with magical power, inner focus, or some other reserve of energy.
 This capacity is measured in points of Effort, a resource the PC can commit to activate their talentos.
-Every class that uses Effort has its own unique pool: High Mago Effort, Juramentado Effort, Healer Effort, y so forth.
+Every class that uses Effort has its own unique pool: Alto Mago Effort, Juramentado Effort, Healer Effort, y so forth.
 Adventurers with two Parciales classes that use Effort have two separately-tracked pools, one for each class.
 Points of Effort from one class cannot be used to fuel poderes from another.
 The maximum Effort of a No Parciales class is equal to 1 plus a relevant habilidad level y ability modifier given by the class.
@@ -260,7 +260,7 @@ Activating a power only ever requires Committing a single point of Effort, unles
 ## Lista de Clases
 
 The classes that follow are flavor-stripped versions of those found in Worlds Without Number y its supplement, The Atlas of the Latter Earth.
-While mainstays such as the Guerrero, the Experto, or the High Mago are appropriate to almost any fantasy setting, others may not fit specific campaigns.
+While mainstays such as the Guerrero, the Experto, or the Alto Mago are appropriate to almost any fantasy setting, others may not fit specific campaigns.
 A GM always has the right to omit classes that do not fit the flavor of the game they are running.
 
 ### El Aventurero
@@ -1055,12 +1055,12 @@ This CA can be modified by small shields y your Destreza modifier, but not by ar
 | 9     |                            |
 | 10    | Any One                    |
 
-### The Elementalist [PENDIENTE]
+### The Elementalista [PENDIENTE]
 
 Elementalists are lanzar conjuros Mages who focus on the manipulation of the material world around them.
 While they are capable of using Alta Magia, their specialist spells focus chiefly on wielding the classical elements of fire, air, water, y earth.
 
-#### Elementalist Benefits
+#### Elementalista Benefits
 
 All Elementalists gain Magia as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
 
@@ -1068,16 +1068,16 @@ Elementalists can prepare y cast Alta Magia spells in addition to the spells spe
 As usual for spellcasters, Elementalists can't cast spells or use artes while armored or holding a shield.
 
 Elementalists are not as talented at general Alta Magia research as Altos Magos are, but their studies still bear fruit in time.
-Each time they advance a level, they can pick a new Alta Magia spell or an Elementalist spell to add to their spellbook.
+Each time they advance a level, they can pick a new Alta Magia spell or an Elementalista spell to add to their spellbook.
 They must be able to cast the spell to add it to their selection.
 
 Elementalists gain the Elemental Resilience y Elemental Sparks artes as part of their basic training, y may pick one additional art from the list below.
 Further artes are learned as they advance in personaje level, as given in the tables below.
 Once chosen, an art cannot be changed.
 
-#### Elementalist Artes
+#### Elementalista Artes
 
-Elementalist Effort is calculated as usual, with each PC's maximum being equal to one plus their Magia habilidad level plus the better of their Inteligencia or Carisma modifiers.
+Elementalista Effort is calculated as usual, with each PC's maximum being equal to one plus their Magia habilidad level plus the better of their Inteligencia or Carisma modifiers.
 Parciales Elementalists have a score one point lower than this, albeit not less than one.
 
 Elemental Resilience: You are unharmed by mundane extremes of cold or by heat less than that of a furnace.
@@ -1087,7 +1087,7 @@ Elemental Sparks: You can conjure petty amounts of flame, water, ice, stone, or 
 Conjured substances last no longer than a escena, y conjured water cannot lastingly quench thirst.
 This art cannot actually be useful in solving a problem or overcoming a challenge more than once per game session.
 
-#### Other Elementalist Artes
+#### Other Elementalista Artes
 
 Beckoned Deluge: Commit Effort for the escena as a Acción Principal to conjure a considerable amount of water at a visible point within fifty feet per caster level.
 This water is sufficient to drench one 10-foot cube of matter per personaje level, making non-magical bowstrings useless, extinguishing flames, y inflicting 1d6 damage per caster level on fiery supernatural creatures.
@@ -1135,7 +1135,7 @@ A creature can be targeted only once per escena by this.
 Thermal Escudo: Commit Effort for the escena as an Instantánea action to immediately negate one instance of fire or frost damage to any single visible ally or object.
 This defense lasts only long enough to nullify the single instance of damage.
 
-#### No Parciales Elementalist
+#### No Parciales Elementalista
 
 | Level | Hit Dice | Attack Bonus | Foco Picks |
 | ----- | -------- | ------------ | ---------- |
@@ -1150,7 +1150,7 @@ This defense lasts only long enough to nullify the single instance of damage.
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### No Parciales Elementalist Artes y Conjuros
+#### No Parciales Elementalista Artes y Conjuros
 
 | Level | Max Spell Level | Conjuros Cast | Prepared Conjuros | Artes Gained at This Level                        |
 | ----- | --------------- | ------------- | ----------------- | ------------------------------------------------- |
@@ -1165,7 +1165,7 @@ This defense lasts only long enough to nullify the single instance of damage.
 | 9     | 5               | 5             | 10                |                                                   |
 | 10    | 5               | 6             | 12                | Any One                                           |
 
-#### Parciales Experto / Parciales Elementalist
+#### Parciales Experto / Parciales Elementalista
 
 | Level | Hit Dice | Attack Bonus | Foco Picks          |
 | ----- | -------- | ------------ | ------------------- |
@@ -1180,7 +1180,7 @@ This defense lasts only long enough to nullify the single instance of damage.
 | 9     | 9d6      | +4           |                     |
 | 10    | 10d6     | +5           | +1 Any              |
 
-#### Parciales Other Mago / Parciales Elementalist
+#### Parciales Other Mago / Parciales Elementalista
 
 | Level | Hit Dice | Attack Bonus | Foco Picks |
 | ----- | -------- | ------------ | ---------- |
@@ -1195,7 +1195,7 @@ This defense lasts only long enough to nullify the single instance of damage.
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### Parciales Guerrero / Parciales Elementalist
+#### Parciales Guerrero / Parciales Elementalista
 
 | Level | Hit Dice | Attack Bonus | Foco Picks           |
 | ----- | -------- | ------------ | -------------------- |
@@ -1210,7 +1210,7 @@ This defense lasts only long enough to nullify the single instance of damage.
 | 9     | 9d6+18   | +6           |                      |
 | 10    | 10d6+20  | +7           | +1 Any               |
 
-#### Parciales Elementalist Artes y Conjuros
+#### Parciales Elementalista Artes y Conjuros
 
 | Level | Max Spell Level | Conjuros Cast | Prepared Conjuros | Artes Gained at This Level                        |
 | ----- | --------------- | ------------- | ----------------- | ------------------------------------------------- |
@@ -1309,7 +1309,7 @@ Instead, they gain specific artes that allow them to mend wounds, cure illnesses
 #### Healer Benefits
 
 The Healer class exists only as a partial Mago class, to be taken by an Aventurero along with another partial class.
-Thus, a Parciales Guerrero/Parciales Healer might be a grizzled combate medic, a Parciales Experto/Parciales Healer might be an erudite physician gifted in both mundane y magical healing methods, y a Parciales Necromancer/Parciales Healer might be an adept of life y death.
+Thus, a Parciales Guerrero/Parciales Healer might be a grizzled combate medic, a Parciales Experto/Parciales Healer might be an erudite physician gifted in both mundane y magical healing methods, y a Parciales Nigromante/Parciales Healer might be an adept of life y death.
 
 All Healers gain Curar as a bonus habilidad, acquiring it at level-0, or level-1 if they already have it at level-0.
 A basic grounding in mundane healing techniques is necessary in order to learn their more sophisticated magical artes.
@@ -1440,16 +1440,16 @@ This ability cannot undo damage you intentionally inflict on yourself via some p
 | 9     |                            |
 | 10    | Any One                    |
 
-### The High Mago [PENDIENTE]
+### The Alto Mago [PENDIENTE]
 
 Altos Magos represent the default spellcaster in most campaigns.
 
 Their spells tend to be generalist in nature rather than focusing on particular specific themes, but their artes make them extremely skilled at manipulating y augmenting the magics they use.
 
-#### High Mago Benefits
+#### Alto Mago Benefits
 
 All Altos Magos gain Magia as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
-Every High Mago is well-educated in the principles of magic as understood by the sorcerers of this world.
+Every Alto Mago is well-educated in the principles of magic as understood by the sorcerers of this world.
 
 Altos Magos can prepare y cast Alta Magia spells, y have a number of artes dedicated to improving their use of these incantations.
 
@@ -1461,13 +1461,13 @@ Each time they advance a level, they may pick two Alta Magia spells from the lis
 These spells must be of a level they can cast.
 
 Altos Magos also gain artes specific to their tradition.
-At first level, a full High Mago picks two artes y a partial High Mago picks one.
+At first level, a full Alto Mago picks two artes y a partial Alto Mago picks one.
 As they gain levels y experience, they'll learn additional artes from the adjacent list.
 Once picked, an art cannot be changed.
 
-#### High Mago Artes
+#### Alto Mago Artes
 
-High Mago Effort is calculated as usual, with each PC's maximum being equal to one plus their Magia habilidad level plus the better of their Inteligencia or Carisma modifiers.
+Alto Mago Effort is calculated as usual, with each PC's maximum being equal to one plus their Magia habilidad level plus the better of their Inteligencia or Carisma modifiers.
 Parciales Altos Magos have a score one point lower than this, albeit not less than one.
 
 Arcane Lexicon: Commit Effort for the escena.
@@ -1522,7 +1522,7 @@ As long as it remains Committed, you will not become dirty, sweaty, stained, or 
 Noxious substances will slide off you without staining y you will remain comfortable regardless of your attire in any normal climate.
 You may sleep comfortably without shelter or bedding as per the privation rules.
 
-#### No Parciales High Mago
+#### No Parciales Alto Mago
 
 | Level | Hit Dice | Attack Bonus | Foco Picks |
 | ----- | -------- | ------------ | ---------- |
@@ -1537,7 +1537,7 @@ You may sleep comfortably without shelter or bedding as per the privation rules.
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### No Parciales High Mago Artes y Conjuros
+#### No Parciales Alto Mago Artes y Conjuros
 
 | Level | Max Spell Level | Conjuros Cast | Prepared Conjuros | Artes Gained at This Level |
 | ----- | --------------- | ------------- | ----------------- | -------------------------- |
@@ -1552,7 +1552,7 @@ You may sleep comfortably without shelter or bedding as per the privation rules.
 | 9     | 5               | 5             | 10                |                            |
 | 10    | 5               | 6             | 12                | Any One                    |
 
-#### Parciales Experto / Parciales High Mago
+#### Parciales Experto / Parciales Alto Mago
 
 | Level | Hit Dice | Attack Bonus | Foco Picks          |
 | ----- | -------- | ------------ | ------------------- |
@@ -1567,7 +1567,7 @@ You may sleep comfortably without shelter or bedding as per the privation rules.
 | 9     | 9d6      | +4           |                     |
 | 10    | 10d6     | +5           | +1 Any              |
 
-#### Parciales Other Mago / Parciales High Mago
+#### Parciales Other Mago / Parciales Alto Mago
 
 | Level | Hit Dice | Attack Bonus | Foco Picks |
 | ----- | -------- | ------------ | ---------- |
@@ -1582,7 +1582,7 @@ You may sleep comfortably without shelter or bedding as per the privation rules.
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### Parciales Guerrero / Parciales High Mago
+#### Parciales Guerrero / Parciales Alto Mago
 
 | Level | Hit Dice | Attack Bonus | Foco Picks           |
 | ----- | -------- | ------------ | -------------------- |
@@ -1597,7 +1597,7 @@ You may sleep comfortably without shelter or bedding as per the privation rules.
 | 9     | 9d6+18   | +6           |                      |
 | 10    | 10d6+20  | +7           | +1 Any               |
 
-#### Parciales High Mago Artes y Conjuros
+#### Parciales Alto Mago Artes y Conjuros
 
 | Level | Max Spell Level | Conjuros Cast | Prepared Conjuros | Artes Gained at This Level |
 | ----- | --------------- | ------------- | ----------------- | -------------------------- |
@@ -1647,7 +1647,7 @@ You cannot gain further artes from this tradition.
 
 #### Parciales Invoker Hit Dice y Attack Bonuses
 
-Parciales Invocadores use the High Mago partial-class tables for hit dice y attack bonuses when blending with other classes.
+Parciales Invocadores use the Alto Mago partial-class tables for hit dice y attack bonuses when blending with other classes.
 
 #### No Parciales Invoker
 
@@ -1698,7 +1698,7 @@ Parciales Invocadores use the High Mago partial-class tables for hit dice y atta
 
 The Mago class is a general header under which all heroes with fundamentally supernatural poderes or lanzar conjuros ability are place.
 
-Once this class is chosen, the PC must choose a specific arcane tradition to follow; one is a High Mago, or a Juramentado, or an Elementalist, for example.
+Once this class is chosen, the PC must choose a specific arcane tradition to follow; one is a Alto Mago, or a Juramentado, or an Elementalista, for example.
 
 Not all magical traditions necessarily involve classical spell-flinging y conjury.
 Some traditions are much more physical in nature, granting the practitioners remarkable bodily prowess or unique magical gifts they can exercise.
@@ -1709,7 +1709,7 @@ A Mago must spend so much time focused on their studies y training that they hav
 Most are notably weak combatants with little ability to survive hardships that would merely wound or weary a Guerrero.
 
 In addition to this, many traditions have their own specific limits on practitioners.
-Initiates of the High Mago tradition, for example, cannot cast their spells while wearing anything heavier than normal clothing, thus making it impossible for them to wear armor y still wield their spells.
+Initiates of the Alto Mago tradition, for example, cannot cast their spells while wearing anything heavier than normal clothing, thus making it impossible for them to wear armor y still wield their spells.
 The hindrances of some traditions extend beyond physical limitations to social penalties or difficulties in dealing with mundane humanity; a necromancer may have impressive poderes of magic, but they are often unwelcome in civilized lands y are sometimes subject to the panicked justice of frightened locals y their lords.
 
 The ways of magic tend to be specific to settings in a way that swordplay or skillful artes are not.
@@ -1874,11 +1874,11 @@ For the rest of the escena, you gain the benefits of the Apprehend the Arcane Fo
 | 9     | Immaculate Mind                              |
 | 10    | Absolute Negation                            |
 
-### The Necromancer [PENDIENTE]
+### The Nigromante [PENDIENTE]
 
 Necromancers are those lanzar conjuros Mages who deal with the energies of life y death.
 
-#### Necromancer Benefits
+#### Nigromante Benefits
 
 All Necromancers gain Magia as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
 
@@ -1888,16 +1888,16 @@ As usual for spellcasters, Necromancers can't cast spells or use artes while arm
 
 Necromancers are not as talented at general Alta Magia research as Altos Magos are, but their studies still bear fruit in time.
 
-Each time they advance a level, they can pick a new Alta Magia spell or a Necromancer spell to add to their spellbook.
+Each time they advance a level, they can pick a new Alta Magia spell or a Nigromante spell to add to their spellbook.
 They must be able to cast the spell to add it to their selection.
 
 Necromancers can pick an art specific to their tradition from the adjacent list.
 Further artes are learned as they advance in personaje level, as given in the tables below.
 Once chosen, an art cannot be changed.
 
-#### Necromancer Artes
+#### Nigromante Artes
 
-Necromancer Effort is calculated as usual, with each PC's maximum being equal to one plus their Magia habilidad level plus the better of their Inteligencia or Carisma modifiers.
+Nigromante Effort is calculated as usual, with each PC's maximum being equal to one plus their Magia habilidad level plus the better of their Inteligencia or Carisma modifiers.
 Parciales Necromancers have a score one point lower than this, albeit not less than one.
 
 Bonetalker: You can see y communicate with any undead creature, regardless of a shared language or the creature's natural state of invisibility.
@@ -1953,7 +1953,7 @@ Unliving Persistence: Commit Effort for the día as an Rápida action to automat
 You may use this ability to benefit others if you are able to touch them.
 This ability cannot save a subject that has experienced dismemberment or other extremely final deaths.
 
-#### No Parciales Necromancer
+#### No Parciales Nigromante
 
 | Level | Hit Dice | Attack Bonus | Foco Picks |
 | ----- | -------- | ------------ | ---------- |
@@ -1968,7 +1968,7 @@ This ability cannot save a subject that has experienced dismemberment or other e
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### No Parciales Necromancer Artes y Conjuros
+#### No Parciales Nigromante Artes y Conjuros
 
 | Level | Max Spell Level | Conjuros Cast | Prepared Conjuros | Artes Gained at This Level |
 | ----- | --------------- | ------------- | ----------------- | -------------------------- |
@@ -1983,7 +1983,7 @@ This ability cannot save a subject that has experienced dismemberment or other e
 | 9     | 5               | 5             | 10                |                            |
 | 10    | 5               | 6             | 12                | Any One                    |
 
-#### Parciales Experto / Parciales Necromancer
+#### Parciales Experto / Parciales Nigromante
 
 | Level | Hit Dice | Attack Bonus | Foco Picks          |
 | ----- | -------- | ------------ | ------------------- |
@@ -1998,7 +1998,7 @@ This ability cannot save a subject that has experienced dismemberment or other e
 | 9     | 9d6      | +4           |                     |
 | 10    | 10d6     | +5           | +1 Any              |
 
-#### Parciales Mago / Parciales Necromancer
+#### Parciales Mago / Parciales Nigromante
 
 | Level | Hit Dice | Attack Bonus | Foco Picks |
 | ----- | -------- | ------------ | ---------- |
@@ -2013,7 +2013,7 @@ This ability cannot save a subject that has experienced dismemberment or other e
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### Parciales Guerrero / Parciales Necromancer
+#### Parciales Guerrero / Parciales Nigromante
 
 | Level | Hit Dice | Attack Bonus | Foco Picks           |
 | ----- | -------- | ------------ | -------------------- |
@@ -2028,7 +2028,7 @@ This ability cannot save a subject that has experienced dismemberment or other e
 | 9     | 9d6+18   | +6           |                      |
 | 10    | 10d6+20  | +7           | +1 Any               |
 
-#### Parciales Necromancer Artes y Conjuros
+#### Parciales Nigromante Artes y Conjuros
 
 | Level | Max Spell Level | Conjuros Cast | Prepared Conjuros | Artes Gained at This Level |
 | ----- | --------------- | ------------- | ----------------- | -------------------------- |
@@ -2221,7 +2221,7 @@ This partial Mago class allows a PC to subtly manipulate the thoughts of others 
 #### Thought Noble Benefits
 
 A Thought Noble exists only as a partial Mago class, to be taken by an Aventurero alongside another partial class.
-A Parciales Guerrero/Thought Noble might be a cunning duelist who chooses his enemies with uncanny foreknowledge, while a Parciales High Mago/
+A Parciales Guerrero/Thought Noble might be a cunning duelist who chooses his enemies with uncanny foreknowledge, while a Parciales Alto Mago/
 Thought Noble might be an arcanist who has managed to unearth the secrets of these psychic artes in the course of their own studies.
 
 All Thought Nobles gain Descubrir as a bonus habilidad, acquiring it at level-0, or level-1 if they already have it at level-0.
@@ -2386,7 +2386,7 @@ Adepts of fist y bodily discipline, the Juramentado are a partial Mago class ded
 #### Juramentado Benefits
 
 The Juramentado class exists only as a partial Mago class, to be taken by an Aventurero along with another partial class.
-Thus, a Parciales Guerrero/Parciales Juramentado might be a hardened temple warrior-monk, a Parciales Experto/Parciales Juramentado might be a sage teacher of religious or philosophical truths, y a Parciales Elementalist/Parciales Juramentado might be a mountain sage who wields the elemental forces of nature.
+Thus, a Parciales Guerrero/Parciales Juramentado might be a hardened temple warrior-monk, a Parciales Experto/Parciales Juramentado might be a sage teacher of religious or philosophical truths, y a Parciales Elementalista/Parciales Juramentado might be a mountain sage who wields the elemental forces of nature.
 
 Regardless of classes, a Juramentado's hit dice can't be worse than 1d6 per level thanks to Martial Style.
 
@@ -3266,91 +3266,91 @@ You can screen against foes as large as ogres or oxen.
 
 ## Finalización de la Creación de Personaje
 
-The player now records their personaje's final statistics y chooses their name y current goal.
+Lo único que queda es escribir el resto de estadísticas del personaje, elegir su nombre y poner sus metas.
 
 ### Apuntar los Puntos de Golpe Máximos
 
-Your personaje's hit points measure their distance from defeat or death.
-If your personaje is reduced to zero hit points, they are either dying or incapacitated based on the nature of the injury.
+Los puntos de golpe miden la distancia hasta la derrota o la muerte.
+Si un PC reduce sus puntos de golpe a 0, está muriéndose o incapacitado dependiendo del orígen de la herida.
 
-A new personaje rolls the hit die for their class, adding their Constitución modifier to it.
-If they have chosen the Die Hard Foco they may add +2 to the roll.
-The final value for a given die cannot be less than 1 hit point.
+Un PC nuevo tira sus dados de golpe segun su clase y suma su modificador de constitución para obtener sus puntos de golpe máximos.
+Recuerda que si tienen el foco [difícil de matar](#difícil-de-matar), suman +2 a la tirada.
+En cualquier caso, los puntos de golpe máximos nunca pueden ser inferiores a 1.
 
-A personaje gains hit points as they advance in personaje level, rerolling their prior levels y taking the new score if it's higher, as explained in the rules section.
+Un PC obtiene puntos de golpe cuando avanza en niveles de personaje, relanzando todos los dados anteriores y cogiendo el nuevo resultado si es superior como se explica en [las reglas](./2-reglas.md#puntos-de-golpe-addicionales).
 
 ### Apuntar el Bono de Ataque
 
-Your personaje has a certain degree of basic combate competence based on their class.
-This bonus increases as you advance in personaje levels y is added to your attack roll.
+Tu PC tiene un grado básico de competencia en el combate según la clase que elija.
+Este bono incrementa según avanzas en la progresión de niveles y se añade a tus tiradas de ataque.
 
-A new personaje's attack bonus is usually +0, though No Parciales Warriors start with a +1 base attack bonus.
+Un personaje nuevo suele tener un bono de ataque de +0, aunque los guerreros no parciales tienen +1.ck bonus.
 
 ### Apuntar las Tiradas de Salvación
 
-When faced with unusual dangers such as fireball explosions, toxic darts, pit traps, or magical curses, the personaje may need to make a tirada de salvación to resist or mitigate the peril.
-Tiradas de salvación are rolled on a d20 y are explained in the rules section.
+Cuando te enfrentes a peligros como explosiones de fuego, dardos tóxicos, trampas de pinchos o maldiciones mágicas, el personaje necesita realizar una tirada de salvación para resistir o mitigar el peligro.
 
-Física tiradas de salvación are used to resist exhaustion, disease, poison, or other biological harms.
-A new personaje's Física save target is equal to 15 minus the better of their Fuerza or Constitución modifiers.
+Las salvaciones físicas se usan para resistir el cansancio, la enfermedad, el veneno u otros peligros biológicos.
+El valor inicial es 15 menos el mejor de tus modificadores de Fuerza o Constitución.
 
-Evasion tiradas de salvación are used to avoid explosions, traps, or other dangers requiring fast reactions.
-A new personaje's Evasion save target is equal to 15 minus the better of their Inteligencia or Destreza modifiers.
+Las salvaciones de evasión se usan para evitar explosiones, trampas o peligros que requieran reacciones rápidas.
+El valor inicial es 15 menos el mejor de tus modificadores de Inteligencia o Destreza.
 
-Mental tiradas de salvación are used to resist intangible spells, mental attacks, or other tests of willpower or self-control.
-A new personaje's Mental save target is equal to 15 minus the better of their Sabiduría or Carisma modifiers.
+Las salvaciones mentales se usan para resistir conjuros, ataques mentales, comprobar tu voluntad o el control de ti mismo.
+El valor inicial es 15 menos el mejor de tus modificadores de Sabiduría o Carisma.
 
-Luck tiradas de salvación are rolled when facing a danger that only blind chance can spare them from, such as landslide, bridge collapse, or a sniper's random choice of victims.
-A new personaje's Luck save target is always 15.
+Las salvaciones de suerte se usan cuando solo una posibilidad incontrolable controla lo que sucede como un puente que se rompe, una avalancha o una flecha perdida buscando víctimas.
+El valor inicial es 15.
 
-A personaje's save targets all decrease by 1 point each time they advance an experience level.
+Las salvaciones disminuyen en 1 cada vez que el PC avanza de nivel.
 
 ### Elige una Habilidad Gratuíta
 
-Your personaje has developed some side interest that may be unrelated to your background or class.
-You can pick any one habilidad of your choice.
-This habilidad pick is gained at level-0, or level-1 if it's already level-0.
-You cannot pick a habilidad that is already at level-1.
+Tu PC ha desarrollado algún interés que podria estar relacionado o no con tu trasfondo o tu clase.
+Puedes elegir una habilidad cualquiera.
+Como habitualmente, la habilidad empieza a nivel-0 si no la tenías o nivel-1 si la tenías a nivel-0.
+Recuerda que no puedes terminar con una habilidad superior a nivel-1.
 
 ### Los Magos Eligen los Conjuros Iniciales
 
-Spellcasting full Mages begin play knowing four first-level spells y partial Mages begin play knowing two.
-Adventurers with two partial lanzar conjuros Mago classes, such as a partial Necromancer/partial High Mago know four.
-These spells may be chosen from any spell list available to them.
-A novice High Mago, for example, would pick first-level spells from the Alta Magia spell list, while a new Elementalist could pick them from either the Alta Magia or Elementalist spells.
+Los lanzadores de hechizos empiezan conociendo 4 hechizos de nivel 1 y los lanzadores de hechizos parciales empiezan con 2 hechizos de nivel 1.
+Los Aventureros con 2 clases parciales lanzadores de hechizos como "Nigromante parcial/Alto Mago parcial" conocen 4 hechizos de nivel 1.
+Los hechizos se pueden seleccionar de cualquier lista disponible para el PC.
+Por ejemplo, un Alto Mago puede elegir hechizos de la lista Alta Magia, mientras que un Elementalista puede elegir de la lista Alta Magia y la lista Elementalista.
 
 ### Elegir los Idiomas Iniciales
 
-Your PC begins play speaking the lingua franca of the campaign's current city along with their native tongue if it happens to be different.
-They also have fluency in additional languages based on their Saber or Contactos habilidades.
-Either habilidad at level-0 grants one extra language, or two extra if it's at level-1.
-Thus, a PC with both Saber-1 y Contactos-1 habilidades could pick four additional languages.
+Tu PC empieza hablando el idioma común de la ciudad o pueblo donde viven.
+También pueden hablar idiomas adicionales dependiendo de su habilidad de Saber o Contactos.
+Cada una de estas habilidades otorga 1 idioma extra (o 2 si la habilidad es nivel-1 o superior).
+Por ejemplo, si tienes Saber y Contactos nivel-1, puedes elegir 4 idiomas extra.
 
-PJs can learn additional languages to a conversational level by spending a few months immersed in it or studying it diligently during downtime.
-Obtaining native fluency is at the GM's discretion.
+Los PC pueden aprender idiomas adicionales a nivel de conversación con un par de meses de exposición o estudio.
+A discreción del GM pueden tener fluencia nativa.
 
 ### Elegir el Equipo Inicial
 
-You can either pick a starting equipo package provided by your GM, or roll 3d6 x 10 to find out your starting piezas de plata to spend on gear or keep in your pocket.
-The starting packages will generally give you more equipo than the random roll would, but items can be swapped at the GM's discretion.
+Puedes elegir que el GM te de el equipo o tirar 3d6 x 10 para obtener tu presupuesto en piezas de plata que podrás usar para comprarlo.
+Los paquetes iniciales darán algo más de equipo que una tirada aleatoria, pero son fijos.
 
 ### Apuntar las Estadísticas del Arma y Armadura
 
-Now that you know what kind of weaponry or armor your hero has, take a moment to record the total hit bonus for your weaponry.
-This is equal to your base attack bonus plus your relevant Cortar, Disparar, or Golpear habilidad, y the relevant attribute modifier for the weapon given on the weapon table.
-If two attributes are listed for a weapon, use whichever is better for you.
-If you lack even level-0 habilidad in the weapon, take a -2 hit penalty with it.
+Ha llegado la hora de calcular el bono de ataque total de tus armas.
+Debes sumar tu bono de ataque base, tu bono por habilidad (Cortar, Disparar o Golpear) y el modificador de atributo según el arma.
+Si el arma acepta varios atributos, elije el que te vaya mejor.
+Recuerda que si no tienes al menos la habilidad nivel-0, debes aplicar un penalizador de -2.
 
-For each weapon's damage y Shock, note down the information from the table.
-You add your attribute modifier to both damage rolls y Shock.
-Golpear weapons or unarmed attacks can also add your Golpear habilidad.
+Actualiza el daño y Shock que hace cada arma.
+Añade el modificador de atributo a ambos valores.
 
-For your PC's Clase de Armadura, record the CA of the armor you usually wear.
-Unarmored humans have an CA of 10.
-Clase de Armadura is modified by your Destreza modifier.
+Algunas armas y ataques desarmados te permiten añadir tu habilidad de golpear al daño.
 
-### Elegir un Nombre y un Objetivo
+Para calcular la clase de armadura, busca el valor que confiere tu armadura.
+PC sin armadura tienen una CA de 10.
+Finalmente, suma a la CA tu modificador de Destreza.
 
-As final step, the player should pick a name y initial goal for the PC.
-This goal can be anything so long as it gives a compelling reason for the PC to be seeking perilous adventure y associating with suspicious fellows.
-The player must make up a good reason for the PC to be associating with the other players; it is not the GM's job to justify the party's existence, y if the player decides that their PC can't reasonably run with the other party members it's up to them to create a new personaje who can.
+### Elegir un Nombre y una Meta
+
+Como paso final, el jugador pone un nombre y elije una meta inicial para su PC.
+Esta meta puede ser cualquier razón para que el PC se embarque en aventuras peligrosas y se haya agrupado con sus compañeros.
+Es trabajo de los jugadores establecer razones para que sus personajes viajen juntos.

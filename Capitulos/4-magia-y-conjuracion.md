@@ -20,7 +20,7 @@ In addition to spells, mages commonly have access to artes, magical techniques t
 Most mages learn one or two artes as an apprentice y gradually master more as they advance in habilidad.
 
 Every tradition has its own body of artes, y only members of that tradition can ever learn them.
-Adventurers who take dual Mago classes can learn artes from both, but each class must choose its artes individually; a Parciales High Mago/Parciales Healer couldn't use his High Mago art picks to choose Healer artes, or vice-versa.
+Adventurers who take dual Mago classes can learn artes from both, but each class must choose its artes individually; a Parciales Alto Mago/Parciales Healer couldn't use his Alto Mago art picks to choose Healer artes, or vice-versa.
 
 ## Preparing y Casting Conjuros
 
@@ -77,7 +77,7 @@ The same spell may be cast more than once, if the mage has multiple castings lef
 Adventurers who take the Parciales Mago class are more limited than more focused specialists.
 They are able to cast fewer spells each día y the maximum level of spell they can cast is also significantly lower as compared to an equivalent full Mago.
 The total spells they can prepare for the día are also often somewhat fewer than that of a full Mago.
-When they cast the spells, however, any level-based effects also use their full level, so a third-level Parciales Necromancer's invocation of The Coruscating Coffin does 3d8 damage, just as a full Necromancer would.
+When they cast the spells, however, any level-based effects also use their full level, so a third-level Parciales Nigromante's invocation of The Coruscating Coffin does 3d8 damage, just as a full Nigromante would.
 
 ### Creatures, Targets, y Visibility
 
@@ -96,7 +96,7 @@ If a maximum range isn't given, assume it's can be no more than a bowshot away f
 
 Adventurers who take two different Parciales Mago spellcaster classes use the table below to determine how many spells they can prepare y cast each día.
 A dual Parciales Mago can prepare y cast spells from either of their traditions.
-PJs who pick one spellcaster partial y one non-spellcaster, like a Necromancer/Healer, do not use this table, but instead use the usual partial spellcaster table for their class.
+PJs who pick one spellcaster partial y one non-spellcaster, like a Nigromante/Healer, do not use this table, but instead use the usual partial spellcaster table for their class.
 
 ### PJs with Dual Spellcasting Traditions
 
@@ -574,7 +574,7 @@ All such targets with 4 or fewer hit dice within that area fall unconscious inst
 If not roused, they revive at the end of the escena.
 Entities that do not sleep are immune to this spell.
 
-## Elementalist Conjuros
+## Elementalista Conjuros
 
 Only No Parciales or Parciales Elementalists can learn or cast these spells.
 
@@ -698,7 +698,7 @@ The elementalist calls up a deep, rolling tremor from within the earth, centerin
 This spell's effects build slowly, requiring five minutes to fully manifest, but they can successfully topple or destroy any structures, tunnels, or caves within the affected area unless such structures are magically reinforced.
 The effects are negated if the spell is dispelled within a minute after it was cast; after that, it's too late to stop the effect.
 
-## Necromancer Conjuros
+## Nigromante Conjuros
 
 Only No Parciales y Parciales Necromancers have the necessary background to learn or cast these spells.
 
@@ -726,7 +726,7 @@ The necromancer conjures a blast of dispelling force at a point within one hundr
 All hostile undead within that area immediately suffer 1d10 damage per caster level.
 Undead with hit dice equal or less than the caster's level must make a Física save or be destroyed outright.
 
-The necromancer may Commit Effort for the día immediately before casting this spell; if so, its casting does not count against the Necromancer's available spell slots for the día.
+The necromancer may Commit Effort for the día immediately before casting this spell; if so, its casting does not count against the Nigromante's available spell slots for the día.
 
 ### Terrible Liveliness Level 1
 
@@ -789,7 +789,7 @@ Creatures with more hit dice than the necromancer has levels can make a Física 
 ### Forgetting the Grave Level 3 [PENDIENTE]
 
 A necromancer can temporarily suspend the mortality of a willing target within sight.
-For one ronda per Necromancer level, the creature simply cannot die, no matter how drastic their injuries.
+For one ronda per Nigromante level, the creature simply cannot die, no matter how drastic their injuries.
 Those reduced to zero hit points lose their Acción de Movimiento each turn but can continue to act otherwise; if such a target is damaged yet again, they must make a Física tirada de salvación each time or become incapable of movement until healed.
 At the spell's end targets reduced to zero hit points are Herido Mortalmente; those that have been dismembered or otherwise slaughtered beyond the hope of survival die instantly.
 
@@ -875,7 +875,7 @@ Wizards kept entirely away from their labs for weeks or months at a time might s
 
 Once the lab is established, the raw materials gathered, y the necessary time taken, the mage makes an Int/Magia prueba de habilidad against a difficulty equal to 10 plus the spell level.
 If they have apprentices to assist them, they can add +1 to their prueba de habilidad.
-Specialist mages researching spells in their own field add an additional +1 to the prueba de habilidad, so an Elementalist researching an Elementalist spell would get the bonus, as would a Necromancer researching a spell about undeath.
+Specialist mages researching spells in their own field add an additional +1 to the prueba de habilidad, so an Elementalista researching an Elementalista spell would get the bonus, as would a Nigromante researching a spell about undeath.
 Special resources or uniquely apposite grimoires gathered on an adventure might add an additional bonus to the roll.
 
 If the roll is successful, the spell is perfected y added to the caster's grimoire.
@@ -943,7 +943,7 @@ The difficulty total is multiplied by the given multiplier of the biggest area a
 
 The architect must then demonstrate that they can actually design such a Working.
 A given designer multiplies their personaje level by their Magia habilidad level times two.
-Thus, a 6th level High Mago with Magia-3 habilidad would have a total of 36.
+Thus, a 6th level Alto Mago with Magia-3 habilidad would have a total of 36.
 If this total is equal or greater than the Working's difficulty, they can establish it alone.
 If it's at least half the difficulty, they can build it if they can find other mages to help them y make up the missing points.
 If it's less than half the difficulty, the whole enterprise is too difficult for them to envision.

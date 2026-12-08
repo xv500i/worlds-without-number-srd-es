@@ -125,82 +125,82 @@ Algunas habilidades se pueden pisar con otras en puntos específicos, así que e
 
 ## Trasfondo
 
-Every personaje has a Background, a past reflecting their career before they took up adventuring.
-A background may be chosen from the list below or a new one made up with GM permission.
+Cada personaje tiene un trasfondo, un pasado que refleja su carrera antes de irse de aventuras.
+Un jugador puede elegir un trasfondo existente o puede crear uno con el permiso del GM.
 
 ### Habilidades del Trasfondo
 
-When a Background is chosen, a PC immediately gets its free habilidad at level-0.
-At that point, the player decides whether to gain further habilidades randomly or to pick specific choices.
-If they choose randomly, they may make three rolls divided between the Growth y Learning tables of their background in any way they wish, including taking all three from just one table.
-If they pick specific choices they can pick any two habilidades from the Learning table, including picking the same one twice to raise it to level-1.
-They may not pick the "Any Habilidad" option, if it exists.
-A habilidad pick of "Any Combate" means the player can pick Disparar, Cortar, or Golpear.
-A habilidad roll of "Any Habilidad" means they can pick any habilidad from the list above.
-Some campaigns may involve special magical or psychic habilidades; these cannot be chose with the Any Habilidad pick.
-If an attribute bonus is rolled, such as "+2 Física", the player may apply it to any physical attribute or split the bonus between two physical attributes.
-The same principle applies to Mental attribute increases.
-"Any Stat" increases may be applied to either physical or mental attributes.
-No attribute can be raised above 18.
+Cuando se elige el trasfondo, el PC immediatamente adquiere su habilidad gratuíta a nivel-0.
+A partir de allí, el jugador decide si quiere proceder aleatoriamente o elegir las opciones.
+Si elige el modo aleatorio, tira 3 veces repartidas como quiera en las tablas de crecimiento y aprendizaje.
+Si quiere elegir las opciones, puede seleccionar cualesquiera 2 habilidades de la tabla de aprendizaje (incluídas la misma para incrementar la habilidad a nivel-1).
+En este caso, no puede elegir la entrada "Cualquier habilidad".
+La opción "Cualquiera de combate" significa que el jugador puede elegir Disparar, Cortar o Golpear.
+La opción "Cualquier habilidad" significa que puede elegir cualquier habilidad de la lista.
+
+Algunas campañas involucran habilidades psíquicas o magicas.
+Estas no se pueden elegir con la opción "Cualquier habilidad".
+
+Si sale la opción de bono de atributo (como "+2 Físico"), el jugador lo aplica a los atributos (completamente o distribuídos) que cumplan la condición.
+Ningún atributo se puede incrementar por encima de 18.
 
 ### Nuevos Trasfondos
 
-To create a new background, the player describes it to the GM y picks an existing background table that best fits the concept.
-Assuming the GM approves it, they may then roll or pick as usual.
-If no existing background table fits, they may make a new one with the GM's permission.
+Para crear un nuevo trasfondo, el jugador lo describe al GM y elije un trasfondo existente que se acerque a lo que quiere.
+Asumiento que el GM lo apruebe, puede tirar o elegir de sus tablas como habitualmente.
+Si no hay un trasfondo que encaje, ambos pueden diseñar uno con el permiso del GM.
 
 ### Trasfondos de Ejemplo
 
-The two following backgrounds are examples of those possible for a player, with others to be created as the designer thinks appropriate for their setting.
-The free granted habilidad is listed after each background's name.
+Estos dos trasfondos son ejemplos de opciones disponibles para los jugadores y guías para construir otros.
 
 ### Artesano
 
-Free habilidad: Fabricar
+Habilidad gratuíta: Fabricar
 
-| d6  | growth         |
-| --- | -------------- |
-| 1   | +1 to any stat |
-| 2   | +2 physical    |
-| 3   | +2 physical    |
-| 4   | +2 mental      |
-| 5   | Atletismo      |
-| 6   | Any habilidad  |
+| d6  | crecimiento             |
+| --- | ----------------------- |
+| 1   | +1 a cualquier atributo |
+| 2   | +2 a atributo físico    |
+| 3   | +2 a atributo físico    |
+| 4   | +2 a atributo mental    |
+| 5   | Atletismo               |
+| 6   | Cualquier habilidad     |
 
-| d8  | learning  |
-| --- | --------- |
-| 1   | Contactos |
-| 2   | Convencer |
-| 3   | craft     |
-| 4   | craft     |
-| 5   | exert     |
-| 6   | know      |
-| 7   | descubrir |
-| 8   | trade     |
+| d8  | aprendizaje |
+| --- | ----------- |
+| 1   | Contactos   |
+| 2   | Convencer   |
+| 3   | Fabricar    |
+| 4   | Fabricar    |
+| 5   | Atletismo   |
+| 6   | Saber       |
+| 7   | Descubrir   |
+| 8   | Comercio    |
 
 ### Bárbaro
 
-Free habilidad: Supervivencia
+Habilidad gratuíta: Supervivencia
 
-| d6  | growth         |
-| --- | -------------- |
-| 1   | +1 to any stat |
-| 2   | +2 physical    |
-| 3   | +2 physical    |
-| 4   | +2 mental      |
-| 5   | Atletismo      |
-| 6   | Any habilidad  |
+| d6  | crecimiento             |
+| --- | ----------------------- |
+| 1   | +1 a cualquier atributo |
+| 2   | +2 a atributo físico    |
+| 3   | +2 a atributo físico    |
+| 4   | +2 a atributo mental    |
+| 5   | Atletismo               |
+| 6   | Cualquier habilidad     |
 
-| d8  | learning    |
-| --- | ----------- |
-| 1   | Any combate |
-| 2   | Contactos   |
-| 3   | exert       |
-| 4   | lead        |
-| 5   | descubrir   |
-| 6   | punch       |
-| 7   | sigilo      |
-| 8   | survive     |
+| d8  | aprendizaje           |
+| --- | --------------------- |
+| 1   | Cualquiera de combate |
+| 2   | Contactos             |
+| 3   | Atletismo             |
+| 4   | Liderar               |
+| 5   | Descubrir             |
+| 6   | Golpear               |
+| 7   | Sigilo                |
+| 8   | Supervivencia         |
 
 ## Clases
 
@@ -620,7 +620,7 @@ Beastmaster Benefits The Beastmaster exists only as a partial Mago class, meant 
 A Parciales Guerrero/Beastmaster may be a savage barbarian or wood-wise ranger, while a Parciales Experto/Beastmaster might be a masterful hunter or zoologist.
 
 All Beastmasters get Supervivencia as a bonus habilidad at level-0, or at level-1 if they already have it at level-0.
-The amount of time they spend in the wilderness learning of its ways can't help but teach them how to survive in hard conditions y navigate the perils of an untamed land.
+The amount of time they spend in the wilderness aprendizaje of its ways can't help but teach them how to survive in hard conditions y navigate the perils of an untamed land.
 
 #### Beastmaster Companions
 

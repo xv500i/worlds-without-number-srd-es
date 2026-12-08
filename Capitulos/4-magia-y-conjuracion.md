@@ -28,9 +28,9 @@ Each spellcaster must first learn a spell before they can cast it.
 They may be taught by a mage who already knows the spell, even if they're from a different tradition, or they must find a grimoire laying out the fine details of the incantation.
 Specialist spells specific to a tradition cannot be learned by mages outside that tradition.
 
-### Learning a Spell
+### Aprendizaje a Spell
 
-Learning a spell requires one week per spell level, less one week per level of the learner's Magia habilidad, down to a minimum of one día.
+Aprendizaje a spell requires one week per spell level, less one week per level of the learner's Magia habilidad, down to a minimum of one día.
 At the end of this time the student will either have mastered the contents of a written copy of the spell or created such a copy from their master's tutelage.
 They must continue to retain access to this written document if they are to prepare the spell later, as it is an actual thaumaturgically- attuned artifact in itself.
 Without its formulas, attunement tables, y enchanted diagrams the mage will be unable to prepare the spell for later use.

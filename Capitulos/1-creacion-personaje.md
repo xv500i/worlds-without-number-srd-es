@@ -1,4 +1,4 @@
-# Character Creation
+# Creación de Personajes
 
 ## Atributos
 
@@ -11,14 +11,14 @@ Three of these attributes are physical.
 
 Three are mental attributes.
 
-- Inteligencia, reflecting memory, reasoning, technical skills, y general education.
+- Inteligencia, reflecting memory, reasoning, technical habilidades, y general education.
 - Sabiduría, reflecting noticing things, making judgments, reading situations, y intuition.
 - Carisma, reflecting commanding, charming, attracting attention, y being taken seriously.
 
 PNJs do not normally have attributes.
 If necessary, the GM can choose them as appropriate, but usually they are assumed to have average scores if it's ever relevant.
 
-### Generating Atributos
+### Generando los Atributos
 
 To generate their six attributes, the player rolls 3d6 in order, once for each attribute.
 At any point before section 1.5.0 in personaje creation the player may substitute a score of 14 for one rolled score.
@@ -26,7 +26,7 @@ At any point before section 1.5.0 in personaje creation the player may substitut
 Optionally, a player may choose to assign their stats from the following array of numbers: 14, 12, 11, 10, 9, y 7, divided up as desired among the attributes.
 If an array is used a score may not be substituted with a 14 later.
 
-### Atributo Modifiers
+### Modificadores de Atributo
 
 Each attribute has a modifier, usually ranging from -2 to +2.
 This modifier is added to pruebas de habilidad, attack rolls, damage rolls, Shock damage, y the relevant tirada de salvación targets.
@@ -40,16 +40,16 @@ Some Focos y talentos may add bonuses or penalties to an attribute's base modifi
 Such bonuses or penalties cannot increase the modifier above +2 or below -2 unless explicitly indicated.
 Some injuries or personaje advancements may alter an attribute score; this new score may change the attribute's modifier.
 
-## Skills
+## Habilidades
 
-A personaje's skills are the PC's learned talentos.
-A newly-created personaje starts with a few relevant skills y may acquire more as they advance in level.
-PNJs do not have individual skills, instead relying on their combate stat line's habilidad bonus when relevant.
+A personaje's habilidades are the PC's learned talentos.
+A newly-created personaje starts with a few relevant habilidades y may acquire more as they advance in level.
+PNJs do not have individual habilidades, instead relying on their combate stat line's habilidad bonus when relevant.
 See section 2.3.0 for the rules for making pruebas de habilidad.
 
-### Skill Levels
+### Niveles de Habilidad
 
-Skills are rated on a scale between level-0 y level-4.
+Habilidades are rated on a scale between level-0 y level-4.
 A personaje must reach a certain minimum experience level to develop a habilidad to level-2 or beyond.
 
 | Nivel   | Descripción                                                                    |
@@ -60,20 +60,20 @@ A personaje must reach a certain minimum experience level to develop a habilidad
 | Nivel-3 | Master of the habilidad, likely one of the best in the city                    |
 | Nivel-4 | Superlative expertise, one of the best in the world                            |
 
-### Gaining Skills in Character Creation
+### Obtener Habilidades durante la Creación de Personaje
 
-Characters gain skills from their Backgrounds as described in the section below y from a single free pick in section 1.7.4.
-Some Focos also grant particular skills.
+Characters gain habilidades from their Trasfondo as described in the section below y from a single free pick in section 1.7.4.
+Some Focos also grant particular habilidades.
 The first time a habilidad is picked or given, a personaje obtains it at level-0.
 The second time it is picked or given, the habilidad becomes level-1.
 The third y further times a habilidad is picked or given during personaje creation, the player instead picks any other habilidad that is not already level-1.
-No personaje can begin play with skills above level-1.
+No personaje can begin play with habilidades above level-1.
 
-### The Skill List
+### Lista de Habilidades
 
-The following skills are standard to most fantasy campaigns.
+The following habilidades are standard to most fantasy campaigns.
 Gms may add or subtract from this list for specialized settings.
-Some skills may overlap at points in their application; the personaje may use either habilidad at their discretion.
+Some habilidades may overlap at points in their application; the personaje may use either habilidad at their discretion.
 
 - **Administer**: Keep an organization running smoothly, scribe things well, plan out logistics, identify incompetent or treacherous workers, analyze records or archives, or otherwise do things that an executive or middle-manager would need to do.
 - **Connect**: Find or know people who are useful to your purposes, make friendships or social acquaintances, know who to talk to get favors or services, y call on the help or resources of organizations you belong to.
@@ -106,7 +106,7 @@ Some skills may overlap at points in their application; the personaje may use ei
   Golpear, kick, grapple, or otherwise brawl without the benefit of man-made tools.
   This mode of fighting is inefficient at best without some special Foco to improve it, but it's reliably non-lethal.
 - **Montar**: Montar an animal, drive a cart or carriage, or otherwise deal with land transportation.
-  This habilidad also includes competence at mount care y tending, basic cart or carriage repair, judging good horseflesh, y other skills appropriate to a beast-rider of whatever society the PC comes from.
+  This habilidad also includes competence at mount care y tending, basic cart or carriage repair, judging good horseflesh, y other habilidades appropriate to a beast-rider of whatever society the PC comes from.
 - **Surcar**: Surcar or repair a ship, build small craft, navigate by the stars, read sea weather, manage sailors, y otherwise conduct the business of a professional mariner.
   This habilidad may apply to more esoteric means of vehicular travel in some societies.
 - **Disparar**: Fire a bow or crossbow or throw a hurled weapon.
@@ -120,33 +120,33 @@ Some skills may overlap at points in their application; the personaje may use ei
 - **Work**: This habilidad is a catch-all for any profession that might not otherwise merit its own habilidad, such as a painter, lawyer, farmer, or herdsman.
   The precise habilidad it represents will vary with the PC's background.
 
-## Backgrounds
+## Trasfondo
 
 Every personaje has a Background, a past reflecting their career before they took up adventuring.
 A background may be chosen from the list below or a new one made up with GM permission.
 
-### Background Skills
+### Habilidades del Trasfondo
 
 When a Background is chosen, a PC immediately gets its free habilidad at level-0.
-At that point, the player decides whether to gain further skills randomly or to pick specific choices.
+At that point, the player decides whether to gain further habilidades randomly or to pick specific choices.
 If they choose randomly, they may make three rolls divided between the Growth y Learning tables of their background in any way they wish, including taking all three from just one table.
-If they pick specific choices they can pick any two skills from the Learning table, including picking the same one twice to raise it to level-1.
-They may not pick the "Any Skill" option, if it exists.
+If they pick specific choices they can pick any two habilidades from the Learning table, including picking the same one twice to raise it to level-1.
+They may not pick the "Any Habilidad" option, if it exists.
 A habilidad pick of "Any Combate" means the player can pick Disparar, Cortar, or Golpear.
-A habilidad roll of "Any Skill" means they can pick any habilidad from the list above.
-Some campaigns may involve special magical or psychic skills; these cannot be chose with the Any Skill pick.
+A habilidad roll of "Any Habilidad" means they can pick any habilidad from the list above.
+Some campaigns may involve special magical or psychic habilidades; these cannot be chose with the Any Habilidad pick.
 If an attribute bonus is rolled, such as "+2 Física", the player may apply it to any physical attribute or split the bonus between two physical attributes.
 The same principle applies to Mental attribute increases.
 "Any Stat" increases may be applied to either physical or mental attributes.
 No attribute can be raised above 18.
 
-### New Backgrounds
+### Nuevos Trasfondos
 
 To create a new background, the player describes it to the GM y picks an existing background table that best fits the concept.
 Assuming the GM approves it, they may then roll or pick as usual.
 If no existing background table fits, they may make a new one with the GM's permission.
 
-### Example Backgrounds
+### Trasfondos de Ejemplo
 
 The two following backgrounds are examples of those possible for a player, with others to be created as the designer thinks appropriate for their setting.
 The free granted habilidad is listed after each background's name.
@@ -175,7 +175,7 @@ Free habilidad: Fabricar
 | 7   | descubrir |
 | 8   | trade     |
 
-### Barbarian
+### Bárbaro
 
 Free habilidad: Survive
 
@@ -199,35 +199,35 @@ Free habilidad: Survive
 | 7   | sigilo      |
 | 8   | survive     |
 
-## Classes
+## Clases
 
 PJs are uncommon in that each of them has a class.
-A class represents the particular skills, talentos, or talents that make the PC a viable adventurer.
+A class represents the particular habilidades, talentos, or talents that make the PC a viable adventurer.
 PNJs do not normally have classes, though they may have special talentos or poderes of their own.
 
-### The Three Base Classes
+### Las Tres Clases Básicas
 
-The three base classes are Experto, Mago, y Warrior.
+The three base classes are Experto, Mago, y Guerrero.
 Each of these base classes has its own hit die, attack progression, y Foco advancement.
 PJs use the tables for the class they choose.
 
-### No Parciales y Parciales Classes
+### Clases Parciales o Clases no Parciales
 
 There are two kinds of classes: No Parciales classes y Parciales classes.
-A PC may choose to pick a single No Parciales class, committing completely to that class' profession, or they may choose to become an Adventurer y pick two Parciales classes instead, mixing their talentos.
-The Warrior, Experto, High Mago, Necromancer, Invoker, y Elementalist classes may be taken either as a No Parciales class or as a Parciales class.
+A PC may choose to pick a single No Parciales class, committing completely to that class' profession, or they may choose to become an Aventurero y pick two Parciales classes instead, mixing their talentos.
+The Guerrero, Experto, High Mago, Necromancer, Invoker, y Elementalist classes may be taken either as a No Parciales class or as a Parciales class.
 In the former case, the PC gains the full range of poderes granted to the profession.
 If taken as a Parciales class, a more restricted range of talentos are granted.
 The Healer, Juramentado, Bard, Thought Noble, Accursed, Wise, Mageslayer, Skinshifter, Duelist, Beastmaster, y Blood Priest can only be taken as Parciales classes.
 These classes are limited in scope, y must be paired with another Parciales class.
 
-### The Adventurer Class
+### La Clase Aventurero
 
-The Adventurer is a special class that allows the PC to take two Parciales classes y mix them together.
-These may be Parciales-only classes, such as a Healer/Juramentado, or they may be Parciales versions of Warrior, Experto, or Mago classes, such as a Parciales Experto/Thought Noble.
+The Aventurero is a special class that allows the PC to take two Parciales classes y mix them together.
+These may be Parciales-only classes, such as a Healer/Juramentado, or they may be Parciales versions of Guerrero, Experto, or Mago classes, such as a Parciales Experto/Thought Noble.
 A dual-specialization spellcaster is also possible by mixing a Parciales High Mago/Parciales Elementalist together, for example.
 
-### Classes y Effort
+### Clases y Esfuerzo
 
 Some classes have special talentos that are fueled with magical power, inner focus, or some other reserve of energy.
 This capacity is measured in points of Effort, a resource the PC can commit to activate their talentos.
@@ -237,7 +237,7 @@ Points of Effort from one class cannot be used to fuel poderes from another.
 The maximum Effort of a No Parciales class is equal to 1 plus a relevant habilidad level y ability modifier given by the class.
 A Parciales class uses the same formula, but with 1 fewer point of Effort, to a minimum of 1.
 
-### Committing Effort
+### Dedicar Esfuerzo
 
 Most class poderes require that Effort be Committed.
 Committing Effort is done as part of activating a power, y ties up the Effort for a varying amount of time depending on the ability used.
@@ -254,32 +254,32 @@ Once Committed, this Effort can be recovered only after a comfortable night's re
 If the PC is hungry, cold, sick, or sleeping without the benefits of a bedroll or other basic comforts, this Effort cannot be recovered.
 Activating a power only ever requires Committing a single point of Effort, unless the power itself says otherwise.
 
-## Class List
+## Lista de Clases
 
 The classes that follow are flavor-stripped versions of those found in Worlds Without Number y its supplement, The Atlas of the Latter Earth.
-While mainstays such as the Warrior, the Experto, or the High Mago are appropriate to almost any fantasy setting, others may not fit specific campaigns.
+While mainstays such as the Guerrero, the Experto, or the High Mago are appropriate to almost any fantasy setting, others may not fit specific campaigns.
 A GM always has the right to omit classes that do not fit the flavor of the game they are running.
 
-### The Adventurer
+### El Aventurero
 
 Not every hero is perfectly reflected by one of the three principal classes, even with the wide latitude of concepts each one allows.
-For those heroes that straddle the roles, there remains the class of Adventurer.
-An Adventurer picks two classes to reflect their own particular talents.
-A spell-slinging swordsman might choose to be a Parciales Mago/Parciales Warrior, while a stealthy assassin might be a Parciales Experto/Parciales Warrior, y a grifting mountebank-wizard might be a Parciales Experto/Parciales Mago.
+For those heroes that straddle the roles, there remains the class of Aventurero.
+An Aventurero picks two classes to reflect their own particular talents.
+A spell-slinging swordsman might choose to be a Parciales Mago/Parciales Guerrero, while a stealthy assassin might be a Parciales Experto/Parciales Guerrero, y a grifting mountebank-wizard might be a Parciales Experto/Parciales Mago.
 The player should pick whichever pairing serves best.
 
 The tables below provide the hit dice, attack bonus, y Focos picks gained by each of the three possible pairings.
-Thus, a first level Parciales Experto/Parciales Warrior would roll 1d6+2 for their hit points, have a +1 attack bonus, y pick three Focos: one expert, one warrior, y one free pick.
+Thus, a first level Parciales Experto/Parciales Guerrero would roll 1d6+2 for their hit points, have a +1 attack bonus, y pick three Focos: one expert, one warrior, y one free pick.
 
 Adventurers tend to have a wider range of talentos than a more focused PC, y the extra Foco pick can make a significant difference at low levels.
 The absence of the strongest class talentos of Expertos y Warriors make a difference in the longer run, however, y a Parciales Mago will never attain the same magical power in their tradition as a focused specialist.
 
-#### Parciales Experto
+#### Expertos Parciales
 
 A Parciales Experto is treated just as a full Experto, including gaining the benefits of the Aprendiz Rápido ability.
 They do not have the Masterful Expertise ability, however, as they lack the versatility of a full Experto.
 
-#### Parciales Mago
+#### Magos Parciales
 
 A Parciales Mago is treated as a Mago, y gains the Arcane Tradition ability, allowing them to pick a magical tradition for their poderes.
 That tradition's talentos will be more limited for Parciales Mages, however, as described under each of the paths.
@@ -289,27 +289,27 @@ They then use the usual full Mago chart for hit dice, attack bonus, y Focos, y t
 
 A Parciales Mago must adhere to the restrictions y limits of their magical tradition in order to use its talentos, regardless of whatever other partial class they may have.
 
-#### Parciales Warrior
+#### Guerreros Parciales
 
-A Parciales Warrior gains certain of the benefits of a full Warrior, including the improved hit die y a somewhat improved attack bonus.
+A Parciales Guerrero gains certain of the benefits of a full Guerrero, including the improved hit die y a somewhat improved attack bonus.
 They do not have the Suerte del Veterano special ability or the Golpe Mortal power, however, y must trust to their own talents to land blows y crush their enemies.
 
-#### Parciales Experto / Parciales Warrior
+#### Expertos / Guerreros Parciales
 
-| Level | Hit Dice | Attack Bonus | Foco Picks                      |
-| ----- | -------- | ------------ | ------------------------------- |
-| 1     | 1d6+2    | +1           | + 1 Experto + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any                         |
-| 3     | 3d6+6    | +2           |                                 |
-| 4     | 4d6+8    | +3           |                                 |
-| 5     | 5d6+10   | +4           | +1 Any                          |
-| 6     | 6d6+12   | +5           |                                 |
-| 7     | 7d6+14   | +5           | +1 Any                          |
-| 8     | 8d6+16   | +6           |                                 |
-| 9     | 9d6+18   | +6           |                                 |
-| 10    | 10d6+20  | +7           | +1 Any                          |
+| Level | Hit Dice | Attack Bonus | Foco Picks                       |
+| ----- | -------- | ------------ | -------------------------------- |
+| 1     | 1d6+2    | +1           | + 1 Experto + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any                          |
+| 3     | 3d6+6    | +2           |                                  |
+| 4     | 4d6+8    | +3           |                                  |
+| 5     | 5d6+10   | +4           | +1 Any                           |
+| 6     | 6d6+12   | +5           |                                  |
+| 7     | 7d6+14   | +5           | +1 Any                           |
+| 8     | 8d6+16   | +6           |                                  |
+| 9     | 9d6+18   | +6           |                                  |
+| 10    | 10d6+20  | +7           | +1 Any                           |
 
-#### Parciales Experto / Parciales Mago
+#### Expertos / Magos Parciales
 
 | Level | Hit Dice | Attack Bonus | Foco Picks          |
 | ----- | -------- | ------------ | ------------------- |
@@ -324,20 +324,20 @@ They do not have the Suerte del Veterano special ability or the Golpe Mortal pow
 | 9     | 9d6      | +4           |                     |
 | 10    | 10d6     | +5           | +1 Any              |
 
-#### Parciales Mago / Parciales Warrior
+#### Magos / Guerreros Parciales
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +2           |                     |
-| 4     | 4d6+8    | +3           |                     |
-| 5     | 5d6+10   | +4           | +1 Any              |
-| 6     | 6d6+12   | +5           |                     |
-| 7     | 7d6+14   | +5           | +1 Any              |
-| 8     | 8d6+16   | +6           |                     |
-| 9     | 9d6+18   | +6           |                     |
-| 10    | 10d6+20  | +7           | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +2           |                      |
+| 4     | 4d6+8    | +3           |                      |
+| 5     | 5d6+10   | +4           | +1 Any               |
+| 6     | 6d6+12   | +5           |                      |
+| 7     | 7d6+14   | +5           | +1 Any               |
+| 8     | 8d6+16   | +6           |                      |
+| 9     | 9d6+18   | +6           |                      |
+| 10    | 10d6+20  | +7           | +1 Any               |
 
 ### The Accursed
 
@@ -345,8 +345,8 @@ The Accursed are those men y women who have made pacts with otherworldly beings,
 
 #### Benefits of the Accursed
 
-The Accursed is a partial Mago class that must be joined with a second partial class by an Adventurer.
-A Parciales Warrior/Accursed might be a grim demonic warrior, a Parciales Experto/Accursed might be a sinister tempter, while a Parciales Mago/Accursed could be a sorcerer willing to pact with foul creatures for their poderes.
+The Accursed is a partial Mago class that must be joined with a second partial class by an Aventurero.
+A Parciales Guerrero/Accursed might be a grim demonic warrior, a Parciales Experto/Accursed might be a sinister tempter, while a Parciales Mago/Accursed could be a sorcerer willing to pact with foul creatures for their poderes.
 
 All Accursed gain Magic-0 during personaje creation.
 Even those who are not spellcasters must understand the ways of eldritch beings y the subtleties of sorcery.
@@ -457,20 +457,20 @@ This art does not stack.
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### Parciales Warrior / Parciales Accursed
+#### Parciales Guerrero / Parciales Accursed
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +2           |                     |
-| 4     | 4d6+8    | +3           |                     |
-| 5     | 5d6+10   | +4           | +1 Any              |
-| 6     | 6d6+12   | +5           |                     |
-| 7     | 7d6+14   | +5           | +1 Any              |
-| 8     | 8d6+16   | +6           |                     |
-| 9     | 9d6+18   | +6           |                     |
-| 10    | 10d6+20  | +7           | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +2           |                      |
+| 4     | 4d6+8    | +3           |                      |
+| 5     | 5d6+10   | +4           | +1 Any               |
+| 6     | 6d6+12   | +5           |                      |
+| 7     | 7d6+14   | +5           | +1 Any               |
+| 8     | 8d6+16   | +6           |                      |
+| 9     | 9d6+18   | +6           |                      |
+| 10    | 10d6+20  | +7           | +1 Any               |
 
 ### The Bard
 
@@ -478,8 +478,8 @@ Bards are those who have an uncanny ability to move others through the power of 
 
 #### Benefits of the Bard
 
-The Bard is a partial Experto class that must be joined with a second partial class by an Adventurer.
-A Parciales Warrior/Bard might be a martial skald, a Parciales Experto/Bard might be a light-fingered troubadour, while a Parciales Mago/Bard might mix true magic in with their artful performances.
+The Bard is a partial Experto class that must be joined with a second partial class by an Aventurero.
+A Parciales Guerrero/Bard might be a martial skald, a Parciales Experto/Bard might be a light-fingered troubadour, while a Parciales Mago/Bard might mix true magic in with their artful performances.
 
 All Bards gain Perform-0 during personaje creation.
 Their talentos hinge on their power to move a listener, whether that is by song, musicianship, or stirring oratory.
@@ -578,20 +578,20 @@ This art can affect a creature only once per escena.
 | 9     | 9d6      | +4           |            |
 | 10    | 10d6     | +5           | +1 Any     |
 
-#### Parciales Warrior / Parciales Bard
+#### Parciales Guerrero / Parciales Bard
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +2           |                     |
-| 4     | 4d6+8    | +3           |                     |
-| 5     | 5d6+10   | +4           | +1 Any              |
-| 6     | 6d6+12   | +5           |                     |
-| 7     | 7d6+14   | +5           | +1 Any              |
-| 8     | 8d6+16   | +6           |                     |
-| 9     | 9d6+18   | +6           |                     |
-| 10    | 10d6+20  | +7           | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +2           |                      |
+| 4     | 4d6+8    | +3           |                      |
+| 5     | 5d6+10   | +4           | +1 Any               |
+| 6     | 6d6+12   | +5           |                      |
+| 7     | 7d6+14   | +5           | +1 Any               |
+| 8     | 8d6+16   | +6           |                      |
+| 9     | 9d6+18   | +6           |                      |
+| 10    | 10d6+20  | +7           | +1 Any               |
 
 #### Bard Art Progression
 
@@ -613,8 +613,8 @@ This art can affect a creature only once per escena.
 Beastmasters are those PJs with an unnatural ability to control y influence animals.
 For some, these talentos are the fruit of rigorous magical study, while others obtain them from cultural practices, a feral upbringing, or natural aptitude.
 
-Beastmaster Benefits The Beastmaster exists only as a partial Mago class, meant to be taken by an Adventurer along with another partial class.
-A Parciales Warrior/Beastmaster may be a savage barbarian or wood-wise ranger, while a Parciales Experto/Beastmaster might be a masterful hunter or zoologist.
+Beastmaster Benefits The Beastmaster exists only as a partial Mago class, meant to be taken by an Aventurero along with another partial class.
+A Parciales Guerrero/Beastmaster may be a savage barbarian or wood-wise ranger, while a Parciales Experto/Beastmaster might be a masterful hunter or zoologist.
 
 All Beastmasters get Survive as a bonus habilidad at level-0, or at level-1 if they already have it at level-0.
 The amount of time they spend in the wilderness learning of its ways can't help but teach them how to survive in hard conditions y navigate the perils of an untamed land.
@@ -738,20 +738,20 @@ This art allows them to temporarily speak as if they had human intellect, though
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### Parciales Warrior / Parciales Beastmaster
+#### Parciales Guerrero / Parciales Beastmaster
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +2           |                     |
-| 4     | 4d6+8    | +3           |                     |
-| 5     | 5d6+10   | +4           | +1 Any              |
-| 6     | 6d6+12   | +5           |                     |
-| 7     | 7d6+14   | +5           | +1 Any              |
-| 8     | 8d6+16   | +6           |                     |
-| 9     | 9d6+18   | +6           |                     |
-| 10    | 10d6+20  | +7           | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +2           |                      |
+| 4     | 4d6+8    | +3           |                      |
+| 5     | 5d6+10   | +4           | +1 Any               |
+| 6     | 6d6+12   | +5           |                      |
+| 7     | 7d6+14   | +5           | +1 Any               |
+| 8     | 8d6+16   | +6           |                      |
+| 9     | 9d6+18   | +6           |                      |
+| 10    | 10d6+20  | +7           | +1 Any               |
 
 #### Beastmaster Art Progression
 
@@ -774,8 +774,8 @@ As the devotee of a sanguinary god, a blood priest has magical poderes for stren
 
 #### Blood Priest Benefits
 
-The Blood Priest exists only as a partial Mago class, to be taken by an Adventurer alongside another partial class.
-A Parciales Warrior/Blood Priest might be a crusader for their god, wielding steel y terror against the evils of this world.
+The Blood Priest exists only as a partial Mago class, to be taken by an Aventurero alongside another partial class.
+A Parciales Guerrero/Blood Priest might be a crusader for their god, wielding steel y terror against the evils of this world.
 A Parciales Experto/Blood Priest might be an inquisitor, investigating dubious figures y sifting out the truth of mysterious events.
 
 All Blood Priests gain Pray as a bonus habilidad, acquiring it at level-0, or level-1 if they already have it at level-0.
@@ -873,20 +873,20 @@ The first time the target takes damage before the end of the next ronda, it suff
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### Parciales Warrior / Parciales Blood Priest
+#### Parciales Guerrero / Parciales Blood Priest
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +2           |                     |
-| 4     | 4d6+8    | +3           |                     |
-| 5     | 5d6+10   | +4           | +1 Any              |
-| 6     | 6d6+12   | +5           |                     |
-| 7     | 7d6+14   | +5           | +1 Any              |
-| 8     | 8d6+16   | +6           |                     |
-| 9     | 9d6+18   | +6           |                     |
-| 10    | 10d6+20  | +7           | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +2           |                      |
+| 4     | 4d6+8    | +3           |                      |
+| 5     | 5d6+10   | +4           | +1 Any               |
+| 6     | 6d6+12   | +5           |                      |
+| 7     | 7d6+14   | +5           | +1 Any               |
+| 8     | 8d6+16   | +6           |                      |
+| 9     | 9d6+18   | +6           |                      |
+| 10    | 10d6+20  | +7           | +1 Any               |
 
 #### Blood Priest Art Progression
 
@@ -909,8 +909,8 @@ Some warriors indulge in unique training methods that draw on arcane forces to e
 
 #### Duelist Benefits
 
-The Duelist is a partial Mago class, meant to be taken by an Adventurer in conjunction with another partial class.
-Parciales Warrior/Duelist is the most common pairing, for a skilled light-armor combatant with high mobility y a number of useful combate techniques.
+The Duelist is a partial Mago class, meant to be taken by an Aventurero in conjunction with another partial class.
+Parciales Guerrero/Duelist is the most common pairing, for a skilled light-armor combatant with high mobility y a number of useful combate techniques.
 Parciales Experto/Duelist might represent an assassin who relies on stealth as much as steel, while a rare few Mago/Duelist combinations speak of adventuring wizards who perhaps have more talent for the sword than for the spell.
 
 All Duelists gain Cortar as a bonus habilidad.
@@ -919,7 +919,7 @@ No Duelist worth the name is entirely incapable of effective use of melee weapon
 The Flaw of Fragility While the canons of the duelist make for an excellent one-on-one combatant, their practitioners spend much less time at raw physical conditioning than their more traditional warrior peers.
 The techniques they use are swift y lethal, but they aren't as generally applicable to enduring harm as are standard training methods.
 
-As such, Parciales Warriors/Parciales Duelists use 1d6 for their hit dice, rather than the Parciales Warrior's usual 1d6+2.
+As such, Parciales Warriors/Parciales Duelists use 1d6 for their hit dice, rather than the Parciales Guerrero's usual 1d6+2.
 Other partial class mixes are unaffected by this flaw.
 
 #### Duelist Artes
@@ -934,7 +934,7 @@ Dual-wielding is practiced by some Duelists, but most prefer the defensive advan
 
 Favored Arma: Choose one specific type of non-unarmed melee weapon.
 You begin play with such a weapon, y when using this type you may use the Favored Arma attack bonus column on the Duelist table to determine your base hit bonus, unless it's already better for some other reason.
-If your second partial class is Parciales Warrior, your class' base hit bonus with the weapon is instead equal to your level.
+If your second partial class is Parciales Guerrero, your class' base hit bonus with the weapon is instead equal to your level.
 You cannot apply this or other Duelist artes to thrown weapons.
 
 #### Other Duelist Artes
@@ -1022,20 +1022,20 @@ This CA can be modified by small shields y your Destreza modifier, but not by ar
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### Parciales Warrior / Parciales Duelist
+#### Parciales Guerrero / Parciales Duelist
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +2           |                     |
-| 4     | 4d6+8    | +3           |                     |
-| 5     | 5d6+10   | +4           | +1 Any              |
-| 6     | 6d6+12   | +5           |                     |
-| 7     | 7d6+14   | +5           | +1 Any              |
-| 8     | 8d6+16   | +6           |                     |
-| 9     | 9d6+18   | +6           |                     |
-| 10    | 10d6+20  | +7           | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +2           |                      |
+| 4     | 4d6+8    | +3           |                      |
+| 5     | 5d6+10   | +4           | +1 Any               |
+| 6     | 6d6+12   | +5           |                      |
+| 7     | 7d6+14   | +5           | +1 Any               |
+| 8     | 8d6+16   | +6           |                      |
+| 9     | 9d6+18   | +6           |                      |
+| 10    | 10d6+20  | +7           | +1 Any               |
 
 #### Duelist Art Progression
 
@@ -1192,20 +1192,20 @@ This defense lasts only long enough to nullify the single instance of damage.
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### Parciales Warrior / Parciales Elementalist
+#### Parciales Guerrero / Parciales Elementalist
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +2           |                     |
-| 4     | 4d6+8    | +3           |                     |
-| 5     | 5d6+10   | +4           | +1 Any              |
-| 6     | 6d6+12   | +5           |                     |
-| 7     | 7d6+14   | +5           | +1 Any              |
-| 8     | 8d6+16   | +6           |                     |
-| 9     | 9d6+18   | +6           |                     |
-| 10    | 10d6+20  | +7           | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +2           |                      |
+| 4     | 4d6+8    | +3           |                      |
+| 5     | 5d6+10   | +4           | +1 Any               |
+| 6     | 6d6+12   | +5           |                      |
+| 7     | 7d6+14   | +5           | +1 Any               |
+| 8     | 8d6+16   | +6           |                      |
+| 9     | 9d6+18   | +6           |                      |
+| 10    | 10d6+20  | +7           | +1 Any               |
 
 #### Parciales Elementalist Artes y Conjuros
 
@@ -1225,13 +1225,13 @@ This defense lasts only long enough to nullify the single instance of damage.
 ### The Experto
 
 Your hero is an expert at some useful habilidad.
-Thieves, diplomats, healers, scholars, explorers, artisans, y other such heroes should pick the Experto class if they wish to focus on developing their special skills y performing tremendous feats of mastery with them.
+Thieves, diplomats, healers, scholars, explorers, artisans, y other such heroes should pick the Experto class if they wish to focus on developing their special habilidades y performing tremendous feats of mastery with them.
 
-Expertos gain the widest variety of non-combate skills y are the quickest to learn more of them.
+Expertos gain the widest variety of non-combate habilidades y are the quickest to learn more of them.
 
-An Experto has an uncanny knack for wielding their skills successfully at a crucial moment, whether or not it's a habilidad they've taken for their specialty.
+An Experto has an uncanny knack for wielding their habilidades successfully at a crucial moment, whether or not it's a habilidad they've taken for their specialty.
 Once per escena, the Experto can reroll a failed non-combate prueba de habilidad, gaining a second chance to yank victory from the jaws of otherwise certain failure.
-Their natural focus on personal development y determined refinement of their skills bleeds through even into those talents they don't make their special domain.
+Their natural focus on personal development y determined refinement of their habilidades bleeds through even into those talents they don't make their special domain.
 
 Expertos are also capable combatants, fully able to hold their own in the midst of a murderous fray.
 It's not unknown for some Expertos to specialize in professions related to martial pursuits, such as an assassin who relies heavily on their superb poderes of stealth y deception to reach their unwary foes.
@@ -1248,7 +1248,7 @@ Parciales Expertos do not receive this ability.
 
 #### Class Ability: Aprendiz Rápido
 
-When you advance a personaje level, you gain an extra habilidad point which may only be spent on gaining or improving non-combate skills or raising attributes.
+When you advance a personaje level, you gain an extra habilidad point which may only be spent on gaining or improving non-combate habilidades or raising attributes.
 You may save this point to spend later if you wish.
 
 Parciales Expertos do receive this ability.
@@ -1283,20 +1283,20 @@ Parciales Expertos do receive this ability.
 | 9     | 9d6      | +4           |                     |
 | 10    | 10d6     | +5           | +1 Any              |
 
-#### Parciales Warrior / Parciales Experto
+#### Parciales Guerrero / Parciales Experto
 
-| Level | Hit Dice | Attack Bonus | Foco Picks                    |
-| ----- | -------- | ------------ | ----------------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + Experto + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any                       |
-| 3     | 3d6+6    | +2           |                               |
-| 4     | 4d6+8    | +3           |                               |
-| 5     | 5d6+10   | +4           | +1 Any                        |
-| 6     | 6d6+12   | +5           |                               |
-| 7     | 7d6+14   | +5           | +1 Any                        |
-| 8     | 8d6+16   | +6           |                               |
-| 9     | 9d6+18   | +6           |                               |
-| 10    | 10d6+20  | +7           | +1 Any                        |
+| Level | Hit Dice | Attack Bonus | Foco Picks                     |
+| ----- | -------- | ------------ | ------------------------------ |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + Experto + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any                        |
+| 3     | 3d6+6    | +2           |                                |
+| 4     | 4d6+8    | +3           |                                |
+| 5     | 5d6+10   | +4           | +1 Any                         |
+| 6     | 6d6+12   | +5           |                                |
+| 7     | 7d6+14   | +5           | +1 Any                         |
+| 8     | 8d6+16   | +6           |                                |
+| 9     | 9d6+18   | +6           |                                |
+| 10    | 10d6+20  | +7           | +1 Any                         |
 
 ### The Healer
 
@@ -1305,8 +1305,8 @@ Instead, they gain specific artes that allow them to mend wounds, cure illnesses
 
 #### Healer Benefits
 
-The Healer class exists only as a partial Mago class, to be taken by an Adventurer along with another partial class.
-Thus, a Parciales Warrior/Parciales Healer might be a grizzled combate medic, a Parciales Experto/Parciales Healer might be an erudite physician gifted in both mundane y magical healing methods, y a Parciales Necromancer/Parciales Healer might be an adept of life y death.
+The Healer class exists only as a partial Mago class, to be taken by an Aventurero along with another partial class.
+Thus, a Parciales Guerrero/Parciales Healer might be a grizzled combate medic, a Parciales Experto/Parciales Healer might be an erudite physician gifted in both mundane y magical healing methods, y a Parciales Necromancer/Parciales Healer might be an adept of life y death.
 
 All Healers gain Curar as a bonus habilidad, acquiring it at level-0, or level-1 if they already have it at level-0.
 A basic grounding in mundane healing techniques is necessary in order to learn their more sophisticated magical artes.
@@ -1407,20 +1407,20 @@ This ability cannot undo damage you intentionally inflict on yourself via some p
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### Parciales Warrior / Parciales Healer
+#### Parciales Guerrero / Parciales Healer
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +2           |                     |
-| 4     | 4d6+8    | +3           |                     |
-| 5     | 5d6+10   | +4           | +1 Any              |
-| 6     | 6d6+12   | +5           |                     |
-| 7     | 7d6+14   | +5           | +1 Any              |
-| 8     | 8d6+16   | +6           |                     |
-| 9     | 9d6+18   | +6           |                     |
-| 10    | 10d6+20  | +7           | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +2           |                      |
+| 4     | 4d6+8    | +3           |                      |
+| 5     | 5d6+10   | +4           | +1 Any               |
+| 6     | 6d6+12   | +5           |                      |
+| 7     | 7d6+14   | +5           | +1 Any               |
+| 8     | 8d6+16   | +6           |                      |
+| 9     | 9d6+18   | +6           |                      |
+| 10    | 10d6+20  | +7           | +1 Any               |
 
 #### Healer Art Progression
 
@@ -1579,20 +1579,20 @@ You may sleep comfortably without shelter or bedding as per the privation rules.
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### Parciales Warrior / Parciales High Mago
+#### Parciales Guerrero / Parciales High Mago
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +2           |                     |
-| 4     | 4d6+8    | +3           |                     |
-| 5     | 5d6+10   | +4           | +1 Any              |
-| 6     | 6d6+12   | +5           |                     |
-| 7     | 7d6+14   | +5           | +1 Any              |
-| 8     | 8d6+16   | +6           |                     |
-| 9     | 9d6+18   | +6           |                     |
-| 10    | 10d6+20  | +7           | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +2           |                      |
+| 4     | 4d6+8    | +3           |                      |
+| 5     | 5d6+10   | +4           | +1 Any               |
+| 6     | 6d6+12   | +5           |                      |
+| 7     | 7d6+14   | +5           | +1 Any               |
+| 8     | 8d6+16   | +6           |                      |
+| 9     | 9d6+18   | +6           |                      |
+| 10    | 10d6+20  | +7           | +1 Any               |
 
 #### Parciales High Mago Artes y Conjuros
 
@@ -1703,7 +1703,7 @@ Some Mago traditions involve no lanzar conjuros at all, restricting their focus 
 
 While these spells y occult poderes are impressive, they tend to come at a cost.
 A Mago must spend so much time focused on their studies y training that they have little time to master any other art.
-Most are notably weak combatants with little ability to survive hardships that would merely wound or weary a Warrior.
+Most are notably weak combatants with little ability to survive hardships that would merely wound or weary a Guerrero.
 
 In addition to this, many traditions have their own specific limits on practitioners.
 Initiates of the High Mago tradition, for example, cannot cast their spells while wearing anything heavier than normal clothing, thus making it impossible for them to wear armor y still wield their spells.
@@ -1715,7 +1715,7 @@ Some campaigns set in historical periods or very low-magic worlds might not incl
 
 Whatever the setting, Mago heroes need to rely on careful planning y a cooperative party to get the most from their talentos.
 
-While potent, the spells they wield are few in number y usually narrow in effect; even the mightiest sorcerer is just not going to be as effective as their Warrior peers in slaying fearsome enemies or their Experto companions in carrying out the mundane activities of stealth, persuasion, or investigation.
+While potent, the spells they wield are few in number y usually narrow in effect; even the mightiest sorcerer is just not going to be as effective as their Guerrero peers in slaying fearsome enemies or their Experto companions in carrying out the mundane activities of stealth, persuasion, or investigation.
 Instead, Mages excel at providing carefully-planned impossibilities, those selective defiances of reality that allow their teammates to pull off incredible schemes or overcome otherwise insurmountable odds.
 
 #### Class Ability: Arcane Tradition
@@ -1729,11 +1729,11 @@ Mageslayers are those specialist combatants who trade a more general proficiency
 
 #### Benefits of the Mageslayer
 
-The Mageslayer is a partial Warrior class that must be joined with a second partial class by an Adventurer.
-As no Mago class is allowed to pair with this profession, this usually means a Parciales Warrior/Mageslayer or Parciales Experto/Mageslayer.
+The Mageslayer is a partial Guerrero class that must be joined with a second partial class by an Aventurero.
+As no Mago class is allowed to pair with this profession, this usually means a Parciales Guerrero/Mageslayer or Parciales Experto/Mageslayer.
 
-Unlike the normal Parciales Warrior class, Mageslayers do not get a bonus combate Foco at first level, nor do they grant a Parciales Warrior's +2 hit points per hit die.
-If their other Parciales class is Warrior, they gain these benefits normally.
+Unlike the normal Parciales Guerrero class, Mageslayers do not get a bonus combate Foco at first level, nor do they grant a Parciales Guerrero's +2 hit points per hit die.
+If their other Parciales class is Guerrero, they gain these benefits normally.
 
 All Mageslayers gain Magic-0 during personaje creation.
 While it cannot be used for item creation or other magical pursuits, it allows them an intellectual understanding of their prey's talentos.
@@ -1803,7 +1803,7 @@ This benefit adds to your Effort as usual, y may allow you to have a higher Magi
 ##### Magebane
 
 You add half your level, rounded up, to all damage you inflict on casters from any source, be it by weapon, Shock, or violent action.
-This does not stack with a Warrior's Golpe Mortal rasgo de clase.
+This does not stack with a Guerrero's Golpe Mortal rasgo de clase.
 
 ##### Share the Pain
 
@@ -1841,20 +1841,20 @@ For the rest of the escena, you gain the benefits of the Apprehend the Arcane Fo
 | 9     | 9d6      | +6           |                     |
 | 10    | 10d6     | +7           | +1 Any              |
 
-#### Parciales Warrior / Parciales Mageslayer
+#### Parciales Guerrero / Parciales Mageslayer
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +2           |                     |
-| 4     | 4d6+8    | +3           |                     |
-| 5     | 5d6+10   | +4           | +1 Any              |
-| 6     | 6d6+12   | +5           |                     |
-| 7     | 7d6+14   | +5           | +1 Any              |
-| 8     | 8d6+16   | +6           |                     |
-| 9     | 9d6+18   | +6           |                     |
-| 10    | 10d6+20  | +7           | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +2           |                      |
+| 4     | 4d6+8    | +3           |                      |
+| 5     | 5d6+10   | +4           | +1 Any               |
+| 6     | 6d6+12   | +5           |                      |
+| 7     | 7d6+14   | +5           | +1 Any               |
+| 8     | 8d6+16   | +6           |                      |
+| 9     | 9d6+18   | +6           |                      |
+| 10    | 10d6+20  | +7           | +1 Any               |
 
 #### Mageslayer Art Progression
 
@@ -2010,20 +2010,20 @@ This ability cannot save a subject that has experienced dismemberment or other e
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### Parciales Warrior / Parciales Necromancer
+#### Parciales Guerrero / Parciales Necromancer
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +2           |                     |
-| 4     | 4d6+8    | +3           |                     |
-| 5     | 5d6+10   | +4           | +1 Any              |
-| 6     | 6d6+12   | +5           |                     |
-| 7     | 7d6+14   | +5           | +1 Any              |
-| 8     | 8d6+16   | +6           |                     |
-| 9     | 9d6+18   | +6           |                     |
-| 10    | 10d6+20  | +7           | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +2           |                      |
+| 4     | 4d6+8    | +3           |                      |
+| 5     | 5d6+10   | +4           | +1 Any               |
+| 6     | 6d6+12   | +5           |                      |
+| 7     | 7d6+14   | +5           | +1 Any               |
+| 8     | 8d6+16   | +6           |                      |
+| 9     | 9d6+18   | +6           |                      |
+| 10    | 10d6+20  | +7           | +1 Any               |
 
 #### Parciales Necromancer Artes y Conjuros
 
@@ -2046,8 +2046,8 @@ The Skinshifter is a partial Mago class that grants the user shapeshifting talen
 
 #### Skinshifter Benefits
 
-Skinshifter is a partial Mago class, meant to be taken by an Adventurer in conjunction with another partial class.
-A Parciales Warrior/Skinshifter might be a shapeshifting assassin or feral savage warrior, while a Parciales Experto/Skinshifter could be an undetectable impostor or con artist.
+Skinshifter is a partial Mago class, meant to be taken by an Aventurero in conjunction with another partial class.
+A Parciales Guerrero/Skinshifter might be a shapeshifting assassin or feral savage warrior, while a Parciales Experto/Skinshifter could be an undetectable impostor or con artist.
 
 All Skinshifters gain Survive-0 as a bonus habilidad, or Survive-1 if they already have Survive-0 as a habilidad.
 
@@ -2121,7 +2121,7 @@ These extra limbs cannot effectively employ extra shields, perform additional at
 Perfect Mimicry: This alternate form can exactly duplicate another creature, provided you either have a lock of their hair, a still-liquid drop of their blood, or ten minutes of observation of them from within five feet.
 Once learned, you need no further samples.
 
-Pliant Flesh: You've mastered your shapeshifting skills, y Change Form can be used as an Rápida action, albeit only once per ronda.
+Pliant Flesh: You've mastered your shapeshifting habilidades, y Change Form can be used as an Rápida action, albeit only once per ronda.
 
 Alternately, it can take as long as a minute but cost no Effort.
 Whenever you spend Effort to shift shape, you heal lost hit points equal to 1d6 plus your level; this does not apply when merely reverting a form's change.
@@ -2181,20 +2181,20 @@ It can see up to sixty feet while underwater even in the absence of normal light
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### Parciales Warrior / Parciales Skinshifter
+#### Parciales Guerrero / Parciales Skinshifter
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +2           |                     |
-| 4     | 4d6+8    | +3           |                     |
-| 5     | 5d6+10   | +4           | +1 Any              |
-| 6     | 6d6+12   | +5           |                     |
-| 7     | 7d6+14   | +5           | +1 Any              |
-| 8     | 8d6+16   | +6           |                     |
-| 9     | 9d6+18   | +6           |                     |
-| 10    | 10d6+20  | +7           | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +2           |                      |
+| 4     | 4d6+8    | +3           |                      |
+| 5     | 5d6+10   | +4           | +1 Any               |
+| 6     | 6d6+12   | +5           |                      |
+| 7     | 7d6+14   | +5           | +1 Any               |
+| 8     | 8d6+16   | +6           |                      |
+| 9     | 9d6+18   | +6           |                      |
+| 10    | 10d6+20  | +7           | +1 Any               |
 
 #### Skinshifter Artes y Form Bonus
 
@@ -2217,8 +2217,8 @@ This partial Mago class allows a PC to subtly manipulate the thoughts of others 
 
 #### Thought Noble Benefits
 
-A Thought Noble exists only as a partial Mago class, to be taken by an Adventurer alongside another partial class.
-A Parciales Warrior/Thought Noble might be a cunning duelist who chooses his enemies with uncanny foreknowledge, while a Parciales High Mago/
+A Thought Noble exists only as a partial Mago class, to be taken by an Aventurero alongside another partial class.
+A Parciales Guerrero/Thought Noble might be a cunning duelist who chooses his enemies with uncanny foreknowledge, while a Parciales High Mago/
 Thought Noble might be an arcanist who has managed to unearth the secrets of these psychic artes in the course of their own studies.
 
 All Thought Nobles gain Descubrir as a bonus habilidad, acquiring it at level-0, or level-1 if they already have it at level-0.
@@ -2346,20 +2346,20 @@ This forced ignorance lasts for up to a escena; at its end, the target will have
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### Parciales Warrior / Parciales Thought Noble
+#### Parciales Guerrero / Parciales Thought Noble
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +2           |                     |
-| 4     | 4d6+8    | +3           |                     |
-| 5     | 5d6+10   | +4           | +1 Any              |
-| 6     | 6d6+12   | +5           |                     |
-| 7     | 7d6+14   | +5           | +1 Any              |
-| 8     | 8d6+16   | +6           |                     |
-| 9     | 9d6+18   | +6           |                     |
-| 10    | 10d6+20  | +7           | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +2           |                      |
+| 4     | 4d6+8    | +3           |                      |
+| 5     | 5d6+10   | +4           | +1 Any               |
+| 6     | 6d6+12   | +5           |                      |
+| 7     | 7d6+14   | +5           | +1 Any               |
+| 8     | 8d6+16   | +6           |                      |
+| 9     | 9d6+18   | +6           |                      |
+| 10    | 10d6+20  | +7           | +1 Any               |
 
 #### Thought Noble Artes
 
@@ -2382,8 +2382,8 @@ Adepts of fist y bodily discipline, the Juramentado are a partial Mago class ded
 
 #### Juramentado Benefits
 
-The Juramentado class exists only as a partial Mago class, to be taken by an Adventurer along with another partial class.
-Thus, a Parciales Warrior/Parciales Juramentado might be a hardened temple warrior-monk, a Parciales Experto/Parciales Juramentado might be a sage teacher of religious or philosophical truths, y a Parciales Elementalist/Parciales Juramentado might be a mountain sage who wields the elemental forces of nature.
+The Juramentado class exists only as a partial Mago class, to be taken by an Aventurero along with another partial class.
+Thus, a Parciales Guerrero/Parciales Juramentado might be a hardened temple warrior-monk, a Parciales Experto/Parciales Juramentado might be a sage teacher of religious or philosophical truths, y a Parciales Elementalist/Parciales Juramentado might be a mountain sage who wields the elemental forces of nature.
 
 Regardless of classes, a Juramentado's hit dice can't be worse than 1d6 per level thanks to Martial Style.
 
@@ -2496,20 +2496,20 @@ Once per escena, you may Commit Effort for the día as an Instantánea action to
 | 9     | 9d6-9    | +1           |            |
 | 10    | 10d6-10  | +2           | +1 Any     |
 
-#### Parciales Warrior / Parciales Juramentado
+#### Parciales Guerrero / Parciales Juramentado
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +2           |                     |
-| 4     | 4d6+8    | +3           |                     |
-| 5     | 5d6+10   | +4           | +1 Any              |
-| 6     | 6d6+12   | +5           |                     |
-| 7     | 7d6+14   | +5           | +1 Any              |
-| 8     | 8d6+16   | +6           |                     |
-| 9     | 9d6+18   | +6           |                     |
-| 10    | 10d6+20  | +7           | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +2           |                      |
+| 4     | 4d6+8    | +3           |                      |
+| 5     | 5d6+10   | +4           | +1 Any               |
+| 6     | 6d6+12   | +5           |                      |
+| 7     | 7d6+14   | +5           | +1 Any               |
+| 8     | 8d6+16   | +6           |                      |
+| 9     | 9d6+18   | +6           |                      |
+| 10    | 10d6+20  | +7           | +1 Any               |
 
 #### Juramentado Artes y Unarmed Abilities
 
@@ -2526,13 +2526,13 @@ Once per escena, you may Commit Effort for the día as an Instantánea action to
 | 9     | +4                | 1d10+2         | 4/15          |                                                         |
 | 10    | +5                | 1d10+3         | 4/15          | Any One                                                 |
 
-### The Warrior
+### The Guerrero
 
-The Warrior is a hero born to the blade, a man or woman gifted with a superb capacity for physical violence.
+The Guerrero is a hero born to the blade, a man or woman gifted with a superb capacity for physical violence.
 Savage barbarians, hardened mercenaries, courageous young farm boys, y ordinary laborers who just happen to have an undiscovered capacity for massive bloodshed all might qualify as Warriors.
 
 Warriors aren't all formal soldiers or recognized veterans of the blade.
-Any adventurer who excels in dealing with their problems through violence might qualify as a Warrior, however peaceful their background.
+Any adventurer who excels in dealing with their problems through violence might qualify as a Guerrero, however peaceful their background.
 It's possible that their very talent for killing was what forced them out of their old life after some terrible event or awful encounter compelled them to recognize their gifts.
 
 Warriors have more hit points than heroes of other class, y are capable of surviving wounds y hardships that would kill an ordinary man.
@@ -2541,71 +2541,71 @@ No Parciales Warriors even have the ability to ensure a hit or force a miss by a
 
 #### Class Ability: Golpe Mortal
 
-Whenever a Warrior inflicts damage with any attack, spell, or special ability they may add half their personaje level, rounded up, to the damage done.
+Whenever a Guerrero inflicts damage with any attack, spell, or special ability they may add half their personaje level, rounded up, to the damage done.
 This damage is also added to any Shock they may inflict.
 
-Combined with Focos meant to improve Shock attacks such as Armsmaster, Close Combatant, or Shocking Assault, this ability ensures that an experienced Warrior will almost always kill any ordinary human soldier or minor monster, regardless of their attack roll result.
+Combined with Focos meant to improve Shock attacks such as Armsmaster, Close Combatant, or Shocking Assault, this ability ensures that an experienced Guerrero will almost always kill any ordinary human soldier or minor monster, regardless of their attack roll result.
 
 Parciales Warriors do not get this ability.
 
 #### Class Ability: Suerte del Veterano
 
-Once per escena, as an Instantánea action, the Warrior may turn a missed attack they have made into a hit.
+Once per escena, as an Instantánea action, the Guerrero may turn a missed attack they have made into a hit.
 Alternately, they may turn a successful attack against them into a miss, also as an Instantánea action.
 
 This ability is particularly lethal when used with the Make a Ataque Preparado action y leveled against weaker monsters or ordinary human warriors.
 
 Only one exercise of this ability is possible in a escena, either to force a miss or ensure a hit on a foe; both options may not be employed in the same fight.
 
-A Warrior may use this ability with crew-served weapons they are assisting in firing.
+A Guerrero may use this ability with crew-served weapons they are assisting in firing.
 This ability cannot be used to negate environmental damage or damage done to a vehicle or mount they are riding.
 
 Parciales Warriors do not get this ability.
 
-#### No Parciales Warrior
+#### No Parciales Guerrero
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +3           |                     |
-| 4     | 4d6+8    | +4           |                     |
-| 5     | 5d6+10   | +5           | +1 Any              |
-| 6     | 6d6+12   | +6           |                     |
-| 7     | 7d6+14   | +7           | +1 Any              |
-| 8     | 8d6+16   | +8           |                     |
-| 9     | 9d6+18   | +9           |                     |
-| 10    | 10d6+20  | +10          | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +3           |                      |
+| 4     | 4d6+8    | +4           |                      |
+| 5     | 5d6+10   | +5           | +1 Any               |
+| 6     | 6d6+12   | +6           |                      |
+| 7     | 7d6+14   | +7           | +1 Any               |
+| 8     | 8d6+16   | +8           |                      |
+| 9     | 9d6+18   | +9           |                      |
+| 10    | 10d6+20  | +10          | +1 Any               |
 
-#### Parciales Mago / Parciales Warrior
+#### Parciales Mago / Parciales Guerrero
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Any + 1 Warrior |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +2           |                     |
-| 4     | 4d6+8    | +3           |                     |
-| 5     | 5d6+10   | +4           | +1 Any              |
-| 6     | 6d6+12   | +5           |                     |
-| 7     | 7d6+14   | +5           | +1 Any              |
-| 8     | 8d6+16   | +6           |                     |
-| 9     | 9d6+18   | +6           |                     |
-| 10    | 10d6+20  | +7           | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Any + 1 Guerrero |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +2           |                      |
+| 4     | 4d6+8    | +3           |                      |
+| 5     | 5d6+10   | +4           | +1 Any               |
+| 6     | 6d6+12   | +5           |                      |
+| 7     | 7d6+14   | +5           | +1 Any               |
+| 8     | 8d6+16   | +6           |                      |
+| 9     | 9d6+18   | +6           |                      |
+| 10    | 10d6+20  | +7           | +1 Any               |
 
-#### Parciales Warrior / Parciales Experto
+#### Parciales Guerrero / Parciales Experto
 
-| Level | Hit Dice | Attack Bonus | Foco Picks                      |
-| ----- | -------- | ------------ | ------------------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any + 1 Experto |
-| 2     | 2d6+4    | +2           | + 1 Any                         |
-| 3     | 3d6+6    | +2           |                                 |
-| 4     | 4d6+8    | +3           |                                 |
-| 5     | 5d6+10   | +4           | +1 Any                          |
-| 6     | 6d6+12   | +5           |                                 |
-| 7     | 7d6+14   | +5           | +1 Any                          |
-| 8     | 8d6+16   | +6           |                                 |
-| 9     | 9d6+18   | +6           |                                 |
-| 10    | 10d6+20  | +7           | +1 Any                          |
+| Level | Hit Dice | Attack Bonus | Foco Picks                       |
+| ----- | -------- | ------------ | -------------------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any + 1 Experto |
+| 2     | 2d6+4    | +2           | + 1 Any                          |
+| 3     | 3d6+6    | +2           |                                  |
+| 4     | 4d6+8    | +3           |                                  |
+| 5     | 5d6+10   | +4           | +1 Any                           |
+| 6     | 6d6+12   | +5           |                                  |
+| 7     | 7d6+14   | +5           | +1 Any                           |
+| 8     | 8d6+16   | +6           |                                  |
+| 9     | 9d6+18   | +6           |                                  |
+| 10    | 10d6+20  | +7           | +1 Any                           |
 
 ### The Wise
 
@@ -2618,11 +2618,11 @@ Some of these Wise may have very minor or subtle magical poderes suitable to a l
 In general, the Wise class is usually only viable in a low- or no-magic setting where their limited poderes are still more than almost anyone else has access to.
 If standard magic exists in your campaign the Wise may not offer enough to appeal to players.
 
-Benefits of the Wise The Wise is a partial Experto class that must be taken by an Adventurer with another partial class.
+Benefits of the Wise The Wise is a partial Experto class that must be taken by an Aventurero with another partial class.
 It's generally suited for low-magic campaigns, but strictly mundane versions of it may pass muster for a no-magic setting.
 
 While the Wise count as a partial Experto class for other purposes, they do not gain the advantage of the partial Experto's Aprendiz Rápido rasgo de clase or the bonus non-combate Foco that a partial Experto normally gets at first level.
-An Adventurer who is a standard partial Experto/partial Wise does get these perks, however.
+An Aventurero who is a standard partial Experto/partial Wise does get these perks, however.
 
 All Wise gain level-0 in a bonus habilidad appropriate to their concept, be it Pray, Know, Magic, Survive, or some other habilidad that makes sense to the GM.
 
@@ -2666,7 +2666,7 @@ Personal Impunity: You bear signs of sanctity, y physically harming you is consi
 Only the most vicious or desperate humans will initiate violence against you, though any will fight if you attack them.
 Hostile groups will hesitate to attack your companions unless provoked.
 
-Skilled: Gain three habilidad points to spend on any non-combate skills, up to the maximum habilidad level allowed by your personaje level.
+Skilled: Gain three habilidad points to spend on any non-combate habilidades, up to the maximum habilidad level allowed by your personaje level.
 This art may be taken more than once.
 
 ##### Divination Artes
@@ -2763,20 +2763,20 @@ Only one war curse can be applied at a time.
 | 9     | 9d6      | +1           |            |
 | 10    | 10d6     | +2           | +1 Any     |
 
-#### Parciales Warrior / Parciales Wise
+#### Parciales Guerrero / Parciales Wise
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6+2    | +1           | + 1 Warrior + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any             |
-| 3     | 3d6+6    | +2           |                     |
-| 4     | 4d6+8    | +3           |                     |
-| 5     | 5d6+10   | +4           | +1 Any              |
-| 6     | 6d6+12   | +5           |                     |
-| 7     | 7d6+14   | +5           | +1 Any              |
-| 8     | 8d6+16   | +6           |                     |
-| 9     | 9d6+18   | +6           |                     |
-| 10    | 10d6+20  | +7           | +1 Any              |
+| Level | Hit Dice | Attack Bonus | Foco Picks           |
+| ----- | -------- | ------------ | -------------------- |
+| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
+| 2     | 2d6+4    | +2           | + 1 Any              |
+| 3     | 3d6+6    | +2           |                      |
+| 4     | 4d6+8    | +3           |                      |
+| 5     | 5d6+10   | +4           | +1 Any               |
+| 6     | 6d6+12   | +5           |                      |
+| 7     | 7d6+14   | +5           | +1 Any               |
+| 8     | 8d6+16   | +6           |                      |
+| 9     | 9d6+18   | +6           |                      |
+| 10    | 10d6+20  | +7           | +1 Any               |
 
 #### Example Art Progressions For Different Types of Wise
 
@@ -2808,12 +2808,12 @@ A new personaje may choose one Foco of any kind.
 Warriors y Parciales Warriors may select another combate-related Foco, y Expertos y Parciales Expertos may select another non-combate-related Foco.
 If a Foco is ambiguous, the GM decides whether or not it falls into a particular category for the PC.
 
-### Foco List
+### Lista de Focos
 
 The Focos below are common to most fantasy settings.
 Others might be added to support particular campaigns.
 
-#### Alert
+#### Alerta
 
 You are keenly aware of your surroundings y virtually impossible to take unaware.
 
@@ -2834,7 +2834,7 @@ You can use a shield while casting, provided your other hand is empty for gestur
 Level 2: You can cast spells while wearing armor of any Impedimenta.
 You've also learned to cast spells while both your hands are full, though not bound.
 
-#### Armsmaster
+#### Maestro de Armas
 
 You have an unusual competence with thrown weapons y melee attacks.
 This Foco' benefits do not apply to unarmed attacks or nonthrown projectile weapons.
@@ -2861,7 +2861,7 @@ Level 2: The first mod you add to an item requires no Maintenance y only half th
 This benefit is in addition to the benefits of installing a mod in masterwork gear you build.
 You automatically succeed at any attempt to build masterwork gear, y once per month you can reduce a created mod's salvage cost by one further unit, down to a minimum of zero.
 
-#### Assassin
+#### Asesino
 
 You are practiced at sudden murder, y have certain advantages in carrying out an Ataque de Ejecución.
 
@@ -2873,7 +2873,7 @@ Level 2: You can take a Acción de Movimiento on the same ronda as you make an A
 You may split this Acción de Movimiento when making an Ataque de Ejecución, taking part of it before you murder your target y part of it afterwards.
 This movement happens too quickly to alert a victim or to be hindered by bodyguards.
 
-#### Authority
+#### Autoridad
 
 You have an uncanny kind of carisma about you, one that makes others instinctively follow your instructions y further your causes.
 At level 1, this is a knack of charm y personal magnetism, while level 2 might suggest latent magical poderes or an ancient bloodline of sorcerous rule.
@@ -2888,7 +2888,7 @@ Level 2: Those who follow you are fired with confidence.
 Any PNJ being directly led by you gains a Moral y hit roll bonus equal to your Lead habilidad y a +1 bonus on all pruebas de habilidad.
 Your followers y henchmen will not act against your interests unless under extreme pressure.
 
-#### Close Combatant
+#### Combate Cerrado
 
 You've had all too much practice at close-in fighting y desperate struggles with drawn blades.
 You're extremely skilled at avoiding injury in melee combate, y at level 2 you can dodge through a melee scrum without fear of being knifed in passing.
@@ -2900,7 +2900,7 @@ You ignore Shock damage from melee assailants, even if you're unarmored at the t
 Level 2: The Shock damage from your melee attacks treats all targets as if they were CA 10.
 The Retirada de Combate combate action is treated as an Rápida action for you y can be performed freely.
 
-#### Connected
+#### Conectado
 
 You're remarkably gifted at making friends y forging ties with the people around you.
 Wherever you go, you always seem to know somebody useful to your ends.
@@ -2912,7 +2912,7 @@ You can call on one favor per game día y the GM decides how far they'll go for 
 Level 2: Once per game session, if it's not entirely implausible, you meet someone you know who is willing to do modest favors for you.
 You can decide when y where you want to meet this person, but the GM decides who they are y what they can do for you.
 
-#### Cultured
+#### Culturizado
 
 Through wide travel, careful observation, or extensive study, you've obtained a wide experience of the cultures of your region y an ability to navigate their customs, laws, y languages.
 You know what to do y say to impress others with the reasonableness of your wishes.
@@ -2924,7 +2924,7 @@ Once per game día, your polished ways automatically gain a minor favor from an 
 
 Level 2: Once per game session, reroll a failed social prueba de habilidad as you use your cultural knowledge to push your interlocutor toward the desired result.
 
-#### Die Hard
+#### Difícil de Matar
 
 You are surprisingly hard to kill.
 You can survive injuries or bear up under stresses that would incapacitate a less determined hero.
@@ -2936,7 +2936,7 @@ You automatically stabilize if Herido Mortalmente, provided you have not been in
 Level 2: The first time each día that you are reduced to zero hit points by an injury, you instead survive with one hit point remaining.
 This ability can't save you from large-scale, instantly-lethal trauma.
 
-#### Deadeye
+#### Puntería Mortal
 
 You have a gift with ranged weapons.
 While this talent most commonly applies to bows, it is also applicable to thrown weapons or other ranged weapons that can be used with the Disparar habilidad.
@@ -2951,7 +2951,7 @@ Level 2: You can reload crossbows or other slow-loading weapons as an Rápida ac
 You can use ranged weapons of any size in melee without penalty.
 Once per escena, as an Rápida action when target shooting at an inanimate, non-creature target, you automatically hit unless you roll a 2 on your Disparar prueba de habilidad or the shot is physically impossible.
 
-#### Dealmaker
+#### Negociador
 
 You have an uncanny ability to sniff out traders y find good deals, licit or otherwise.
 Even those who might not normally be disposed to bargain with you can sometimes be persuaded to pause y negotiate, if you have something they want.
@@ -2963,7 +2963,7 @@ Finding a marginally possible service, like an assassin willing y able to target
 Level 2: Once per session, target a sentient who is not just then trying to kill you or your allies y make a request of it that it can comprehend.
 If it's at all plausible for it to make such terms, it will do so for a price or favor it thinks you can grant, though the price for significant favors might be dear.
 
-#### Developed Atributo
+#### Atributo Desarrollado
 
 Your hero has a remarkable degree of development to one or more of their attributes.
 This may be derived from an eldritch bloodline, native brilliance, or sheer, stubborn determination.
@@ -2973,7 +2973,7 @@ Level 1: Choose an attribute; its modifier is increased by +1, up to a maximum o
 The actual score does not change, but the modifier increases, y may increase again if later advancement improves the attribute enough.
 You can choose this Foco more than once to improve different attributes.
 
-#### Diplomatic Grace
+#### Gracia Diplomática
 
 Your habilidad at personal negotiations is enormous y uncanny.
 Some might even think it supernatural in nature.
@@ -2986,7 +2986,7 @@ Level 2: Once per día, silently consecrate a bargain; the target must make a Me
 Most PNJs won't even try to break it.
 The deal must be for something specific y time-limited, y not an open-ended bargain.
 
-#### Gifted Chirurgeon
+#### Cirujano
 
 You have an unusual gift for saving Herido Mortalmente allies y quickening the natural recovery of the wounded in your care.
 
@@ -2999,7 +2999,7 @@ Level 2: Your curative gifts count as magical healing.
 You can heal 1d6+Curar habilidad in damage to an adjacent wounded ally as a Acción Principal, potentially reviving them without any lingering Frailty.
 Each such application of healing adds 1 Estrés Corporal to the target, y the gift cannot be used on targets already at their maximum Estrés Corporal.
 
-#### Henchkeeper
+#### Contratista de Secuaces
 
 You have a distinct knack for picking up lost souls who willingly do your bidding.
 You might induce them with promises of money, power, excitement, sex, or some other prize that you may or may not eventually grant.
@@ -3019,7 +3019,7 @@ Level 2: Your henchmen are remarkably loyal y determined, y will fight for you a
 Whether through natural competence or their devotion to you, they're treated as 2 DG combatants from their culture.
 You can make faithful henchmen out of skilled y highly-capable PNJs, but this requires that you actually have done them some favor or help that would reasonably earn such fierce loyalty.
 
-#### Impervious Defense
+#### Defensa Impenetrable
 
 Whether through uncanny reflexes, remarkable luck, supernatural heritage, or magical talent, you have natural defenses equivalent to high-quality armor.
 The benefits of this Foco don't stack with armor, though Destreza or shield modifiers apply.
@@ -3032,7 +3032,7 @@ Environmental damage, falling damage, or other harm that couldn't be forfended b
 #### Impostor
 
 You are exceedingly skilled at presenting yourself as something you are not, including disguises, voice mimicry, y lightning-fast wardrobe changes.
-Some impostors rely on the acting skills of Perform, while others lean more to the nefarious tricks of Sigilo.
+Some impostors rely on the acting habilidades of Perform, while others lean more to the nefarious tricks of Sigilo.
 
 Level 1: Gain Perform or Sigilo as a bonus habilidad.
 Once per escena, reroll any failed prueba de habilidad or tirada de salvación related to maintaining an imposture or disguise.
@@ -3042,7 +3042,7 @@ You can change this identity with a week's worth of effort in building a new one
 Level 2: You can alter your clothing y armor such that a single Acción Principal lets you swap between any of three chosen appearances.
 In addition to your original false identity, you can establish a new false identity in each city or significant community you spend at least a día in.
 
-#### Lucky
+#### Suerte
 
 Some fund of remarkable luck has preserved your life at least once in the past, y continues to give you an edge in otherwise hopeless situations.
 This luck does not favor the already-blessed; this Foco can only be taken by a PC with at least one attribute modifier of -1 or less.
@@ -3054,7 +3054,7 @@ Level 2: Once per session, in a situation of need or peril, you can trust to you
 On a 2 or more, something fortunate will happen to further your goal, provide an escape from immediate peril, or otherwise give you an advantage you need, if not immediate victory.
 On a 1, the situation will immediately grow much worse, as the GM sees fit.
 
-#### Nullifier
+#### Anulador Mágico
 
 Something about your hero interferes with easy use of magic on them.
 It may be a strangely powerful birth blessing, a particular supernatural bloodline, or simple occult incompatibility.
@@ -3067,7 +3067,7 @@ The first failed tirada de salvación against a magical effect you suffer in a d
 Level 2: Once per día, as an Instantánea action, you are simply not affected by an unwanted magical effect or supernatural monstrous ability, even if it wouldn't normally allow a tirada de salvación.
 Immunity to a persistent effect lasts for the rest of the escena.
 
-#### Poisoner
+#### Envenenador
 
 You are a skilled poisoner, capable of compounding toxins out of readily-available flora y minerals.
 It takes an hour to brew a poison, y you can keep as many doses fresh as you have levels.
@@ -3085,18 +3085,18 @@ Any attempt to detect or save against your poisons takes a penalty equal to your
 Your ingested poisons count as an Ataque de Ejecución against unsuspecting targets, with Curar used for the Física tirada de salvación penalty y 1d6 damage per level done on a success.
 Such poisons can be non-lethal at your discretion.
 
-#### Polymath
+#### Erudito
 
-You have a passing acquaintance with a vast variety of practical skills y pastimes, y can make a modest attempt at almost any exercise of habilidad or artisanry.
+You have a passing acquaintance with a vast variety of practical habilidades y pastimes, y can make a modest attempt at almost any exercise of habilidad or artisanry.
 Note that the phantom habilidad levels granted by this Foco don't stack with normal habilidad levels or give a habilidad purchase discount.
 Only Expertos or Parciales Expertos can take this Foco.
 
 Level 1: Gain any one bonus habilidad.
-You treat all non-combate skills as if they were at least level-0 for purposes of pruebas de habilidad, even if you lack them entirely.
+You treat all non-combate habilidades as if they were at least level-0 for purposes of pruebas de habilidad, even if you lack them entirely.
 
-Level 2: You treat all non-combate skills as if they were at least level-1 for purposes of pruebas de habilidad.
+Level 2: You treat all non-combate habilidades as if they were at least level-1 for purposes of pruebas de habilidad.
 
-#### Rider
+#### Jinete
 
 Anyone with any level of Montar habilidad can fight competently on horseback or keep their mount healthy.
 You have an almost supernatural bond with your steeds, however, y can push them beyond normal limits.
@@ -3110,7 +3110,7 @@ Once per escena, reroll any failed Montar prueba de habilidad.
 You can telepathically send y receive simple warnings, thoughts, y commands to y from your steed so long as it's within two hundred feet.
 You can so bond with one steed at a time, taking an hour to do so.
 
-#### Shocking Assault
+#### Asalto Chocante
 
 You're extremely dangerous to enemies around you.
 The ferocity of your melee attacks stresses y distracts enemies even when your blows don't draw blood.
@@ -3121,7 +3121,7 @@ The Shock damage of your weapon treats all targets as if they were CA 10, assumi
 Level 2: In addition, you gain a +2 bonus to the Shock damage rating of all melee weapons y unarmed attacks that do Shock.
 As usual, regular hits never do less damage than this Shock would do on a miss.
 
-#### Sniper's Eye
+#### Puntería de Francotirador
 
 You are an expert at placing a thrown knife or arrow on an unsuspecting target.
 These special benefits only apply when making an Ataque de Ejecución with a bow, arcabuz, or thrown weapon.
@@ -3133,7 +3133,7 @@ Level 2: You don't miss ranged Execution Attacks.
 A target hit by one takes a -4 penalty on the Física tirada de salvación to avoid immediate mortal injury.
 Even if the save is successful, the target takes double the normal damage inflicted by the attack.
 
-#### Special Origin
+#### Origen Especial
 
 Heroes in this game are assumed to be human, or close enough as to make no real difference.
 PJs who want to belong to some more exotic species or demihuman kind can pick the origin Foco appropriate to their chosen species, such as those given in the bestiary chapter for different types of creatures.
@@ -3144,18 +3144,18 @@ Even if elves y dwarves do exist in the campaign world, the GM is not obliged to
 Note also that a PC who just wants to be different without asking for any special mechanical benefits does not need to buy any special Foco.
 If their particular demihuman or alien has no real advantages over a human, then they can just proclaim their nature as such, assuming the GM allows such beings in their campaign.
 
-#### Specialist
+#### Especialista
 
 You are remarkably talented at a particular habilidad.
 Whether a marvelous cat burglar, a famed athlete, a brilliant scholar, or some other savant, your expertise is extremely reliable.
-You may take this Foco more than once for different skills.
+You may take this Foco more than once for different habilidades.
 
 Level 1: Gain any habilidad as a bonus, except for Magic, Cortar, Disparar, or Golpear.
 Roll 3d6 y drop the lowest die for all pruebas de habilidad in this habilidad.
 
 Level 2: Roll 4d6 y drop the two lowest dice for all pruebas de habilidad in this habilidad.
 
-#### Spirit Familiar
+#### Espíritu familiar
 
 You have a minor spirit, devil, construct, magical beast, or other creature as a devoted companion.
 While its talentos are limited, it is absolutely loyal to you.
@@ -3172,7 +3172,7 @@ This level may be taken more than once, adding two additional options each time.
 
 - It has hit points equal to three times your level - It gains the ability to attack with a hit bonus equal to half your level, rounded up, doing 1d8 damage on a hit with no Shock - It gains a +1 prueba de habilidad bonus y can apply it to a range of situations equivalent to one normal human background - It gains another shape of your choice which it can adopt or discard as an Rápida action - It can hover or fly at its usual rango de movimiento - It can communicate freely with others in any language you know
 
-#### Trapmaster
+#### Trampero
 
 You have uncommon expertise in handling traps y snares, both mundane ones y the magical perils sometimes found in dungeons or the lairs of sorcerers.
 You know how to improvise traps with materials you easily carry.
@@ -3188,7 +3188,7 @@ Level 2: You know secrets for unraveling even magical traps or arcane hazards th
 Once per escena, your efforts count as an Extirpate Arcana spell against the trap or hazard, cast as if a Mago of twice your level, with any relevant prueba de habilidad being Int/Descubrir or Des/Descubrir.
 This ability can be used against any stationary magical effect that's susceptible to being dispelled by Extirpate Arcana.
 
-#### Unarmed Combatant
+#### Combate sin Armas
 
 Your empty hands are more dangerous than swords in the grip of the less gifted.
 Your unarmed attacks are counted as melee weapons when it comes to binding up opponents wielding bows y similar ranged long arms, though you need at least one hand free to do so.
@@ -3202,7 +3202,7 @@ At Golpear-1 or better, they have the Shock quality equal to your Golpear habili
 
 Level 2: Even on a miss with a Golpear attack, you do an unmodified 1d6 damage, plus any Shock that the blow might inflict on the target.
 
-#### Unique Gift
+#### Regalo Único
 
 Your hero has some unusual ability or magical knack that can't be adequately described by an existing Foco.
 This choice is a catchall meant to represent a special power that's in some way worth a Foco pick.
@@ -3212,7 +3212,7 @@ This will vary from table to table y from campaign to campaign; an innate abilit
 
 As with any power, the group should be willing to reconsider the gift if it turns out to be exceptionally weak in play or a stronger power than was anticipated.
 
-#### Well Met
+#### Bien Hallado
 
 You have a striking ability to charm y pacify people y creatures you've just met.
 Once they get to know you, however, their opinions are more likely to be based on experience; this Foco works only once on a target.
@@ -3223,7 +3223,7 @@ Even hostile encountered beings will usually give the party a ronda to parley be
 Level 2: Once per game session, when a reaction roll is made, cause the subject to be as friendly y helpful to you y your party as it's plausibly possible for them to be.
 It's up to the GM to decide why the creature becomes so; it might be mistaken about your nature, or find you hilarious, or perhaps want a favor from you y your allies.
 
-#### Whirlwind Assault
+#### Asalto Torbellino
 
 You are a frenzy of bloody havoc in melee combate, y can hack down numerous lesser foes in close combate… assuming you survive being surrounded.
 
@@ -3232,7 +3232,7 @@ Once per escena, as an Rápida action, apply your Shock damage to all foes withi
 
 Level 2: The first time you kill someone in a ronda with a normal attack, either with its rolled damage on a hit or with the Shock damage it inflicts, instantly gain a second attack on any target within range using any Ready weapon you have.
 
-#### Xenoblooded
+#### Sangre Xeno
 
 You have been both blessed y cursed by some exotic supernatural or alien bloodline.
 
@@ -3246,7 +3246,7 @@ Other gifts may exist.
 - You are nourished by invisible radiations y need neither eat, sleep, nor breathe.
   You can see clearly even in the absence of any light.
 
-#### Valiant Defender
+#### Defensor Valiente
 
 You are a bodyguard, shieldbearer, or other gifted defender of others, accustomed to the roil of bloody battle y desperate struggle.
 You have an exceptional ability to shield your allies from the attacks of those who would slay them.
@@ -3261,11 +3261,11 @@ Level 2: The first Screen Ally prueba de habilidad you make in a ronda is always
 Gain +2 CA while screening someone.
 You can screen against foes as large as ogres or oxen.
 
-## Final Character Creation Steps
+## Finalización de la Creación de Personaje
 
 The player now records their personaje's final statistics y chooses their name y current goal.
 
-### Record Maximum Hit Points
+### Apuntar los Puntos de Golpe Máximos
 
 Your personaje's hit points measure their distance from defeat or death.
 If your personaje is reduced to zero hit points, they are either dying or incapacitated based on the nature of the injury.
@@ -3276,14 +3276,14 @@ The final value for a given die cannot be less than 1 hit point.
 
 A personaje gains hit points as they advance in personaje level, rerolling their prior levels y taking the new score if it's higher, as explained in the rules section.
 
-### Record Attack Bonus
+### Apuntar el Bono de Ataque
 
 Your personaje has a certain degree of basic combate competence based on their class.
 This bonus increases as you advance in personaje levels y is added to your attack roll.
 
 A new personaje's attack bonus is usually +0, though No Parciales Warriors start with a +1 base attack bonus.
 
-### Record Tiradas de Salvación
+### Apuntar las Tiradas de Salvación
 
 When faced with unusual dangers such as fireball explosions, toxic darts, pit traps, or magical curses, the personaje may need to make a tirada de salvación to resist or mitigate the peril.
 Tiradas de salvación are rolled on a d20 y are explained in the rules section.
@@ -3302,36 +3302,36 @@ A new personaje's Luck save target is always 15.
 
 A personaje's save targets all decrease by 1 point each time they advance an experience level.
 
-### Pick a Free Skill
+### Elige una Habilidad Gratuíta
 
 Your personaje has developed some side interest that may be unrelated to your background or class.
 You can pick any one habilidad of your choice.
 This habilidad pick is gained at level-0, or level-1 if it's already level-0.
 You cannot pick a habilidad that is already at level-1.
 
-### Mages Choose Starting Conjuros
+### Los Magos Eligen los Conjuros Iniciales
 
 Spellcasting full Mages begin play knowing four first-level spells y partial Mages begin play knowing two.
 Adventurers with two partial lanzar conjuros Mago classes, such as a partial Necromancer/partial High Mago know four.
 These spells may be chosen from any spell list available to them.
 A novice High Mago, for example, would pick first-level spells from the Alta Magia spell list, while a new Elementalist could pick them from either the Alta Magia or Elementalist spells.
 
-### Choose Starting Languages
+### Elegir los Idiomas Iniciales
 
 Your PC begins play speaking the lingua franca of the campaign's current city along with their native tongue if it happens to be different.
-They also have fluency in additional languages based on their Know or Connect skills.
+They also have fluency in additional languages based on their Know or Connect habilidades.
 Either habilidad at level-0 grants one extra language, or two extra if it's at level-1.
-Thus, a PC with both Know-1 y Connect-1 skills could pick four additional languages.
+Thus, a PC with both Know-1 y Connect-1 habilidades could pick four additional languages.
 
 PJs can learn additional languages to a conversational level by spending a few months immersed in it or studying it diligently during downtime.
 Obtaining native fluency is at the GM's discretion.
 
-### Choose Starting Equipo
+### Elegir el Equipo Inicial
 
 You can either pick a starting equipo package provided by your GM, or roll 3d6 x 10 to find out your starting piezas de plata to spend on gear or keep in your pocket.
 The starting packages will generally give you more equipo than the random roll would, but items can be swapped at the GM's discretion.
 
-### Record Arma y Armadura Estadísticas
+### Apuntar las Estadísticas del Arma y Armadura
 
 Now that you know what kind of weaponry or armor your hero has, take a moment to record the total hit bonus for your weaponry.
 This is equal to your base attack bonus plus your relevant Cortar, Disparar, or Golpear habilidad, y the relevant attribute modifier for the weapon given on the weapon table.
@@ -3346,7 +3346,7 @@ For your PC's Clase de Armadura, record the CA of the armor you usually wear.
 Unarmored humans have an CA of 10.
 Clase de Armadura is modified by your Destreza modifier.
 
-### Choose a Name y Goal
+### Elegir un Nombre y un Objetivo
 
 As final step, the player should pick a name y initial goal for the PC.
 This goal can be anything so long as it gives a compelling reason for the PC to be seeking perilous adventure y associating with suspicious fellows.

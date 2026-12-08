@@ -117,13 +117,13 @@ PJs who pick one spellcaster partial y one non-spellcaster, like a Necromancer/H
 
 Any spellcaster can learn y cast Alta Magia spells, albeit Altos Magos tend to have the artes best suited for enhancing y manipulating these sorceries.
 
-### Abdication of Temporal Presence Level 5
+### Abdication of Temporal Presence Level 5 [PENDIENTE]
 
 The caster y up to one visible ally per caster level briefly step outside of the conventional flow of time, the rest of the world freezing around them.
 These subjects can take 1d4+1 free rondas of acciones, but they cannot physically affect the world or move any object they were not carrying at the time they cast the spell.
 Any spells the caster or other allies cast can affect only their own group, y not those entities still in the normal flow of time.
 
-### Adopt the Simulacular Visage Level 3
+### Adopt the Simulacular Visage Level 3 [PENDIENTE]
 
 A brief incantation transforms one visible, willing target per caster level into a perfect simulacrum of any humanoid creature the caster has seen before, whether a specific individual or a general type.
 
@@ -140,7 +140,7 @@ They may identify magical items y get a one-sentence description of their purpos
 Mages with prepared spells are visible to the caster, though which spells the subject might have prepared is not knowable.
 As a side effect of this spell, the ambient thaumic currents cast enough quasi-light to allow the caster to see normally even in perfect darkness.
 
-### Banishment to the Black Glass Labyrinth Level 5
+### Banishment to the Black Glass Labyrinth Level 5 [PENDIENTE]
 
 Aimed at a visible point within three hundred feet, the spell affects all creatures except the caster within a ten-foot radius of the target, translating them into a lightless extradimensional maze of endlessly tall obsidian walls.
 The maze is infinite, featureless, y empty.
@@ -153,7 +153,7 @@ Time passes normally while trapped, y creatures snared within may rest, fight, o
 
 Dead or escaped creatures appear in the nearest clear space to their original departure.
 
-### Calculation of the Evoked Servitor Level 2
+### Calculation of the Evoked Servitor Level 2 [PENDIENTE]
 
 This spell conjures up an intelligent familiar for the caster, one with one hit point per caster level, an CA of 14, a ground rango de movimiento of 30' per action, tiradas de salvación the same as the caster, a +0 habilidad modifier, y no effective attack.
 The familiar always adopts the same shape for the same caster, though the initial casting can set this to any shape the caster wishes provided it's no larger than a small human.
@@ -163,7 +163,7 @@ If the familiar is slain, it fades away, but can be called forth again by the sp
 The familiar retains its memories of what happens while it's summoned, y can develop its own personality in time.
 The familiar remains in existence until dawn following the spell's casting or until dismissed by the caster.
 
-### Calculation of the Phantasmal Eidolon Level 4
+### Calculation of the Phantasmal Eidolon Level 4 [PENDIENTE]
 
 The caster conjures up a semi-real phantasmal creature in any shape or appearance they desire, provided it is no larger than an ox.
 The servitor is as intelligent as a human y will obey the caster with fearless y suicidal devotion, having 4 effective hit dice, 20 hit points, CA 15, a rango de movimiento of 30' per action, a +1 habilidad modifier, saves of 13+, y a +6/1d8 damage melee attack with 2/CA 15 Shock.
@@ -173,7 +173,7 @@ The caster may pick one special quality for the creature when it is summoned: th
 move, the perfect duplication of a particular person they've seen, the ability to form a telepathic speech connection with the caster, or the ability to effectively use normal weaponry y armor.
 The servitor lasts until destroyed or the dawn after the spell is cast.
 
-### Casting Forth the Inner Eye Level 2
+### Casting Forth the Inner Eye Level 2 [PENDIENTE]
 
 A pool of water, mirror, open flame, polished crystal, or other luminous or reflective surface is used to peer at a distant location.
 The location must either be within one hundred feet per caster level or be a location the caster has physically occupied before.
@@ -191,7 +191,7 @@ The beast will not fight for the caster, but can perform complex acciones entire
 The mage must focus to share the beast's senses, requiring a Acción Principal y leaving the mage unable to act physically while so focused.
 The spell lasts until the mage releases the beast, it is dispelled, or it is cast again.
 
-### Conjunct the Vital Viscera Level 3
+### Conjunct the Vital Viscera Level 3 [PENDIENTE]
 
 The caster renders the forms y life energy of up to one visible subject per caster level into something plastic y transferable.
 Hit points, poisons, y diseases can be transferred from one creature to another, if both are willing or helplessly bound, healing up to the maximum allowed hit points of the target creature.
@@ -203,19 +203,19 @@ The spell lasts until dispelled, released, or one hour per caster level has pass
 If a subject is killed while "borrowing"
 another's body parts, those parts do not return.
 
-### Conjunction of the Inexorable Step Level 2
+### Conjunction of the Inexorable Step Level 2 [PENDIENTE]
 
 A visible target within a hundred feet is immediately teleported to any visible, solid resting point within a half-mile, provided the target point has enough room to accept them y it is not a position of imminent physical peril.
 Unattended objects can be translocated by the spell, but they can be no larger than a horse.
 Unwilling creatures targeted by this spell may make a Mental tirada de salvación to resist; on a success, it is the caster who is transported to the intended destination instead.
 
-### Contingent Excision of Arcana Level 4
+### Contingent Excision of Arcana Level 4 [PENDIENTE]
 
 The caster sets up a triggered resonance of dispelling magic which may later be invoked as an Instantánea action.
 Until the next dawn, the mage may negate magic as if with an Extirpate Arcana spell as an Instantánea action.
 Once this negation is triggered, the spell ends.
 
-### The Coruscating Coffin Level 1
+### The Coruscating Coffin Level 1 [PENDIENTE]
 
 A thaumic discharge is focused on a single visible creature within one hundred feet per caster level, wreathing them in a lethal mantle of crackling energy.
 The target suffers 1d8 damage per caster level, with a Física save for half.
@@ -232,7 +232,7 @@ Distracting tactile sensations can force the victim to make a Física tirada de 
 Blinded creatures can't make ranged attacks y roll all melee hit rolls twice, taking the worst result.
 If a creature thinks itself in mortal peril its excitement allows it to make a Mental save to throw off the spell at the end of each ronda.
 
-### The Dazzling Prismatic Hemicycle Level 5
+### The Dazzling Prismatic Hemicycle Level 5 [PENDIENTE]
 
 A blinding fan of impossible colors cascades over all targets in front of the caster in an area equal to a cone a hundred feet long y a hundred feet wide at the end.
 Each creature within that area must make a Física tirada de salvación; those who fail roll 1d6.
@@ -246,14 +246,14 @@ All non-magical plant matter within that area immediately erodes away to dust.
 Enchanted objects of plant matter cannot be affected, but ordinary plant-based clothing, bows, or wooden-hafted weapons will be destroyed.
 If used against plant-based monsters, the spell does 1d10 damage per caster level, with a Física save for half.
 
-### Decree of Lithic Dissolution Level 2
+### Decree of Lithic Dissolution Level 2 [PENDIENTE]
 
 Stone, earth, sod, sand, or other largely mineral material is reduced to a faint spray of fine dust by this sorcery, though metal y enchanted objects are unaffected.
 The caster nominates up to one contiguous 10-foot cube per caster level in a visible area within one hundred feet per caster level, causing all such stone or mineral material within the cubes to disappear.
 Such rapid destruction may well cause larger structures to collapse as well.
 If used against rock-based monsters, the spell does 1d10 damage per caster level, with a Física save for half.
 
-### Deluge of Hell Level 5
+### Deluge of Hell Level 5 [PENDIENTE]
 
 The caster unleashes a consuming destruction on a visible point within three thousand feet.
 A torrent of eldritch ruin rains down from the heavens on everything within up to a two hundred foot radius per caster level, inflicting 1d8 damage per caster level with a Física save for half damage, y automatically killing all targets with 4 or fewer hit dice.
@@ -261,7 +261,7 @@ This damage is sufficient to destroy any wooden or lightly-built stone structure
 
 The caster can tighten the radius down to a minimum of 20 feet, but cannot be selective about targets within that area, This spell cannot be cast indoors, y is extremely hazardous to the caster; they must make a Mental tirada de salvación on casting it or suffer a quarter of the damage inflicted, rounded up.
 
-### Disjunctive Temporal Reversion Level 4
+### Disjunctive Temporal Reversion Level 4 [PENDIENTE]
 
 The caster may invoke this spell as an Instantánea action on any single creature within one hundred feet.
 Time is rolled back slightly, allowing them to replay their current ronda of action as if it never occurred, though all involved retain a memory of what originally happened.
@@ -269,7 +269,7 @@ Time is rolled back slightly, allowing them to replay their current ronda of act
 This spell is only useful on targets that are currently taking their ronda's acciones; once they've finished for the ronda y another creature has started acting, it is too late to benefit from this spell.
 If the target is unwilling to roll back their action, they may make a Mental tirada de salvación to resist the spell.
 
-### The Earth as Clay Level 5
+### The Earth as Clay Level 5 [PENDIENTE]
 
 The caster molds the soil y stone of the land around them, raising hills, digging trenches, or forming simple structures out of extruded bedrock.
 Once cast, the mage may psychically mold the terrain within three hundred feet per caster level, shifting it slowly over the course of an hour to form whatever shape they desire out of it, provided the material used can actually maintain such a shape.
@@ -277,7 +277,7 @@ Simple buildings y walls may be created out of bedrock or available stone, y tun
 
 This spell cannot work within a thousand feet of stone or earth that has been significantly worked by intelligent creatures, though the use of this spell by the same caster doesn't count as working the earth on further castings.
 
-### Evert the Inwardness Level 4
+### Evert the Inwardness Level 4 [PENDIENTE]
 
 A single visible target is selected, whereupon whatever contents that target may possess are extracted y placed in the caster's hands.
 If used on a cabinet, backpack, pocket, or other such container it can be no larger than an armoire, y the caster can choose whether or not to receive any particular object from inside it, being instantly appraised of its contents when the spell is cast.
@@ -292,7 +292,7 @@ Missile attacks against invisible foes are largely impossible, y melee attacks a
 The spell lasts for up to an hour per caster level, but it breaks if a subject performs some violent motion, such as running, attacking, or casting a spell.
 Once broken for one subject, it breaks for all.
 
-### Exhalation of Congelating Cold Level 3
+### Exhalation of Congelating Cold Level 3 [PENDIENTE]
 
 The caster invokes a gust of deepest winter on a point within one hundred feet per level, freezing everything in a radius up to ten feet per caster level.
 All liquids freeze solid down to a depth of two feet y all living creatures not impervious to arctic cold must suffer 1d6 damage per two levels of the caster, with a Física save for half damage.
@@ -300,7 +300,7 @@ All liquids freeze solid down to a depth of two feet y all living creatures not 
 Those who fail their Salvaciones físicas are numbed by the cold y lose their Acción de Movimiento each ronda for the next 1d4 rondas.
 The frozen area warms again at the usual rate for the surrounding environment.
 
-### Extirpate Arcana Level 2
+### Extirpate Arcana Level 2 [PENDIENTE]
 
 The caster sweeps away all unwanted magical effects y enchantments within a twenty-foot radius, centered on any visible point within one hundred feet per level.
 If the magical effect was cast by a creature with equal or fewer hit dice or levels, the effect is negated automatically.
@@ -311,13 +311,13 @@ If successful, the effect is negated for 1d6 rondas.
 
 If cast on a very large enchantment, only the portion within the spell's zone of effect is suppressed.
 
-### Foresightful Apprehension Level 3
+### Foresightful Apprehension Level 3 [PENDIENTE]
 
 The caster probes the near currents of fate to discern the likely immediate outcome of an action.
 The caster describes a particular action they or a comrade intend to presently undertake, whereupon the GM tells them what is most likely to happen in consequence within the first five minutes after the action, as the GM thinks it most probable.
 This spell cannot be used more than once a week on the same general topic.
 
-### The Glass Chimes of the Bamboo Terrace Level 3
+### The Glass Chimes of the Bamboo Terrace Level 3 [PENDIENTE]
 
 This spell calls forth a floating set of colored glass chimes.
 The caster alone may strike them, producing sounds of great subtlety y penetration.
@@ -327,7 +327,7 @@ Such is the expressiveness of the chimes that those who hear them may instantly 
 If the caster strikes the chimes violently as a Acción Principal, they may shatter them, causing a deafening clamor that does 3d6 damage to all non-deaf targets within forty feet except for the caster.
 The maximum range of the chimes is ten miles per caster level, y they persist until shattered or the escena ends.
 
-### The Grinding Geas Level 4
+### The Grinding Geas Level 4 [PENDIENTE]
 
 A single visible living creature is struck with a grim geas, forcing it to comply with a particular command or else suffer a progressively- worse affliction.
 The caster may lay one single-sentence command on the target that is neither suicidal, indefinitely imprecise, nor likely physically impossible for them to comply with.
@@ -337,7 +337,7 @@ If they again begin complying with the geas afterwards or if the curse is lifted
 An active target can make a Mental save to resist this spell, but they cannot if they are restrained, unconscious, or otherwise subdued.
 The curse lasts until dispelled or the caster lifts it.
 
-### The Howl of Ligera Level 3
+### The Howl of Ligera Level 3 [PENDIENTE]
 
 A flattened disc of tremendous heat, sound, y shock is triggered at a visible point within fifty feet per caster level, erupting in a twenty- foot radius eight feet in height.
 Everything within the area suffers 1d8 damage from flame, concussion, y sonic shock per caster level, with an Evasion save for half.
@@ -363,7 +363,7 @@ The spell lasts until dispelled, or until the caster dies or releases them.
 Every time this spell is cast, however, all prior subjects get an immediate unmodified Mental tirada de salvación to throw it off.
 If the creature has more hit dice than the caster, it gets an unmodified tirada de salvación to end the effect the first time each día it's ordered to do something it finds strongly objectionable.
 
-### The Inexorable Imputation Level 2
+### The Inexorable Imputation Level 2 [PENDIENTE]
 
 The caster makes a single one-sentence statement as part of casting this spell, a process which is subtle enough to appear as no more than ordinary conversation.
 All who hear the caster speak within a forty-foot radius must make a Mental tirada de salvación or come to immediately believe the statement is true unless it seems physically impossible to them or it is emotionally intolerable to believe.
@@ -371,7 +371,7 @@ The listeners must be able to understand the caster's language, y the caster may
 
 The spell's effects linger for one hour per caster level, after which the believers will be no more persuaded of the fact than events or their own common sense would allow.
 
-### Invocation of the Invincible Citadel Level 5
+### Invocation of the Invincible Citadel Level 5 [PENDIENTE]
 
 The caster hurls up a magical shield that is impervious to almost all hostile poderes.
 Unlike most sorceries, this spell can be cast as an Instantánea action, y immediately creates a transparent bubble of force around the caster with up to a twenty-foot radius.
@@ -381,7 +381,7 @@ Those within the bubble can pass out of it, but they cannot then return within.
 The bubble can be dispelled by appropriate magics, but other enchantments y attacks cannot harm it, nor can magical effects or material objects pass through it from either direction.
 The spell lasts until the caster departs from the bubble.
 
-### The Jade Palanquin of the Faceless God Level 2
+### The Jade Palanquin of the Faceless God Level 2 [PENDIENTE]
 
 This spell calls forth a floating palanquin of ornately-carved green stone.
 A slim three-foot-tall statue of a faceless entity stands at the center of the platform, while four slender pillars rise at the corners, the roof y sides being draped by metallic golden cloth.
@@ -401,14 +401,14 @@ Enchanted creatures are quite light, counting as only four items of Impedimenta 
 The spell ends when the mage releases it, or up to a maximum of one día per caster level.
 If cast on himself, the mage cannot end it before the full duration expires.
 
-### Mantle of Disjecting Dissection Level 2
+### Mantle of Disjecting Dissection Level 2 [PENDIENTE]
 
 A visible willing creature within thirty feet is surrounded by a whirl of razor-sharp energy shards.
 Anyone who attempt to touch the target or make a melee attack against them must make an Evasion tirada de salvación or suffer 1d6 damage plus the caster's level before resolving their attack.
 The field of blades is indiscriminate y will affect even allies trying to touch the target.
 The blades remain as long as the target gives up a Acción de Movimiento each ronda in order to avoid disrupting them from within, up to a maximum of one escena.
 
-### Obnubilation of the Will Level 4
+### Obnubilation of the Will Level 4 [PENDIENTE]
 
 This spell can only be applied to a helpless or restrained living victim, who gets a Mental tirada de salvación to resist it y be forever after immune to its effects.
 On a failure, the target becomes hopelessly subject to the caster via a series of psychic fetters, obediently carrying out their will.
@@ -419,7 +419,7 @@ The spell lasts until it is dispelled or the caster releases the target.
 A caster can have no more creatures under this spell than twice their level or hit dice; if this number is exceeded, the earliest thrall is freed first.
 Creatures under the effect of the Obnubilation of the Will display numerous small tics y magically-compelled quirks of behavior that may provoke puzzlement in casual observers y will give away the mental influence entirely to an onlooker with at least Magic-0 habilidad who can observe them for at least an hour.
 
-### The Ochre Sigil of Juxtaposition Level 4
+### The Ochre Sigil of Juxtaposition Level 4 [PENDIENTE]
 
 This spell is cast in two parts, each of which must be cast separately within a mile of each other, though such paired use counts as only a single spell slot.
 The first casting inscribes a palm-sized seal of ruddy brown radiance on the ground beneath the caster.
@@ -429,7 +429,7 @@ Only portable objects are swapped; any object too heavy for the caster to lift o
 Unwilling targets get no tirada de salvación if they have four or less hit dice; others can make a Mental save.
 Unused sigils dissipate in a día.
 
-### Open the High Road Level 5
+### Open the High Road Level 5 [PENDIENTE]
 
 The caster carves open a metadimensional gate between their present location y a preset target point.
 Attuning the target point requires an hour of effort, after which this spell will open an opaque portal to it from a distance of up to one hundred miles per caster level.
@@ -451,7 +451,7 @@ Adversarios brought to zero hit points fall unconscious y wake up ten minutes la
 Creatures convinced the illusion is false can make a Mental tirada de salvación each ronda to reject its psychic influences, becoming immune to its effects.
 The illusion lasts until dispelled, the caster drops it, or this spell is cast again.
 
-### Prudentially Transient Abnegation of Life Level 2
+### Prudentially Transient Abnegation of Life Level 2 [PENDIENTE]
 
 This spell may be cast as an Instantánea action, even if another spell has been cast the same ronda, y targets either the caster or a willing visible target.
 It can only be used in immediate response to an injury that reduces the target to zero hit points.
@@ -461,14 +461,14 @@ Up to two hours later however, at the target's discretion, the various remains o
 If the target's remains are intentionally scattered widely, incinerated, or entirely eaten, however, they cannot revive.
 The subject is aware of their surroundings while "dead".
 
-### Phobic Storm Level 3
+### Phobic Storm Level 3 [PENDIENTE]
 
 A wave of numbing terror sweeps over all enemies of the caster within forty feet.
 They must immediately make a Moral check at a -1 penalty, with failure causing flight.
 Those who succeed at the check suffer one point of damage per caster level from demoralization y despair, with those brought to zero hit points instead regaining one hit point y huída.
 This spell has no effect on creatures that feel no fear or that have a Moral of 12.
 
-### Pierce the Pallid Gate Level 4
+### Pierce the Pallid Gate Level 4 [PENDIENTE]
 
 The caster opens a short-ranged spatial rift between two points within one hundred feet per level, provided they can see or have physically occupied both points at some prior time y provided the two points are at least twenty feet apart.
 The rift forms a gateway that connects the two points, one large enough to drive a cart through, y allows subjects on either side to see through y pass through the gate.
@@ -478,7 +478,7 @@ Once the creature has passed through a portal, it cannot pass through again unti
 The portal remains open for up to one ronda per caster level, but can be shut as an Instantánea action by the caster.
 Creatures partially in a rift when it closes are spat out on the far side.
 
-### Resounding Temporal Echo Level 2
+### Resounding Temporal Echo Level 2 [PENDIENTE]
 
 The caster imbues one visible ally per caster level with a burst of tremendous speed as their localized time begins to flow more rapidly.
 
@@ -486,7 +486,7 @@ For 1d4+1 rondas, all subjects get an extra Acción Principal during their turn.
 This Acción Principal may not be used to cast spells or use artes.
 This spell severely taxes those who take advantage of it, adding 1 Estrés Corporal for each ronda in which the recipient takes the bonus action.
 
-### Scorn the Fetters of Earth Level 3
+### Scorn the Fetters of Earth Level 3 [PENDIENTE]
 
 The caster y up to one visible ally per caster level are briefly granted the ability to move in three dimensions, being able to walk y run upward into the air as easily as along flat ground.
 For the rest of the escena, those affected can move in such a way, remaining suspended in the air after their movement for the ronda.
@@ -494,7 +494,7 @@ When the spell ends, either naturally or upon being dispelled, all affected targ
 Optionally, the caster can instead use this spell on one visible flying creature per caster level, which must make a Física save at a penalty equal to the caster's Magic habilidad or be forced to land as they had fallen half the distance they had descended.
 For the rest of the escena, such creatures remain grounded y unable to fly.
 
-### Sigil of Aeolian Auctoritas Level 4
+### Sigil of Aeolian Auctoritas Level 4 [PENDIENTE]
 
 A fierce gust of wind may be conjured in a line a hundred feet long y thirty feet wide.
 All creatures of man-size or smaller must make Salvaciones físicas or be bowled over y blown back thirty feet, losing their next ronda's Acción Principal y suffering 1d6 damage.
@@ -513,7 +513,7 @@ A creature may spend its Acción Principal to attempt a Física save to throw of
 
 If the creature has fewer hit dice than the caster has levels, a single failed save means the curse lasts indefinitely, until dispelled or until the caster releases them.
 
-### Touch of Elucidating Intangibility Level 3
+### Touch of Elucidating Intangibility Level 3 [PENDIENTE]
 
 The caster touches a solid non-magical barrier when casting this spell.
 
@@ -523,7 +523,7 @@ The barrier always appears solid y opaque from the other side, even while the ca
 If someone is caught within the barrier when it becomes solid again, they're spat out on the nearest clear side y suffer 2d10 damage.
 The spell ends when the caster ceases to touch the barrier or immediately after it has been made insubstantial.
 
-### Vallation of Specified Exclusion Level 3
+### Vallation of Specified Exclusion Level 3 [PENDIENTE]
 
 The caster must form some sort of line as part of this spell's invocation, either with dropped powders or a trace drawn in the dirt or a more permanent inlay into a floor.
 In extremis, the caster can make such a line as part of a Acción de Movimiento, tracing it out or scattering powder as they go.
@@ -541,7 +541,7 @@ Enchanted creatures become incredibly fleet of foot, doubling their usual ground
 They may also move away from melee opponents without needing to make a Retirada de Combate to avoid a parting attack, y may pass through y around armed foes who do not completely physically block their path.
 The spell lasts for the remainder of the escena y adds 1 Estrés Corporal to those who take advantage of it.
 
-### The Verdant Vallation Level 2
+### The Verdant Vallation Level 2 [PENDIENTE]
 
 A vast wall of thick, heavy vines y other plant life blooms from a visible point within one hundred feet per caster level.
 The wall is up to twenty feet high y three feet thick y runs for as much as twenty feet in width per caster level.
@@ -551,7 +551,7 @@ The vines may be optionally covered in long, vicious thorns to discourage climbi
 If the vine wall is summoned from earth that could plausibly support plant life, it remains until dispelled or until it dies naturally.
 If called from bare stone or other infertile soils, it withers away to dust at the end of the escena.
 
-### Visitation of the Clement Clime Level 2
+### Visitation of the Clement Clime Level 2 [PENDIENTE]
 
 The caster y up to three visible allies per caster level are shielded from the excesses of hostile elemental energies, becoming immune to mundane extremes of heat y cold y natural acids or electrical discharges.
 Against magical harm of this nature, they automatically take only half the damage they normally would, or none if they make a successful Física tirada de salvación.
@@ -602,13 +602,13 @@ If its new shape is one that is stable without magical help, it can be told to r
 The elementalist enchants a stone, ounce of liquid, flame no smaller than a candleflame, or a particular plume of smoke or incense.
 For one día per level, so long as the charmed object is not destroyed, dispersed, or consumed, they can as a Acción Principal see y listen to anything around the object as if they were standing there.
 
-### Boreal Wings Level 2
+### Boreal Wings Level 2 [PENDIENTE]
 
 The elementalist chooses a visible ally within one hundred feet; the target becomes capable of swift y easy aerial travel, flying at twice their usual rango de movimiento.
 If the spell ends or is dispelled while aloft, the target descends gently to the earth.
 This spell lasts for one escena, though casters of fifth level or more can make it last an hour, y those of eighth level or more can make it last until dawn or dusk, whichever comes next.
 
-### The Burrower Below Level 2
+### The Burrower Below Level 2 [PENDIENTE]
 
 A passage is carved through natural stone or earth, forming a tunnel up to twenty feet long per caster level y up to ten feet wide y tall.
 
@@ -617,7 +617,7 @@ This spell can function against worked stone, but the length of the tunnel is mu
 Magical stone or earth cannot be altered by this spell.
 The caster has basic control over the direction y interior features of the tunnel, y can form stairs or other simple structures within it.
 
-### Flame Without End Level 2
+### Flame Without End Level 2 [PENDIENTE]
 
 A sample of flame no larger than the caster is made effectively eternal.
 
@@ -627,14 +627,14 @@ A number of such flames can be created equal to the elementalist's level; beyond
 If used as a weapon, it adds +2 damage to a successful hit, albeit nothing to Shock.
 The flame lasts until dispelled, extinguished, or the elementalist releases it.
 
-### Pact of Stone y Sea Level 2
+### Pact of Stone y Sea Level 2 [PENDIENTE]
 
 The elementalist chooses earth, water, fire, or wind when casting this spell y selects a visible target to be affected.
 For the rest of the escena, the target is immune to injury caused by mundane manifestations of that substance; stone weapons don't harm them, water doesn't drown them, fire doesn't burn them, y wind doesn't topple them.
 
 This affects secondary effects of the material as well; a fire-pacted mage couldn't be boiled in a pot, y an earth-pacted one won't be suffocated if buried alive.
 
-### Elemental Vallation Level 3
+### Elemental Vallation Level 3 [PENDIENTE]
 
 A wall of a chosen churning elemental force can be called up by the elementalist.
 The barrier is ten feet long per personaje level, with a height of ten feet y a thickness of one foot.
@@ -645,7 +645,7 @@ Water walls spin y hurl creatures of ox-size or less who pass through them, ejec
 Air walls are invisible, inaudible, y twenty feet in height; those who cross them suffer 1d6 plus the elementalist's level in electrical damage.
 The walls vanish at the end of the escena.
 
-### Like the Stones Level 3
+### Like the Stones Level 3 [PENDIENTE]
 
 The elementalist charges their physical shape with the qualities of a chosen element for the rest of the escena.
 In all cases, they need not breathe y become immune to poisons y diseases not already present in them.
@@ -655,7 +655,7 @@ If water, they can pass through any aperture a mouse could get through.
 If air, they can fly at their usual rango de movimiento y gain a +4 Clase de Armadura bonus against ranged attacks.
 If fire, they inflict 1d6 damage to all creatures in melee range at the start of their turn each ronda y become immune to heat damage.
 
-### Wind Walking Level 3
+### Wind Walking Level 3 [PENDIENTE]
 
 A visible target creature y their possessions are briefly transformed into a misty, insubstantial cloud.
 Only sources of harm that could conceivably disrupt a cloud of mist can harm them, y until the spell's end they may pass freely into any area that a vapor could reach.
@@ -663,7 +663,7 @@ They may move freely in all three dimensions at their normal rango de movimiento
 
 The spell lasts until the end of the escena or until the target or the caster choose to end it.
 
-### Calcifying Scourge Level 4
+### Calcifying Scourge Level 4 [PENDIENTE]
 
 A visible target within one hundred feet must make a Física tirada de salvación or be turned to stone.
 Any size of living creature may be so transmuted, though inanimate objects larger than a cart cannot.
@@ -672,7 +672,7 @@ Objects being held or worn by someone else get a Física tirada de salvación ma
 The calcification remains until dispelled or the caster undoes the magic, but if the object or creature is damaged in the meanwhile, it may end up being harmed or killed on its restoration.
 If the Física tirada de salvación is made successfully by a creature, the target is temporarily slowed, losing its Acción de Movimiento for the next 1d6 rondas.
 
-### Elemental Guardian Level 4
+### Elemental Guardian Level 4 [PENDIENTE]
 
 The elementalist imbues a human-sized mass of earth, water, fire, or air with a crude awareness y an eagerness to defend them.
 
@@ -684,7 +684,7 @@ It has a human degree of inteligencia, can communicate with others y manipulate 
 Only one elemental guardian can be summoned at any one time, y if destroyed, a new one cannot be called that same escena.
 A guardian persists until destroyed or until the dawn after they have been summoned.
 
-### Fury of the Elements Level 5
+### Fury of the Elements Level 5 [PENDIENTE]
 
 A combination of molten rock, searing pyroclastic winds, y superheated steam erupts forth to ravage a chosen target point within two hundred feet per caster level.
 The cataclysmic ruin smites everything within thirty feet of the target point for 10d6 damage, destroying all conventional structures.
@@ -692,7 +692,7 @@ The zone of devastation then moves 1d6x10 feet in a random direction at the star
 The zone will continue to wander in this fashion for 1d6 rondas in total before dying out.
 The molten remnants of the spell remain after this duration, a hazard for whomever enters the area for the rest of the día.
 
-### Tremors of the Depths Level 5
+### Tremors of the Depths Level 5 [PENDIENTE]
 
 The elementalist calls up a deep, rolling tremor from within the earth, centering it on a visible point y affecting all structures in a radius of up to five hundred feet.
 This spell's effects build slowly, requiring five minutes to fully manifest, but they can successfully topple or destroy any structures, tunnels, or caves within the affected area unless such structures are magically reinforced.
@@ -735,7 +735,7 @@ The target appears as it did in life, at any point in its lifespan that the necr
 The spell uses the creature's nature as a template for its effects, so the disguise is tangible y physically real until dispelled or the necromancer drops the effect.
 A necromancer can maintain only one such disguise per level, y it does not work on sentient unwilling targets.
 
-### Augment Mortal Vitality Level 2
+### Augment Mortal Vitality Level 2 [PENDIENTE]
 
 The necromancer may refine y enhance the natural flow of vitality within a willing visible target.
 For the rest of the escena, all Física tiradas de salvación they make gain a bonus equal to the necromancer's Magic habilidad y they automatically stabilize when Herido Mortalmente.
@@ -743,19 +743,19 @@ For the rest of the escena, all Física tiradas de salvación they make gain a b
 Once during the escena, as an Instantánea action, they can immediately heal from all damage inflicted by an injury that did not Mortally Wound them.
 The recipient of this spell gains one Estrés Corporal.
 
-### Enfeebling Wave Level 2
+### Enfeebling Wave Level 2 [PENDIENTE]
 
 A wash of debilitating force erupts in a 20-foot radius at a visible point within one hundred feet.
 All living creatures within the area must make a Física tirada de salvación or for the rest of the escena their rango de movimiento is halved y they must make all attack y damage rolls twice y take the worse result.
 If the save is successful, these penalties apply only to their next turn.
 
-### Final Death Level 2
+### Final Death Level 2 [PENDIENTE]
 
 The necromancer curses one visible target per level.
 For the rest of the escena, these targets cannot recover or gain hit points y will die instantly if Herido Mortalmente.
 After each failed instance of healing, a target can make a Física save to throw off the spell.
 
-### Raise Corpse Level 2
+### Raise Corpse Level 2 [PENDIENTE]
 
 The necromancer targets a mostly-intact skeleton or corpse, imbuing it with a semblance of life.
 Whatever the creature's attributes were in life, it now has 1 DG, an CA of 13, a Move of 30'/ronda, a +0 habilidad bonus, saves of 15+, a +1/1d6 unarmed melee attack, Instinct 0, y a Moral of 12.
@@ -768,7 +768,7 @@ Damage to a corpse can be repaired only by casting this spell on it again, which
 The corpse continues to exist until it is reduced to zero hit points or its creator releases it.
 A necromancer cannot have more active subjects of this spell than their personaje level.
 
-### Compel Flesh Level 3
+### Compel Flesh Level 3 [PENDIENTE]
 
 A visible living creature or physically-bodied undead within 100 feet is ensorceled by this spell, their flesh y bones becoming temporarily enthralled to the caster's will.
 The target becomes paralyzed unless commanded by the caster as an Rápida action; once given a command, their body will dutifully carry it out on their next turn.
@@ -776,7 +776,7 @@ The user's mind is not affected by this spell, so they cannot be made to cast sp
 The target may make a Física tirada de salvación at the start of each of their turns to throw off the effect, but they will inevitably suffer one point of damage per caster level with each attempt as their flesh writhes y tears.
 If not thrown off earlier, the spell lasts until the end of the escena.
 
-### Festering Curse Level 3
+### Festering Curse Level 3 [PENDIENTE]
 
 The qualities of a corpse are forced upon a visible living target.
 The subject begins to rot, fester, y decay in whatever ways the necromancer thinks appropriate.
@@ -786,14 +786,14 @@ They suffer a -2 penalty to all social pruebas de habilidad due to their repugna
 This transformation does not inflict physical injury, but it makes the target's life an utterly joyless misery until it is dispelled or the necromancer lifts the curse.
 Creatures with more hit dice than the necromancer has levels can make a Física save to resist the curse.
 
-### Forgetting the Grave Level 3
+### Forgetting the Grave Level 3 [PENDIENTE]
 
 A necromancer can temporarily suspend the mortality of a willing target within sight.
 For one ronda per Necromancer level, the creature simply cannot die, no matter how drastic their injuries.
 Those reduced to zero hit points lose their Acción de Movimiento each turn but can continue to act otherwise; if such a target is damaged yet again, they must make a Física tirada de salvación each time or become incapable of movement until healed.
 At the spell's end targets reduced to zero hit points are Herido Mortalmente; those that have been dismembered or otherwise slaughtered beyond the hope of survival die instantly.
 
-### Merge Souls Level 3
+### Merge Souls Level 3 [PENDIENTE]
 
 By molding the plasmic stuff of life force, the necromancer can create a bond between two willing or helpless targets.
 These subjects must be close enough for the necromancer to touch; thereafter, for as long as the spell is in effect, the two creatures pool their hit points.
@@ -802,7 +802,7 @@ Injuries to either subtract from this pool, y neither dies until it is reduced t
 They can communicate telepathically at will while the spell is in effect.
 The power ends at daybreak; if dispelled sooner, the remaining pool is split proportionately.
 
-### Boneshaper Level 4
+### Boneshaper Level 4 [PENDIENTE]
 
 The clay of flesh y bone run obediently to the will of the necromancer.
 
@@ -812,7 +812,7 @@ Perfect imitation of a particular creature requires a Des/Magic prueba de habili
 This spell is limited in the physical changes it can effect; a bonus of +1 can be added to modifier of Carisma or a physical attribute at the cost of a -1 penalty to the modifier of one of the same attributes, to a maximum of +2 or -2.
 This spell lasts until the necromancer lifts it or it is dispelled.
 
-### Raise Grave Knight Level 4
+### Raise Grave Knight Level 4 [PENDIENTE]
 
 The corpse used for this spell must be of a relatively powerful creature with at least four hit dice or levels.
 The result is much like that of the Raise Corpse spell, but this undead servitor is much stronger, with 4 DG, CA 15, a Move of 40'/action, a +1 habilidad bonus, saves of 13+, Instinct 0, Moral of 12, y a melee attack of +6/1d10, assuming it doesn't use a normal weapon.
@@ -821,7 +821,7 @@ A grave knight regains all lost hit points at dusk each día, assuming it's not 
 A caster may have only one grave knight active at a time.
 One that has been reduced to zero hit points is destroyed y can only be rebuilt with a month of painstaking repair y re-enchantment.
 
-### Call of the Tomb Level 5
+### Call of the Tomb Level 5 [PENDIENTE]
 
 The necromancer invokes the inescapable urge for self-dissolution within the substance of all that exists, amplifying the weight of their own mortality.
 All enemy creatures within forty feet are affected.
@@ -830,7 +830,7 @@ Targets can make a Física tirada de salvación to resist, in which case the eff
 During this time all attacks made against the victims automatically hit y all damage dice they suffer are maximized.
 Any special defenses they may have against mundane weapons or certain types of injury are negated while the spell is on them.
 
-### Everlasting Level 5
+### Everlasting Level 5 [PENDIENTE]
 
 The spell may be triggered as an Instantánea action by the caster, imparting a burst of unquenchable life force to all allied creatures within 50 feet.
 For the next five rondas, no affected ally can be reduced below 1 hit point, regardless of the damage inflicted upon them.

@@ -1,4 +1,4 @@
-# Magic y Spellcasting
+# Magia y Spellcasting
 
 Altos Magos, Necromancers, Elementalists, y Invocadores are all capable of casting spells.
 In addition, PNJ wizards may also have access to lanzar conjuros, though PNJs seldom have classes as PJs do.
@@ -30,7 +30,7 @@ Specialist spells specific to a tradition cannot be learned by mages outside tha
 
 ### Learning a Spell
 
-Learning a spell requires one week per spell level, less one week per level of the learner's Magic habilidad, down to a minimum of one día.
+Learning a spell requires one week per spell level, less one week per level of the learner's Magia habilidad, down to a minimum of one día.
 At the end of this time the student will either have mastered the contents of a written copy of the spell or created such a copy from their master's tutelage.
 They must continue to retain access to this written document if they are to prepare the spell later, as it is an actual thaumaturgically- attuned artifact in itself.
 Without its formulas, attunement tables, y enchanted diagrams the mage will be unable to prepare the spell for later use.
@@ -136,7 +136,7 @@ The spell lasts until dawn of the día after casting it, whereupon the targets y
 The mage opens up their mind to the presence of occult energies.
 
 For fifteen minutes per personaje level, they are capable of seeing active magical effects, curses, enchantments, or other dweomers as colored auras or patterns of light.
-They may identify magical items y get a one-sentence description of their purpose or most significant poderes, y may get more sophisticated answers with successful Sab/Magic pruebas de habilidad at difficulties of 8 or more depending on the subtlety of the enchantment.
+They may identify magical items y get a one-sentence description of their purpose or most significant poderes, y may get more sophisticated answers with successful Sab/Magia pruebas de habilidad at difficulties of 8 or more depending on the subtlety of the enchantment.
 Mages with prepared spells are visible to the caster, though which spells the subject might have prepared is not knowable.
 As a side effect of this spell, the ambient thaumic currents cast enough quasi-light to allow the caster to see normally even in perfect darkness.
 
@@ -305,7 +305,7 @@ The frozen area warms again at the usual rate for the surrounding environment.
 The caster sweeps away all unwanted magical effects y enchantments within a twenty-foot radius, centered on any visible point within one hundred feet per level.
 If the magical effect was cast by a creature with equal or fewer hit dice or levels, the effect is negated automatically.
 
-Otherwise, a contested Int/Magic or Cha/Magic habilidad roll must be made, with higher-leveled caster gaining a +2 bonus on their roll y the dispeller winning any ties.
+Otherwise, a contested Int/Magia or Cha/Magia habilidad roll must be made, with higher-leveled caster gaining a +2 bonus on their roll y the dispeller winning any ties.
 This spell is not strong enough to permanently suppress standing magical effects, y requires the aforementioned contested roll to have any chance to even temporarily suppressing them.
 If successful, the effect is negated for 1d6 rondas.
 
@@ -355,7 +355,7 @@ This spell is very subtle in its casting, y can be invoked without any visible g
 ### Ineluctable Shackles of Volition Level 1
 
 The mage targets a visible living creature within 100 feet.
-The subject must immediately make a Mental tirada de salvación at a penalty equal to the caster's Magic habilidad or become enthralled to the caster's will.
+The subject must immediately make a Mental tirada de salvación at a penalty equal to the caster's Magia habilidad or become enthralled to the caster's will.
 Such victims will obey any physical commands issued by the caster, barring ones that seem suicidal or patently meant to result in their murder.
 The caster cannot order the creature to answer questions or perform acts that require independent judgment, nor to use non-physical talentos or spells, but it will fight for the caster or to defend its own life.
 Enchanted victims appear torpid y dazed, y will act only to defend themselves or satisfy their needs.
@@ -417,7 +417,7 @@ The target must be able to understand the caster's wishes, but will obey them to
 They must make a Mental tirada de salvación to resist performing even suicidal acts.
 The spell lasts until it is dispelled or the caster releases the target.
 A caster can have no more creatures under this spell than twice their level or hit dice; if this number is exceeded, the earliest thrall is freed first.
-Creatures under the effect of the Obnubilation of the Will display numerous small tics y magically-compelled quirks of behavior that may provoke puzzlement in casual observers y will give away the mental influence entirely to an onlooker with at least Magic-0 habilidad who can observe them for at least an hour.
+Creatures under the effect of the Obnubilation of the Will display numerous small tics y magically-compelled quirks of behavior that may provoke puzzlement in casual observers y will give away the mental influence entirely to an onlooker with at least Magia-0 habilidad who can observe them for at least an hour.
 
 ### The Ochre Sigil of Juxtaposition Level 4 [PENDIENTE]
 
@@ -491,7 +491,7 @@ This spell severely taxes those who take advantage of it, adding 1 Estrés Corpo
 The caster y up to one visible ally per caster level are briefly granted the ability to move in three dimensions, being able to walk y run upward into the air as easily as along flat ground.
 For the rest of the escena, those affected can move in such a way, remaining suspended in the air after their movement for the ronda.
 When the spell ends, either naturally or upon being dispelled, all affected targets float gently to the ground.
-Optionally, the caster can instead use this spell on one visible flying creature per caster level, which must make a Física save at a penalty equal to the caster's Magic habilidad or be forced to land as they had fallen half the distance they had descended.
+Optionally, the caster can instead use this spell on one visible flying creature per caster level, which must make a Física save at a penalty equal to the caster's Magia habilidad or be forced to land as they had fallen half the distance they had descended.
 For the rest of the escena, such creatures remain grounded y unable to fly.
 
 ### Sigil of Aeolian Auctoritas Level 4 [PENDIENTE]
@@ -706,7 +706,7 @@ Only No Parciales y Parciales Necromancers have the necessary background to lear
 
 The necromancer exerts their will over a number of hit dice worth of undead equal to twice their personaje level.
 These undead must be visible y within one hundred feet of the caster.
-Undead get a Mental tirada de salvación to resist this binding, at a penalty equal to the caster's Magic habilidad.
+Undead get a Mental tirada de salvación to resist this binding, at a penalty equal to the caster's Magia habilidad.
 Creatures only partially-bewitched by the spell due to their excess hit dice merely stand dazed for a ronda.
 Those fully within the hit die cap who are affected become suicidally loyal to the necromancer until they are released by the caster.
 Regardless of how often the caster uses this spell, they may have no more than twice their level worth of hit dice bound at any one time, with the oldest-enchanted being first released.
@@ -738,7 +738,7 @@ A necromancer can maintain only one such disguise per level, y it does not work 
 ### Augment Mortal Vitality Level 2 [PENDIENTE]
 
 The necromancer may refine y enhance the natural flow of vitality within a willing visible target.
-For the rest of the escena, all Física tiradas de salvación they make gain a bonus equal to the necromancer's Magic habilidad y they automatically stabilize when Herido Mortalmente.
+For the rest of the escena, all Física tiradas de salvación they make gain a bonus equal to the necromancer's Magia habilidad y they automatically stabilize when Herido Mortalmente.
 
 Once during the escena, as an Instantánea action, they can immediately heal from all damage inflicted by an injury that did not Mortally Wound them.
 The recipient of this spell gains one Estrés Corporal.
@@ -808,7 +808,7 @@ The clay of flesh y bone run obediently to the will of the necromancer.
 
 Whether living or undead, a willing or helpless victim under the effects of this spell can be reshaped into any roughly-equivalent form with an hour's work.
 Limbs can be added or removed y existing tissue can be recolored, re-textured, or rearranged to the necromancer's wishes.
-Perfect imitation of a particular creature requires a Des/Magic prueba de habilidad against difficulty 10.
+Perfect imitation of a particular creature requires a Des/Magia prueba de habilidad against difficulty 10.
 This spell is limited in the physical changes it can effect; a bonus of +1 can be added to modifier of Carisma or a physical attribute at the cost of a -1 penalty to the modifier of one of the same attributes, to a maximum of +2 or -2.
 This spell lasts until the necromancer lifts it or it is dispelled.
 
@@ -873,7 +873,7 @@ Wizards kept entirely away from their labs for weeks or months at a time might s
 
 ### The Development prueba de habilidad
 
-Once the lab is established, the raw materials gathered, y the necessary time taken, the mage makes an Int/Magic prueba de habilidad against a difficulty equal to 10 plus the spell level.
+Once the lab is established, the raw materials gathered, y the necessary time taken, the mage makes an Int/Magia prueba de habilidad against a difficulty equal to 10 plus the spell level.
 If they have apprentices to assist them, they can add +1 to their prueba de habilidad.
 Specialist mages researching spells in their own field add an additional +1 to the prueba de habilidad, so an Elementalist researching an Elementalist spell would get the bonus, as would a Necromancer researching a spell about undeath.
 Special resources or uniquely apposite grimoires gathered on an adventure might add an additional bonus to the roll.
@@ -942,8 +942,8 @@ If the spring was to irrigate miles of surrounding countryside, it would affect 
 The difficulty total is multiplied by the given multiplier of the biggest area affected, so if the 16-point example above affected the whole wizard's tower, its final difficulty would be 64 points.
 
 The architect must then demonstrate that they can actually design such a Working.
-A given designer multiplies their personaje level by their Magic habilidad level times two.
-Thus, a 6th level High Mago with Magic-3 habilidad would have a total of 36.
+A given designer multiplies their personaje level by their Magia habilidad level times two.
+Thus, a 6th level High Mago with Magia-3 habilidad would have a total of 36.
 If this total is equal or greater than the Working's difficulty, they can establish it alone.
 If it's at least half the difficulty, they can build it if they can find other mages to help them y make up the missing points.
 If it's less than half the difficulty, the whole enterprise is too difficult for them to envision.
@@ -970,7 +970,7 @@ It is for this reason that many of the Workings found in ancient dungeons or for
 
 \* Only demi-divine wizards can make these.
 
-## Magic Items y Enchanted Treasures
+## Magia Items y Enchanted Treasures
 
 Statting out specific magic items is left as an exercise for the reader.
 
@@ -985,9 +985,9 @@ The spell is then cast, with details of targeting y focus determined by the user
 
 Releasing a scroll safely requires a clear understanding of its magic.
 
-A user must have a Magic habilidad no more than one less than the suspended spell's level in order to safely trigger it.
-If a wielder doesn't have a high enough Magic habilidad, they can attempt to use the item anyway, albeit at considerable risk.
-An Int/Magic or Cha/Magic prueba de habilidad is needed against a difficulty of 8 plus the spell level.
+A user must have a Magia habilidad no more than one less than the suspended spell's level in order to safely trigger it.
+If a wielder doesn't have a high enough Magia habilidad, they can attempt to use the item anyway, albeit at considerable risk.
+An Int/Magia or Cha/Magia prueba de habilidad is needed against a difficulty of 8 plus the spell level.
 If it fails by one or two points, the spell fizzles y is wasted.
 If it fails by more than two points, it goes off, but at the wrong target or with the wrong effect at the GM's discretion.
 If the check succeeds, the spell goes off as intended.
@@ -1003,12 +1003,12 @@ Using a potion requires that it be Preparado y a Acción Principal be used to co
 
 Apprehending the Arcane Form can give a one-sentence description of the potion's intended effect.
 Touching a single drop of the fluid against a user's tongue can sometimes give a hint as well, with a tiny flicker of its effect impressed on the user.
-Aside from these, someone with the Magic habilidad can spend a full día in careful analysis of the potion, rolling Sab/Magic or Int/Magic against the potion's creation difficulty to identify its purpose.
+Aside from these, someone with the Magia habilidad can spend a full día in careful analysis of the potion, rolling Sab/Magia or Int/Magia against the potion's creation difficulty to identify its purpose.
 A given investigator can make only one attempt to identify it.
 
 Wizards can create potions as single-use magic items, with the base cost y difficulty varying depending on the nature of the potion's effect.
 
-### Magic Armas y Armadura
+### Magia Armas y Armadura
 
 Magical weapons y armor have a bonus, usually +1, but sometimes as great as +3.
 This bonus adds directly to the hit roll, damage roll, y Shock of weapons, while it adds to the base Clase de Armadura of armor.
@@ -1022,7 +1022,7 @@ These items usually require a Acción Principal to trigger any active talentos t
 Most magical devices are permanent, but wands, rods, y staves often have a limited number of charges.
 It is usually prohibitively difficult to recharge such devices.
 
-## Creating Magic Items
+## Creating Magia Items
 
 All permanent magical items are difficult to make.
 Even if the item is nothing more than a tankard that keeps its contents perpetually chilled, making that tankard is every bit as difficult as forging an enchanted sword.
@@ -1065,7 +1065,7 @@ From a GM's perspective, this required adventure is to ensure that a wizard who 
 ### Creating the Objeto
 
 If the creator is capable, the coin is at hand, y any adventuring components have been fetched, the mage can attempt to make the item.
-They spend the time given on the adjacent table y then make an Int/Magic prueba de habilidad against the appropriate difficulty.
+They spend the time given on the adjacent table y then make an Int/Magia prueba de habilidad against the appropriate difficulty.
 If they're making a batch of limited-use items, such as a batch of magic potions, they can make two doses for a +1 difficulty or four doses for a +2 difficulty.
 If they have an apprentice to aid them, they can add +1 to their prueba de habilidad.
 
@@ -1081,7 +1081,7 @@ A mage can generally keep adventuring while crafting a magic item, as the work d
 Particularly massive or powerful magic items might require the use of a dedicated laboratory, forcing the wizard to remain there while the work is underway lest the process be spoiled.
 Any special tools or resources such a laboratory requires are assumed to be part of the item's creation cost.
 
-#### Magic Objeto Creation Costs
+#### Magia Objeto Creation Costs
 
 | Type of Objeto                                                       | Creation Difficulty | Creation Coste in SP | Creation Time |
 | -------------------------------------------------------------------- | ------------------- | -------------------- | ------------- |

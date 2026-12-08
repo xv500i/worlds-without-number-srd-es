@@ -231,7 +231,7 @@ While exceedingly difficult, such projects are not out of the question for power
 
 They do require a few more steps than an ordinary project would require, however.
 
-The heroes must create one or more Workings dedicated to enabling the change, using the guidelines given in the Magic chapter.
+The heroes must create one or more Workings dedicated to enabling the change, using the guidelines given in the Magia chapter.
 
 The scope of these Workings must be large enough to affect the scope of the change itself; if the alteration is to be done to an entire region, then a region-sized Working must be built.
 Workings so large as to affect an entire kingdom are beyond the scope of modern magic, y only some special quest into the fathomless past could discover the keys to grand, world-spanning alterations.

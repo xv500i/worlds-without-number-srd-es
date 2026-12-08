@@ -2,123 +2,126 @@
 
 ## Atributos
 
-A personaje has six attributes ranging from 3 to 18, reflecting a range from the minimum viable capacity for a playable personaje to the maximum normal human level.
-Three of these attributes are physical.
+Un personaje tiene 6 atributos que van del 3 al 18, reflejando un rango de la capacidad mínima viable para un personaje jugable al máximo del desarrollo humano.
+3 atributos son físicos.
 
-- Fuerza, reflecting physical prowess, melee combate, carrying gear, y brute force.
-- Destreza, reflecting speed, evasion, manual destreza, reaction time, y combate iniciativa.
-- Constitución, reflecting hardiness, enduring injury, y tolerating large amounts of magical healing.
+- Fuerza: refleja la potencia física, el combate cuerpo a cuerpo, cargar peso y la fuerza bruta.
+- Destreza: representa la velocidad, la evasión, el tiempo de reacción y la iniciativa en combate.
+- Constitución: refleja la dureza, la resistencia a las heridas y la capacidad de aguantar la curación mágica.
 
-Three are mental attributes.
+3 atributos son mentales.
 
-- Inteligencia, reflecting memory, reasoning, technical habilidades, y general education.
-- Sabiduría, reflecting noticing things, making judgments, reading situations, y intuition.
-- Carisma, reflecting commanding, charming, attracting attention, y being taken seriously.
+- Inteligencia: representa la memoria, el razonamiento, la habilidad técnica y la educación general.
+- Sabiduría: refleja la percepción, el juicio, leer situaciones y la intuición.
+- Carisma: representa el mando, el encanto, el atractivo y ser tomado en serio.
 
-PNJs do not normally have attributes.
-If necessary, the GM can choose them as appropriate, but usually they are assumed to have average scores if it's ever relevant.
+Los PNJs no suelen tener atributos.
+Si fuera necesario, el GM puede decidir los atributos pero se asumen valores medios si fuera relevante.
 
 ### Generando los Atributos
 
-To generate their six attributes, the player rolls 3d6 in order, once for each attribute.
-At any point before section 1.5.0 in personaje creation the player may substitute a score of 14 for one rolled score.
+Para generar los 6 atributos, el jugador tira 3d6 en orden.
+Uno para cada atributo.
+En cualquier punto antes de [elegir las clases](#lista-de-clases) durante la creación del personaje, el jugador puede sustituir una puntuación de atributo por un 14.
 
-Optionally, a player may choose to assign their stats from the following array of numbers: 14, 12, 11, 10, 9, y 7, divided up as desired among the attributes.
-If an array is used a score may not be substituted with a 14 later.
+Opcionalmente, un jugador puede elegir usar los siguientes números para distribuir en sus atributos pero no puedes sustituir una puntuación por un 14:
+
+- 14, 12, 11, 10, 9, y 7
 
 ### Modificadores de Atributo
 
-Each attribute has a modifier, usually ranging from -2 to +2.
-This modifier is added to pruebas de habilidad, attack rolls, damage rolls, Shock damage, y the relevant tirada de salvación targets.
-An attribute score of 3 has a modifier of -2.
-A score of 4-7 has a modifier of -1.
-A score of 8-13 has a modifier of +0.
-A score of 14-17 has a modifier of +1.
-A score of 18 has a modifier of +2.
+Cada atributo tiene un modificador, usualmente entre -2 y +2.
+Este modificador se añade a las pruebas de habilidad, tiradas de ataque, tiradas de daño, daño de Shock y tiradas se salvación.
 
-Some Focos y talentos may add bonuses or penalties to an attribute's base modifier.
-Such bonuses or penalties cannot increase the modifier above +2 or below -2 unless explicitly indicated.
-Some injuries or personaje advancements may alter an attribute score; this new score may change the attribute's modifier.
+| Puntuación del atributo | Modificador |
+| ----------------------- | ----------- |
+| 3                       | -2          |
+| 4-7                     | -1          |
+| 8-13                    | 0           |
+| 14-17                   | +1          |
+| 18                      | +2          |
+
+Algunos Focos y talentos pueden añadir bonos o penalizadores al modificador base del atributo.
+Estos bonos y penalizadores no pueden incrementar el modificador por encima de +2 o por debajo de -2 a menos que lo indique claramente.
+Algunas heridas o avances del personaje pueden alterar la puntuación de atributo.
+Estos nuevos valores pueden cambiar el modificador del atributo.
 
 ## Habilidades
 
-A personaje's habilidades are the PC's learned talentos.
-A newly-created personaje starts with a few relevant habilidades y may acquire more as they advance in level.
-PNJs do not have individual habilidades, instead relying on their combate stat line's habilidad bonus when relevant.
-See section 2.3.0 for the rules for making pruebas de habilidad.
+Las habilidades los talentos que los perosnajes han aprendido.
+Un personaje nuevo empieza con unas pocas habilidades y pueden adquirir más según avancen de nivel.
+Los PNJs no tienen habilidades individuales, sino que usan su valor de habilidad de sus estadísticas.
 
 ### Niveles de Habilidad
 
-Habilidades are rated on a scale between level-0 y level-4.
-A personaje must reach a certain minimum experience level to develop a habilidad to level-2 or beyond.
+Las habilidades se clasifican en una escala que va de nivel-0 a nivel-4.
+Un personaje debe llegar a un nivel mínimo para desarrollar habilidades por encima de nivel-2.
 
-| Nivel   | Descripción                                                                    |
-| ------- | ------------------------------------------------------------------------------ |
-| Nivel-0 | Basic competence in the habilidad, such as an ordinary practitioner would have |
-| Nivel-1 | An experienced professional in the habilidad, clearly better than most         |
-| Nivel-2 | Veteran expert, one respected even by those with considerable experience       |
-| Nivel-3 | Master of the habilidad, likely one of the best in the city                    |
-| Nivel-4 | Superlative expertise, one of the best in the world                            |
+| Nivel   | Descripción                                                               |
+| ------- | ------------------------------------------------------------------------- |
+| Nivel-0 | Competencia básica en una habilidad (un uso ordinario)                    |
+| Nivel-1 | Un profesional experimentado mejor que la mayoría                         |
+| Nivel-2 | Un experto veterano respetado por aquellos que tienen algo de experiencia |
+| Nivel-3 | Un maestro y de los mejores en la ciudad                                  |
+| Nivel-4 | Conocimiento supremo y de los mejores en el mundo                         |
 
 ### Obtener Habilidades durante la Creación de Personaje
 
-Characters gain habilidades from their Trasfondo as described in the section below y from a single free pick in section 1.7.4.
-Some Focos also grant particular habilidades.
-The first time a habilidad is picked or given, a personaje obtains it at level-0.
-The second time it is picked or given, the habilidad becomes level-1.
-The third y further times a habilidad is picked or given during personaje creation, the player instead picks any other habilidad that is not already level-1.
-No personaje can begin play with habilidades above level-1.
+Los personajes ganan habilidades de sus trasfondos como se describe a continuación y además eligen una adicional.
+Algunos focos también proporcionan habilidades.
+La primera vez que se gana una habilidad, el personaje la obtiene a nivel-0.
+La segunda vez, la habilidad pasa a tener nivel-1.
+La tercera vez y siguientes que se ganen durante la creación de personaje se deberá elegir otra habilidad que no esté a nivel-1.
+Ningún personaje puede empezar con habilidades por encima de nivel-1.
 
 ### Lista de Habilidades
 
-The following habilidades are standard to most fantasy campaigns.
-Gms may add or subtract from this list for specialized settings.
-Some habilidades may overlap at points in their application; the personaje may use either habilidad at their discretion.
+Las habilidades que siguen son las estándar para las campañas de fantasía.
+El GM puede añadir o quitar de esta lista para su ambientación.
+Algunas habilidades se pueden pisar con otras en puntos específicos, así que el personaje puede elegir usar la habilidad que prefiera.
 
-- **Administer**: Keep an organization running smoothly, scribe things well, plan out logistics, identify incompetent or treacherous workers, analyze records or archives, or otherwise do things that an executive or middle-manager would need to do.
-- **Connect**: Find or know people who are useful to your purposes, make friendships or social acquaintances, know who to talk to get favors or services, y call on the help or resources of organizations you belong to.
-  Connect covers your PC's ability to find the people you need, though convincing them to help may require more than this.
-- **Convince**: Persuade a listener that something you are saying is true.
-  Naturally, the more implausible the claim or more emotionally repugnant it is to them, the more difficult it is to persuade them.
-  Furthermore, how they act on their newfound conviction is up to them y their motivations, y may not be perfectly predictable.
-- **Fabricar**: Fabricar or repair goods y technology appropriate to the PC's background y society.
-  The Fabricar habilidad can be used for a wide range of artisan pursuits, though a GM is within their rights to keep the PC from building complex things that are too far away from their past background y experience.
-- **Atletismo**: Correr, swim, climb, jump, labor for long periods, throw things, or otherwise exert your physical fuerza, stamina, y coordination.
-  Even a PC with poor physical attributes might have a good Atletismo habilidad reflecting athletic training y expertise in making the most of their available talents.
-- **Curar**: Treat wounds, cure diseases, neutralize poisons, diagnose psychological health issues, y otherwise tend to the wounds of body y mind.
-  The Curar habilidad cannot cure lost hit points directly, but it's a vital habilidad in stabilizing Herido Mortalmente allies or ensuring clean recovery.
-- **Know**: Know matters of history, geography, natural science, zoology, y other academic fields appropriate to a sage or scholar.
-  While some sages might specialize in particular fields, most learned men y women in this age have a broad range of understanding, y will rarely be unable to even attempt to answer a question relevant to this habilidad.
-- **Lead**: Inspire others to follow your lead y believe in your plans y goals.
-  Manage subordinates y keep them focused, loyal, y motivated in the face of danger or failure.
-  A successful leader will keep their subordinate's faith y confidence even when reason might make the leader's plan appear questionable at best.
-- **Magic**: Cast or analyze magic y know things about famous mages or notable magical events.
-  Classes that can't cast spells obtain only intellectual y scholarly benefits from this habilidad.
-- **Descubrir**: Descubrir small details, impending ambushes, hidden features, or concealed objects.
-  Detect subtle smells, sounds, or other sensory input.
-  Descubrir cannot be used simply to detect a lie, but keen attention can often discern a subject's emotional state.
-- **Perform**: Sing, act, dance, orate, or otherwise perform impressively for an audience.
-  Compose music, plays, writings, or other works of performance art.
-  Most performers will have a particular field they excel at, though polymaths might exist if the PC's background is appropriate for such versatility.
-- **Pray**: Perform the clerical rites of your religion, y be familiar with the gods, demons, y taboos of major y minor faiths, y identify iconography y persons of religious importance.
-  Pray also helps you know the state of local faiths y the important persons in their hierarchies.
-- **Golpear**: Fight unarmed or with natural body weaponry.
-  Golpear, kick, grapple, or otherwise brawl without the benefit of man-made tools.
-  This mode of fighting is inefficient at best without some special Foco to improve it, but it's reliably non-lethal.
-- **Montar**: Montar an animal, drive a cart or carriage, or otherwise deal with land transportation.
-  This habilidad also includes competence at mount care y tending, basic cart or carriage repair, judging good horseflesh, y other habilidades appropriate to a beast-rider of whatever society the PC comes from.
-- **Surcar**: Surcar or repair a ship, build small craft, navigate by the stars, read sea weather, manage sailors, y otherwise conduct the business of a professional mariner.
-  This habilidad may apply to more esoteric means of vehicular travel in some societies.
-- **Disparar**: Fire a bow or crossbow or throw a hurled weapon.
-  Maintain ranged weaponry y fletch arrows.
-- **Sigilo**: Move silently, hide in shadows, avoid descubrir, pick pockets, disguise yourself, pick locks, defeat traps, or otherwise overcome security measures.
-- **Cortar**: Fight with melee weapons or throw a hurled weapon.
-  Maintain y identify weaponry.
-- **Survive**: Hunt, fish, navigate by the stars, mitigate environmental hazards, identify plants y wildlife, y craft basic survival tools y shelter.
-  A PC's Survive habilidad is most pertinent to the environments in their background, but the basic principles can be applied in all but the most alien environments.
-- **Trade**: Buy y sell at a profit, identify the worth of goods or treasures, deal with merchants y traders, find black-market goods y services, y know laws regarding smuggling y contraband.
-- **Work**: This habilidad is a catch-all for any profession that might not otherwise merit its own habilidad, such as a painter, lawyer, farmer, or herdsman.
-  The precise habilidad it represents will vary with the PC's background.
+- **Administrar**: Gestionar una organización para que funcione sin problemas, transcribir documentos, planificar la logística, identificar trabajadores competentes, analizar archivos o cualquier actividad que realizaría un encargado.
+- **Contactos**: Encontrar o conocer personas útiles para un propósito, hacer amigos o moverse socialmente, conocer la persona adecuada para obtener favores o servicios y pedir ayuda o recursos a las organizaciones donde pertenezcas.
+- **Convencer**: Persuadir a alguien de que lo que dices es verdad.
+  Naturalmente, cuanto más improbable sea tu reclamo o más aversión le genere, más difícil será de convencer.
+  Además, la manera en que actuen con su nueva convicción depende de la persona y sus motivaciones.
+- **Fabricar**: Fabricar o reparar bienes y tecnología adecuada a la sociedad y el trasfondo del PJ.
+  Fabricar tiene amplios usos aunque el GM puede vetar la construcción de cosas complejas que estén demasiado alejadas del trasfondo y la experiencia.
+- **Atletismo**: Correr, nadar, escalar, saltar, esfuerzos continuados, arrojar cosas o ejercer fuerza física, estamina y coordinación.
+  Incluso un PJ con condición física deplorable puede tener una buena habilidad de Atletismo reflejando su entrenamiento y experiencia.
+- **Curar**: Tratar heridas, curar enfermedades, eliminar venenos, diagnosticar problemas de salud y cerrar las heridas del cuerpo y la mente.
+  La habilidad de Curar no restaura puntos de golpe perdidos directamente, pero es una habilidad vital para estabilizar personajes que hayan estado Heridos Mortalmente o para asegurar su recuperación a largo plazo.
+- **Saber**: conocer la historia, la geografía, las ciencas naturales, zoologia y otros campos académicos apropiados a un sabio o académico.
+  Al contrario que los sabios que se especializan en campos concretos, la mayoría de personas adultas tienen un conocimiento amplio pero básico y no podrán contestar a preguntas relacionadas con esta habilidad.
+- **Liderar**: Inspirar a los demás para seguirte, creer en tus planes y objetivos.
+  Gestionar subordinados y mantenerlos enfocados, leales y motivados cuando se enfrenten al peligro o al fallo.
+  Un líder exitoso mantendrá la fe de sus subordinados y su confianza aun cuando sus planes son cuestionables.s plan appear questionable at best.
+- **Magia**: Lanza, analiza magia y descubre cosas sobre magos famosos o eventos mágicos.
+  Las clases que no pueden lanzar magia solo obtienen el beneficio intelectual y académico de esta habilidad.
+- **Descubrir**: Descubrir detalles minuciosos, emboscadas o cosas escondidas.
+  Se puede usar para detectar olores, sonidos u otros sentidos.
+  Descubrir no se puede usar simplemente para detectar una mentira, pero una buena observación puede detectar el estado emocional de un sujeto.
+- **Interpretación**: Cantar, actuar, bailar, hablar o interpretar para una audiencia.
+  Componer musica, actuaciones, escritos o cualquier forma de arte.
+  La mayoría de intérpretes se especializan en un campo particular aunque algunos pueden ser más versátiles.
+- **Rezar**: Realizar los rituales de tu religión, ser familiar con los dioses, demonios, tabúes, fes, identificar iconografía y personas de importancia religiosa.
+  Rezar también ayuda a saber el estado de las fes locales y las personas importantes en su jerarquía.
+- **Golpear**: Pelear sin armas o con tu cuerpo como arma.
+  Golpear, dar patadas, apresar o pelear sin el uso de herramientas.
+  Este modo de pelea es ineficaz salvo que se combine con focos adecuados pero es confiablemente no letal.
+- **Montar**: Montar un animal, conducir una carreta, carro o cualquier transporte terrestre.
+  Esta habilidad también incluye el cuidado y mantenimiento del vehículo y los animales.
+- **Surcar**: Surcar agua o reparar un barco, barca, guiarse por las estrellas, leer el tiempo en alta mar, gestionar marineros o cualquier otra tarea de un marinero profesional.
+- **Disparar**: Disparar un arco, una ballesta o una arma arrojadiza.
+  Mantener armas a distancia y fabricar flechas.
+- **Sigilo**: Mover silenciosamente, esconderse en las sombras, evitar ser descubierto, vaciar bolsillos, disfrazarse, abrir cerraduras, trampas o cualquier mecanismo de seguridad.
+- **Cortar**: Luchar con armas cuerpo a cuerpo o lanzar una arma.
+  Mantener e identificar armas.
+- **Supervivencia**: Cazar, pescar, guiarse con las estrellas, mitigar peligros ambientales, identificar plantas o animales, fabricar herramientas de supervivencia y encontrar cobijo.
+  La Supervivencia es una habilidad que se especializa según el trasfondo del PC, extendiéndose a sólo nociones básicas en otros entornos no familiares.alien environments.
+- **Comercio**: Comprar y vender para obtener beneficio, identificar el valor de bienes o tesoros, gestionar tratos con mercaderes, encontrar bienes y servicios en mercados negros y saber las leyes que gobiernan el contrabando.
+- **Profesión**: Esta habilidad captura cualquier profesión que no tenga una habilidad por si sola como pintor, granjero o abogado.
+  Lo que signifique exactamente dependerá del trasfondo del PC.
 
 ## Trasfondo
 
@@ -166,8 +169,8 @@ Free habilidad: Fabricar
 
 | d8  | learning  |
 | --- | --------- |
-| 1   | Connect   |
-| 2   | Convince  |
+| 1   | Contactos |
+| 2   | Convencer |
 | 3   | craft     |
 | 4   | craft     |
 | 5   | exert     |
@@ -177,7 +180,7 @@ Free habilidad: Fabricar
 
 ### Bárbaro
 
-Free habilidad: Survive
+Free habilidad: Supervivencia
 
 | d6  | growth         |
 | --- | -------------- |
@@ -191,7 +194,7 @@ Free habilidad: Survive
 | d8  | learning    |
 | --- | ----------- |
 | 1   | Any combate |
-| 2   | Connect     |
+| 2   | Contactos   |
 | 3   | exert       |
 | 4   | lead        |
 | 5   | descubrir   |
@@ -348,23 +351,23 @@ The Accursed are those men y women who have made pacts with otherworldly beings,
 The Accursed is a partial Mago class that must be joined with a second partial class by an Aventurero.
 A Parciales Guerrero/Accursed might be a grim demonic warrior, a Parciales Experto/Accursed might be a sinister tempter, while a Parciales Mago/Accursed could be a sorcerer willing to pact with foul creatures for their poderes.
 
-All Accursed gain Magic-0 during personaje creation.
+All Accursed gain Magia-0 during personaje creation.
 Even those who are not spellcasters must understand the ways of eldritch beings y the subtleties of sorcery.
 
-While the artes of Accursed Blade y Accursed Bolt use Magic as their combate habilidad, Focos that normally apply to mundane weapons such as Armsmaster or Deadeye also benefit their relevant melee or ranged attacks.
-For these Focos, read "Magic" in place of "Disparar" or "Cortar" when gaining their benefits, including the granted habilidad y the stacking damage bonus that the first level of the Foco may grant.
+While the artes of Accursed Blade y Accursed Bolt use Magia as their combate habilidad, Focos that normally apply to mundane weapons such as Armsmaster or Deadeye also benefit their relevant melee or ranged attacks.
+For these Focos, read "Magia" in place of "Disparar" or "Cortar" when gaining their benefits, including the granted habilidad y the stacking damage bonus that the first level of the Foco may grant.
 
 #### Accursed Artes
 
-An Accursed has an Effort score equal to their Magic habilidad level plus their Inteligencia or Carisma modifier, to a minimum of one point.
+An Accursed has an Effort score equal to their Magia habilidad level plus their Inteligencia or Carisma modifier, to a minimum of one point.
 Every Accursed gains either Accursed Bolt or Accursed Blade as a starting art, plus one more of their choice.
 Accursed artes may be used in or out of armor.
 
 Accursed Blade: As an Rápida action, manifest an occult melee weapon as a one-handed 1d8 weapon or a two-handed 2d6 weapon.
-Both add your Magic habilidad to the damage roll, have a Shock rating of 2/15, y use Magic as the attack habilidad y the best of Fue, Des, Int, or Cha as its modifying attribute.
+Both add your Magia habilidad to the damage roll, have a Shock rating of 2/15, y use Magia as the attack habilidad y the best of Fue, Des, Int, or Cha as its modifying attribute.
 
 Accursed Bolt: As Accursed Blade, but you launch blasts of occult force instead of meleeing.
-Their damage is 1d8 plus your Magic habilidad, their range is 200', y the bolts can be thrown in melee at a -4 penalty to hit.
+Their damage is 1d8 plus your Magia habilidad, their range is 200', y the bolts can be thrown in melee at a -4 penalty to hit.
 These bolts need both hands free to hurl them.
 
 Bewitching Distraction: Commit Effort for the día as a Acción Principal when talking to an intelligent target when not in combate.
@@ -377,7 +380,7 @@ Chosen targets who hear y understand must make a Mental save or perform that act
 Devil's Bargain: As a Acción Principal, consecrate a deal you've made with an uncoerced person.
 If they violate the deal or its spirit, you know instantly y may inflict 1d6 damage per level on them if desired.
 
-Dire Pact: Adversarios suffer a penalty equal to your Magic habilidad on all saves versus your Accursed artes.
+Dire Pact: Adversarios suffer a penalty equal to your Magia habilidad on all saves versus your Accursed artes.
 If they succeed, however, you gain one Estrés Corporal.
 
 Lying Face: Commit Effort as a Acción Principal; while it remains Committed, you can disguise yourself as any humanoid of the same general size, including clothing, scent, y voice.
@@ -481,7 +484,7 @@ Bards are those who have an uncanny ability to move others through the power of 
 The Bard is a partial Experto class that must be joined with a second partial class by an Aventurero.
 A Parciales Guerrero/Bard might be a martial skald, a Parciales Experto/Bard might be a light-fingered troubadour, while a Parciales Mago/Bard might mix true magic in with their artful performances.
 
-All Bards gain Perform-0 during personaje creation.
+All Bards gain Interpretación-0 during personaje creation.
 Their talentos hinge on their power to move a listener, whether that is by song, musicianship, or stirring oratory.
 
 Unlike the normal Parciales Experto class, Bards do not get a bonus non-combate Foco at first level, nor do they get a Parciales Experto's bonus habilidad point when advancing a personaje level.
@@ -489,7 +492,7 @@ One who takes the standard Parciales Experto for their other class gains these t
 
 #### Bard Artes
 
-A Bard has an Effort score equal to their Perform habilidad level plus their Carisma modifier, to a minimum of one point.
+A Bard has an Effort score equal to their Interpretación habilidad level plus their Carisma modifier, to a minimum of one point.
 Bard artes may be used in or out of armor, y do not count as magical effects for the purposes of talentos that counter or detect magic.
 Unless specified otherwise, their range is out to normal unaided voice range.
 
@@ -511,7 +514,7 @@ Deft Fingers: You're accustomed to juggling your belongings while holding an ins
 Your maximum Preparado item count increases by two.
 
 Entangle Incantation: Commit Effort for the escena as an Instantánea action when an foe within 60' incants a spell.
-Your voice tangles with their words, forcing them to make an opposed Int/Magic vs Cha/Perform prueba de habilidad against you, with a +2 bonus to your roll.
+Your voice tangles with their words, forcing them to make an opposed Int/Magia vs Cha/Interpretación prueba de habilidad against you, with a +2 bonus to your roll.
 If you tie or succeed, the spell fizzles y is wasted.
 This art can be used only once per ronda.
 
@@ -616,7 +619,7 @@ For some, these talentos are the fruit of rigorous magical study, while others o
 Beastmaster Benefits The Beastmaster exists only as a partial Mago class, meant to be taken by an Aventurero along with another partial class.
 A Parciales Guerrero/Beastmaster may be a savage barbarian or wood-wise ranger, while a Parciales Experto/Beastmaster might be a masterful hunter or zoologist.
 
-All Beastmasters get Survive as a bonus habilidad at level-0, or at level-1 if they already have it at level-0.
+All Beastmasters get Supervivencia as a bonus habilidad at level-0, or at level-1 if they already have it at level-0.
 The amount of time they spend in the wilderness learning of its ways can't help but teach them how to survive in hard conditions y navigate the perils of an untamed land.
 
 #### Beastmaster Companions
@@ -650,13 +653,13 @@ Of course, the master is expected to treat this companion as the beloved friend 
 
 #### Beastmaster Artes
 
-Beastmaster Effort is calculated with Survive, y is equal to the PC's Survive habilidad level plus the higher of their Sabiduría or Carisma modifiers, to a minimum of one point.
+Beastmaster Effort is calculated with Supervivencia, y is equal to the PC's Supervivencia habilidad level plus the higher of their Sabiduría or Carisma modifiers, to a minimum of one point.
 All Beastmasters start play with the Bind Companion art y one more of their choosing.
 They learn additional artes as they gain experience.
 Unlike some Mago traditions, Beastmasters can use their artes normally while armored.
 
 Bind Companion: With a día's work in a location you can find y bind a suitable animal companion.
-If looking for a particular type of companion, it must be found in the area y may require a Sab/Survive prueba de habilidad at a difficulty of 10 or more if it's a particularly rare creature.
+If looking for a particular type of companion, it must be found in the area y may require a Sab/Supervivencia prueba de habilidad at a difficulty of 10 or more if it's a particularly rare creature.
 If you encounter a suitable animal on an adventure, you may bind it as a Acción Principal, with the creature allowed a Mental tirada de salvación to resist y become impervious to your poderes.
 You may release a companion as a Acción Principal if you no longer wish its service or want to bind a different beast.
 
@@ -679,9 +682,9 @@ This CA can be modified by shields or Destreza modifiers, but not by armor.
 Howl of Distant Summons: You can call former animal companions to your side by Committing Effort for the día as a Acción Principal.
 The howl extends through time as well as space, y the subject will have received the message in time to reach your side within five minutes after you call for it.
 Once summoned, you may bind it again if you have no current companion.
-If the journey is exceptionally dangerous, difficult, or long, you'll need to make a Cha/Survive prueba de habilidad against a difficulty of 10 or more; on a failure, the beast could not make the journey y cannot be called by this power for another week.
+If the journey is exceptionally dangerous, difficult, or long, you'll need to make a Cha/Supervivencia prueba de habilidad against a difficulty of 10 or more; on a failure, the beast could not make the journey y cannot be called by this power for another week.
 
-Know the Weak Spot: Whenever inflicting damage on a beast with a weapon or physical attack, roll the damage twice y take the higher score.
+Saber the Weak Spot: Whenever inflicting damage on a beast with a weapon or physical attack, roll the damage twice y take the higher score.
 Optionally, Commit Effort for the escena as an Instantánea action when an ally within earshot hits a beast; your shouted advice or distracting help allows them to roll damage twice y take the better result as well.
 
 Mind Call: Commit Effort for the escena as an Rápida action.
@@ -778,12 +781,12 @@ The Blood Priest exists only as a partial Mago class, to be taken by an Aventure
 A Parciales Guerrero/Blood Priest might be a crusader for their god, wielding steel y terror against the evils of this world.
 A Parciales Experto/Blood Priest might be an inquisitor, investigating dubious figures y sifting out the truth of mysterious events.
 
-All Blood Priests gain Pray as a bonus habilidad, acquiring it at level-0, or level-1 if they already have it at level-0.
+All Blood Priests gain Rezar as a bonus habilidad, acquiring it at level-0, or level-1 if they already have it at level-0.
 Even a "Blood Priest" who has only learned their talentos through study of their scriptures must master a wide variety of ecclesiastical rites y rituals in order to activate their poderes.
 
 #### Blood Priest Artes
 
-Blood Priest Effort is calculated with Pray, with their total maximum Effort being equal to their Pray habilidad plus the higher of their Sabiduría or Carisma modifiers, to a minimum of one point.
+Blood Priest Effort is calculated with Rezar, with their total maximum Effort being equal to their Rezar habilidad plus the higher of their Sabiduría or Carisma modifiers, to a minimum of one point.
 
 At first level, the Blood Priest may choose two of the following miracles to master, y gain more as they advance in levels.
 Once chosen, a miracle pick is permanent y cannot be changed later.
@@ -802,7 +805,7 @@ The GM will tell you whether the likely outcome of that choice is weal, woe, a m
 This insight cannot perceive likely outcomes more than an hour or so into the future.
 
 Fear No Flame: Commit Effort for the día as an Rápida action while nominating a visible target.
-For the rest of the escena, they are immune to non-magical flame, smoke, or explosive damage, y decrease any sources of such magical damage they take by five points per level of Pray you have.
+For the rest of the escena, they are immune to non-magical flame, smoke, or explosive damage, y decrease any sources of such magical damage they take by five points per level of Rezar you have.
 
 God Wills It: Commit Effort for the día as an Instantánea action y loudly call down your god's blessing on your comrades.
 For the rest of the escena, up to six allies per personaje level in earshot gain an effective Moral of 12 y a +1 bonus to hit y damage rolls, including any Shock that may be inflicted.
@@ -827,7 +830,7 @@ The Ligera of Faith: Commit Effort as an Rápida action; while it remains Commit
 At your discretion, this light is visible only to you y your comrades, including up to a dozen allies.
 
 Transubstantiation: Commit Effort for the día as a Acción Principal to transform up to a gallon of any liquid into sacred blood.
-A draught of this holy liquid is sufficient to sustain a drinker for a día without further food or drink y will heal 1d6 plus the user's Pray habilidad in lost hit points.
+A draught of this holy liquid is sufficient to sustain a drinker for a día without further food or drink y will heal 1d6 plus the user's Rezar habilidad in lost hit points.
 A gallon of blood is sufficient to help a half-dozen people.
 The benefits of this art can be enjoyed only once per día, y any undrunk blood sublimates away within a minute.
 
@@ -1059,7 +1062,7 @@ While they are capable of using Alta Magia, their specialist spells focus chiefl
 
 #### Elementalist Benefits
 
-All Elementalists gain Magic as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
+All Elementalists gain Magia as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
 
 Elementalists can prepare y cast Alta Magia spells in addition to the spells specific to Elementalists.
 As usual for spellcasters, Elementalists can't cast spells or use artes while armored or holding a shield.
@@ -1074,7 +1077,7 @@ Once chosen, an art cannot be changed.
 
 #### Elementalist Artes
 
-Elementalist Effort is calculated as usual, with each PC's maximum being equal to one plus their Magic habilidad level plus the better of their Inteligencia or Carisma modifiers.
+Elementalist Effort is calculated as usual, with each PC's maximum being equal to one plus their Magia habilidad level plus the better of their Inteligencia or Carisma modifiers.
 Parciales Elementalists have a score one point lower than this, albeit not less than one.
 
 Elemental Resilience: You are unharmed by mundane extremes of cold or by heat less than that of a furnace.
@@ -1094,7 +1097,7 @@ Earthsight: Commit Effort for the escena as an Rápida action.
 For the rest of the escena, you can see the outlines of solid objects even in perfect darkness, y can peer through a number of feet of earth or stone equal to your personaje level.
 
 Elemental Blast: Commit Effort for the escena as a Acción Principal to hurl a blast of some elemental force at a visible target within fifty feet per personaje level.
-The attack is made with Magic as the combate habilidad, Int, Cha, or Des as the attribute, y a bonus to hit equal to your personaje level.
+The attack is made with Magia as the combate habilidad, Int, Cha, or Des as the attribute, y a bonus to hit equal to your personaje level.
 It is not hindered by melee foes.
 On a hit, the attack does 1d6 damage plus your personaje level y attribute mod.
 The blast may have collateral effects on objects in the case of hurled fire or a torrent of pressurized water, but any conjured matter vanishes at the end of the ronda.
@@ -1323,7 +1326,7 @@ Once chosen, an art is permanent y cannot be exchanged.
 
 #### Healer Artes
 
-Healer Effort is calculated with Curar rather than Magic, with each PC's maximum being equal to their Curar habilidad level plus the better of their Inteligencia or Carisma modifiers, to a minimum of one point.
+Healer Effort is calculated with Curar rather than Magia, with each PC's maximum being equal to their Curar habilidad level plus the better of their Inteligencia or Carisma modifiers, to a minimum of one point.
 
 All Healers are trained in the Curación Touch art, but may develop other techniques with time.
 
@@ -1445,7 +1448,7 @@ Their spells tend to be generalist in nature rather than focusing on particular 
 
 #### High Mago Benefits
 
-All Altos Magos gain Magic as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
+All Altos Magos gain Magia as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
 Every High Mago is well-educated in the principles of magic as understood by the sorcerers of this world.
 
 Altos Magos can prepare y cast Alta Magia spells, y have a number of artes dedicated to improving their use of these incantations.
@@ -1464,15 +1467,15 @@ Once picked, an art cannot be changed.
 
 #### High Mago Artes
 
-High Mago Effort is calculated as usual, with each PC's maximum being equal to one plus their Magic habilidad level plus the better of their Inteligencia or Carisma modifiers.
+High Mago Effort is calculated as usual, with each PC's maximum being equal to one plus their Magia habilidad level plus the better of their Inteligencia or Carisma modifiers.
 Parciales Altos Magos have a score one point lower than this, albeit not less than one.
 
 Arcane Lexicon: Commit Effort for the escena.
 For the rest of the escena, you can read any script that was not intentionally obfuscated or encoded by its writer.
 Extremely esoteric or nonhuman scripts may not be comprehensible this way; the "plain meaning" of the text might be utterly foreign to human logic.
 
-Counter Magic: Commit Effort for the día as an Instantánea action when a visible enemy mage casts a spell.
-Both of you make opposed Int/Magic or Cha/Magic pruebas de habilidad; if you win, their spell fizzles y is wasted.
+Counter Magia: Commit Effort for the día as an Instantánea action when a visible enemy mage casts a spell.
+Both of you make opposed Int/Magia or Cha/Magia pruebas de habilidad; if you win, their spell fizzles y is wasted.
 This art only works on actual spellcasters y not creatures that merely activate magical poderes.
 You can use this art no more than once per ronda.
 
@@ -1499,10 +1502,10 @@ You may do so in perfect silence y without need for somatic gestures, though dam
 Retain Sorcery: Commit Effort for the día as an Rápida action after casting a spell; it does not count against your casting limits for the día.
 You can use this art no more than once per día, y the stress of using it prevents you from casting another spell before the end of your next turn.
 
-Sense Magic: Commit Effort as an Instantánea action; while it remains committed, you can visually perceive magical energy y get a one-sentence description of the effect of any standing magics or magical items you inspect.
+Sense Magia: Commit Effort as an Instantánea action; while it remains committed, you can visually perceive magical energy y get a one-sentence description of the effect of any standing magics or magical items you inspect.
 The ambient magical energies in most areas allow you to see clearly even in conditions of perfect darkness.
 
-Suppress Magic: Commit Effort for the día as an Rápida action y target a visible or known magical effect within one hundred feet.
+Suppress Magia: Commit Effort for the día as an Rápida action y target a visible or known magical effect within one hundred feet.
 The effect is suppressed as if by the Extirpate Arcana spell for 1d6 rondas plus the caster's personaje level.
 Conjuros cast by more powerful casters may not be successfully suppressed, as noted in the spell description.
 
@@ -1616,7 +1619,7 @@ In exchange, an Invoker sacrifices artes y finds more powerful spells to be more
 
 #### Invoker Benefits
 
-All Invocadores gain Magic as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
+All Invocadores gain Magia as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
 Their arcane versatility requires a thorough grounding in theory.
 
 Invocadores can learn y prepare spells of the Alta Magia tradition, y have the same limits on casting in armor as they do.
@@ -1639,7 +1642,7 @@ Your Invoker has received a great deal of education in a specialist arcane lanza
 Only Invocadores can take this Foco, y it can only be taken once.
 
 Level 1: You may learn y prepare spells of your chosen tradition as well as those of Alta Magia.
-You gain artes as if a first level practitioner of that tradition, full or partial based on whether you're a full or partial Invoker, y your maximum Effort score is equal to your Magic habilidad, to a minimum of 1.
+You gain artes as if a first level practitioner of that tradition, full or partial based on whether you're a full or partial Invoker, y your maximum Effort score is equal to your Magia habilidad, to a minimum of 1.
 You cannot gain further artes from this tradition.
 
 #### Parciales Invoker Hit Dice y Attack Bonuses
@@ -1735,7 +1738,7 @@ As no Mago class is allowed to pair with this profession, this usually means a P
 Unlike the normal Parciales Guerrero class, Mageslayers do not get a bonus combate Foco at first level, nor do they grant a Parciales Guerrero's +2 hit points per hit die.
 If their other Parciales class is Guerrero, they gain these benefits normally.
 
-All Mageslayers gain Magic-0 during personaje creation.
+All Mageslayers gain Magia-0 during personaje creation.
 While it cannot be used for item creation or other magical pursuits, it allows them an intellectual understanding of their prey's talentos.
 
 Mageslayers gain special artes at first level y as they advance.
@@ -1757,7 +1760,7 @@ Potent as the Mageslayer's artes may be, they are not strong enough to negate ma
 
 #### Mageslayer Artes
 
-A Mageslayer has an Effort score equal to their Magic habilidad level plus their highest attribute modifier among Inteligencia y Constitución, to a minimum of one point.
+A Mageslayer has an Effort score equal to their Magia habilidad level plus their highest attribute modifier among Inteligencia y Constitución, to a minimum of one point.
 Mageslayer artes may be used in or out of armor, y require no free hands, incantations, or other overt acciones, though some sects have favored prayers or oaths.
 
 A Mageslayer gains their artes at a set rate, beginning with Antimage y Magebane at first level, y acquiring other talents as they gain experience.
@@ -1795,10 +1798,10 @@ This applies to all magical effects, y not only to hostile spells.
 You are impervious to unwanted mind-affecting or mind-reading spells or magical effects, y you automatically see through illusions y magical invisibility.
 Note that this applies to all such magical effects, not merely spells.
 
-##### Know Your Prey
+##### Saber Your Prey
 
-Your Magic habilidad is treated as one point higher than it is, up to a maximum of level-4 habilidad.
-This benefit adds to your Effort as usual, y may allow you to have a higher Magic habilidad than your personaje level would usually allow.
+Your Magia habilidad is treated as one point higher than it is, up to a maximum of level-4 habilidad.
+This benefit adds to your Effort as usual, y may allow you to have a higher Magia habilidad than your personaje level would usually allow.
 
 ##### Magebane
 
@@ -1863,7 +1866,7 @@ For the rest of the escena, you gain the benefits of the Apprehend the Arcane Fo
 | 1     | [Antimage](#antimage), [Magebane](#magebane) |
 | 2     | Witchfinder, Spellshield                     |
 | 3     | Disrupt Sorcery                              |
-| 4     | Know Your Prey                               |
+| 4     | Saber Your Prey                              |
 | 5     | Share the Pain                               |
 | 6     | Dispel Enchantment                           |
 | 7     | Ward Ally                                    |
@@ -1877,7 +1880,7 @@ Necromancers are those lanzar conjuros Mages who deal with the energies of life 
 
 #### Necromancer Benefits
 
-All Necromancers gain Magic as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
+All Necromancers gain Magia as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
 
 Necromancers can prepare y cast Alta Magia spells in addition to the spells specific to Necromancers.
 Some of the latter are given on the following pages, but others doubtless exist.
@@ -1894,7 +1897,7 @@ Once chosen, an art cannot be changed.
 
 #### Necromancer Artes
 
-Necromancer Effort is calculated as usual, with each PC's maximum being equal to one plus their Magic habilidad level plus the better of their Inteligencia or Carisma modifiers.
+Necromancer Effort is calculated as usual, with each PC's maximum being equal to one plus their Magia habilidad level plus the better of their Inteligencia or Carisma modifiers.
 Parciales Necromancers have a score one point lower than this, albeit not less than one.
 
 Bonetalker: You can see y communicate with any undead creature, regardless of a shared language or the creature's natural state of invisibility.
@@ -2049,7 +2052,7 @@ The Skinshifter is a partial Mago class that grants the user shapeshifting talen
 Skinshifter is a partial Mago class, meant to be taken by an Aventurero in conjunction with another partial class.
 A Parciales Guerrero/Skinshifter might be a shapeshifting assassin or feral savage warrior, while a Parciales Experto/Skinshifter could be an undetectable impostor or con artist.
 
-All Skinshifters gain Survive-0 as a bonus habilidad, or Survive-1 if they already have Survive-0 as a habilidad.
+All Skinshifters gain Supervivencia-0 as a bonus habilidad, or Supervivencia-1 if they already have Supervivencia-0 as a habilidad.
 
 #### Skinshifter Forms
 
@@ -2079,7 +2082,7 @@ Skinshifter forms cannot perfectly duplicate another individual creature without
 
 #### Skinshifter Artes
 
-Skinshifter Effort is based on Survive, y is equal to the PC's Survive habilidad level plus the highest of their Constitución or Carisma modifiers, to a minimum of one point.
+Skinshifter Effort is based on Supervivencia, y is equal to the PC's Supervivencia habilidad level plus the highest of their Constitución or Carisma modifiers, to a minimum of one point.
 All Skinshifters begin play with the Change Form art y one more of their choice.
 Additional artes are learned as the PC advances in experience.
 
@@ -2138,7 +2141,7 @@ There is always something alien about this beauty, y such forms can never be mis
 
 Serpent's Kiss: This shape can exude a venom on its claws or fangs.
 
-Successful hits allow you to Commit Effort for the escena as an Instantánea action to inflict an additional 1d8 damage plus your Survive habilidad.
+Successful hits allow you to Commit Effort for the escena as an Instantánea action to inflict an additional 1d8 damage plus your Supervivencia habilidad.
 You can elect to make the toxin paralytic rather than fatal; foes reduced to zero hit points by such a blow are paralyzed y helpless for an hour rather than mortally wounded.
 
 The Monkey's Road: This shape has an arboreal agility when it comes to climbing.
@@ -2229,7 +2232,7 @@ Instead, they develop various cognitive y telepathic talentos based on the focus
 
 #### Thought Noble Artes
 
-Thought Noble Effort is calculated with Descubrir rather than Magic, with each PC's maximum being equal to their Descubrir habilidad level plus the better of their Inteligencia or Sabiduría modifiers, to a minimum of one point.
+Thought Noble Effort is calculated with Descubrir rather than Magia, with each PC's maximum being equal to their Descubrir habilidad level plus the better of their Inteligencia or Sabiduría modifiers, to a minimum of one point.
 
 All Thought Nobles are trained in the Open Mind art, but may develop other techniques with time.
 If an art allows a tirada de salvación to resist it, success renders the target immune to that art for the rest of the escena.
@@ -2388,7 +2391,7 @@ Thus, a Parciales Guerrero/Parciales Juramentado might be a hardened temple warr
 Regardless of classes, a Juramentado's hit dice can't be worse than 1d6 per level thanks to Martial Style.
 
 All Juramentado gain a non-combate bonus habilidad appropriate to their order, acquiring it at level-0, or level-1 if they already have it at level-0.
-Orders that focus on physical training might grant Atletismo, while scholarly ones might give Know, religious ones Pray, or occult sects grant Magic.
+Orders that focus on physical training might grant Atletismo, while scholarly ones might give Saber, religious ones Rezar, or occult sects grant Magia.
 You may pick whatever non-combate habilidad suits your order, assuming the GM finds it reasonable.
 
 Juramentado do not learn how to cast spells.
@@ -2401,7 +2404,7 @@ Further advancement will grant additional artes.
 
 #### Juramentado Artes
 
-Juramentado Effort is based on the habilidad they chose to represent their order's principal focus of study, whether Atletismo, Know, Magic, Pray, or some more esoteric habilidad.
+Juramentado Effort is based on the habilidad they chose to represent their order's principal focus of study, whether Atletismo, Saber, Magia, Rezar, or some more esoteric habilidad.
 
 Their maximum Juramentado Effort is equal to this habilidad level plus their best attribute modifier, whatever it may be, to a minimum of one point.
 All Juramentado automatically gain the Martial Style, Unarmed Might, y Unarmored Defense artes as part of their training.
@@ -2624,7 +2627,7 @@ It's generally suited for low-magic campaigns, but strictly mundane versions of 
 While the Wise count as a partial Experto class for other purposes, they do not gain the advantage of the partial Experto's Aprendiz Rápido rasgo de clase or the bonus non-combate Foco that a partial Experto normally gets at first level.
 An Aventurero who is a standard partial Experto/partial Wise does get these perks, however.
 
-All Wise gain level-0 in a bonus habilidad appropriate to their concept, be it Pray, Know, Magic, Survive, or some other habilidad that makes sense to the GM.
+All Wise gain level-0 in a bonus habilidad appropriate to their concept, be it Rezar, Saber, Magia, Supervivencia, or some other habilidad that makes sense to the GM.
 
 The Wise do not use Effort.
 All of their artes are either constantly in effect or can be used under particular circumstances or a particular number of times each día.
@@ -2672,7 +2675,7 @@ This art may be taken more than once.
 ##### Divination Artes
 
 Compel Truth: The diviner compels a person to drink a particular brew, participate in a specific ritual, or otherwise undergo a scenelong ordeal.
-Afterwards, the diviner may ask the target a single question y the GM secretly rolls a Cha/Magic prueba de habilidad against a difficulty of the target's Moral+1, or level+6 for PJs.
+Afterwards, the diviner may ask the target a single question y the GM secretly rolls a Cha/Magia prueba de habilidad against a difficulty of the target's Moral+1, or level+6 for PJs.
 On a success, the subject must answer the question truthfully y fully.
 On a failure, they may give any answer they wish.
 The same or substantially same question may not be asked twice with this art.
@@ -2680,7 +2683,7 @@ The same or substantially same question may not be asked twice with this art.
 Deliver Oracle: A petitioner asks about the outcome of a particular course of action.
 The diviner then spends a día in various rituals, seeking an oracular answer.
 At the end, the GM makes a secret Sab/
-Magic prueba de habilidad.
+Magia prueba de habilidad.
 If the prueba de habilidad beats difficulty 8, an oracular sentence with some truth in it is produced.
 If the prueba de habilidad beats difficulty 12, a direct y obvious oracle is produced.
 If the prueba de habilidad is 7 or less, a hopelessly ambiguous oracle is produced, y if the dice roll a natural 2 an intentionally misleading oracle is delivered.
@@ -2689,7 +2692,7 @@ The GM should ensure that some element of a true oracle actually does come to pa
 
 Find Object: The diviner spends a escena performing a ritual to locate a particular animal, object or type of substance known to them, be it gold, water, or a specific stolen cow.
 People cannot be found with this art.
-The GM makes a secret Sab/Magic prueba de habilidad against a difficulty of 8 to 11, depending on how close the nearest suitable object is;
+The GM makes a secret Sab/Magia prueba de habilidad against a difficulty of 8 to 11, depending on how close the nearest suitable object is;
 something in the same village is 8, something a mile or more away is 11, y something more than five miles away is undetectable.
 If the check is successful, the diviner gets an impression of the direction the object is in.
 On a failure, roll 1d12 y use it as a clock face to give a random direction.
@@ -2697,7 +2700,7 @@ This art can be used once per día.
 
 Read Omens: A petitioner proposes a course of action to the PC.
 
-After a escena-long ritual involving at least 10 pp worth of livestock or sacrificial material, the GM makes a secret Sab/Magic prueba de habilidad against difficulty 10.
+After a escena-long ritual involving at least 10 pp worth of livestock or sacrificial material, the GM makes a secret Sab/Magia prueba de habilidad against difficulty 10.
 On a success, the PC gets an impression of whether the course of action will lead to success or failure, as the GM thinks most likely.
 On a failure, the GM gives a random result.
 
@@ -2720,7 +2723,7 @@ You can now use these artes as an Instantánea action, albeit still only one suc
 Ill Fate: As a Acción Principal, curse a visible target.
 You may specify a particular kind of undertaking or apply the curse to anything they may do.
 The next pertinent prueba de habilidad they make is made at a -1 penalty.
-If their raw die roll is equal or less than the PC's Magic habilidad plus one their effort goes disastrously wrong.
+If their raw die roll is equal or less than the PC's Magia habilidad plus one their effort goes disastrously wrong.
 The curse lasts until the next relevant prueba de habilidad.
 
 Luck Blessing: As a Acción Principal, confer a blessing on a visible target.
@@ -2730,7 +2733,7 @@ Only one luck blessing can be in place for a creature at a time.
 
 War Curse: As a Acción Principal, curse a visible enemy.
 They suffer a -2 penalty to hit rolls, damage rolls, y Shock damage for the rest of the escena.
-If they miss an attack with a raw to-hit die roll less than the Wise's Magic habilidad, they accidentally hurt themselves for normal damage.
+If they miss an attack with a raw to-hit die roll less than the Wise's Magia habilidad, they accidentally hurt themselves for normal damage.
 Only one war curse can be applied at a time.
 
 #### Parciales Experto / Parciales Wise
@@ -2880,12 +2883,12 @@ At level 1, this is a knack of charm y personal magnetism, while level 2 might s
 Where this Foco refers to followers, it means PNJs who have voluntarily chosen to be in your service.
 PJs never count as followers.
 
-Level 1: Gain Lead as a bonus habilidad.
-Once per día, you can make a request from an PNJ who is not openly hostile to you, rolling a Cha/Lead prueba de habilidad at a difficulty of the PNJ's Moral score.
+Level 1: Gain Liderar as a bonus habilidad.
+Once per día, you can make a request from an PNJ who is not openly hostile to you, rolling a Cha/Liderar prueba de habilidad at a difficulty of the PNJ's Moral score.
 If you succeed, they will comply with the request, provided it is not significantly harmful or extremely uncharacteristic.
 
 Level 2: Those who follow you are fired with confidence.
-Any PNJ being directly led by you gains a Moral y hit roll bonus equal to your Lead habilidad y a +1 bonus on all pruebas de habilidad.
+Any PNJ being directly led by you gains a Moral y hit roll bonus equal to your Liderar habilidad y a +1 bonus on all pruebas de habilidad.
 Your followers y henchmen will not act against your interests unless under extreme pressure.
 
 #### Combate Cerrado
@@ -2905,7 +2908,7 @@ The Retirada de Combate combate action is treated as an Rápida action for you y
 You're remarkably gifted at making friends y forging ties with the people around you.
 Wherever you go, you always seem to know somebody useful to your ends.
 
-Level 1: Gain Connect as a bonus habilidad.
+Level 1: Gain Contactos as a bonus habilidad.
 If you've spent at least a week in a not-entirely-hostile location, you'll have built a web of contacts willing to do favors for you that are no more than mildly illegal.
 You can call on one favor per game día y the GM decides how far they'll go for you.
 
@@ -2917,7 +2920,7 @@ You can decide when y where you want to meet this person, but the GM decides who
 Through wide travel, careful observation, or extensive study, you've obtained a wide experience of the cultures of your region y an ability to navigate their customs, laws, y languages.
 You know what to do y say to impress others with the reasonableness of your wishes.
 
-Level 1: Gain Connect as a bonus habilidad.
+Level 1: Gain Contactos as a bonus habilidad.
 You can fluently speak all the common languages of your native region y convey at least basic information in the uncommon or esoteric ones.
 You can learn a new language with only a week's practice with a native speaker.
 Once per game día, your polished ways automatically gain a minor favor from an PNJ that would not put them to significant expense or risk, assuming the PNJ isn't hostile to you.
@@ -2956,7 +2959,7 @@ Once per escena, as an Rápida action when target shooting at an inanimate, non-
 You have an uncanny ability to sniff out traders y find good deals, licit or otherwise.
 Even those who might not normally be disposed to bargain with you can sometimes be persuaded to pause y negotiate, if you have something they want.
 
-Level 1: Gain Trade as a bonus habilidad.
+Level 1: Gain Comercio as a bonus habilidad.
 With a half hour of effort you can find a buyer or seller for any good or service that can be traded in the community, legal or otherwise.
 Finding a marginally possible service, like an assassin willing y able to target a king, or some specific precious ancient artifact, may require an adventure if the GM allows it at all.
 
@@ -2978,7 +2981,7 @@ You can choose this Foco more than once to improve different attributes.
 Your habilidad at personal negotiations is enormous y uncanny.
 Some might even think it supernatural in nature.
 
-Level 1: Gain Convince as a bonus habilidad.
+Level 1: Gain Convencer as a bonus habilidad.
 You speak all the languages common to your region of the world y can learn new ones to a workable level in a week, becoming fluent in a month.
 Reroll 1s on any prueba de habilidad dice related to negotiation or diplomacy.
 
@@ -3008,7 +3011,7 @@ Henchmen are not "important" people in their society, y are usually marginal sor
 
 You can use more conventional pay or inducements to acquire additional henchmen, but these extra hirelings are no more loyal or competent than your pay y treatment can purchase.
 
-Level 1: Gain Lead as a bonus habilidad.
+Level 1: Gain Liderar as a bonus habilidad.
 You can acquire henchmen within 24 hours of arriving in a community, assuming anyone is suitable hench material.
 These henchmen will not fight except to save their own lives, but will escort you on adventures y risk great danger to help you.
 Most henchmen will have the combate statistics of a normal adult from their culture.
@@ -3032,9 +3035,9 @@ Environmental damage, falling damage, or other harm that couldn't be forfended b
 #### Impostor
 
 You are exceedingly skilled at presenting yourself as something you are not, including disguises, voice mimicry, y lightning-fast wardrobe changes.
-Some impostors rely on the acting habilidades of Perform, while others lean more to the nefarious tricks of Sigilo.
+Some impostors rely on the acting habilidades of Interpretación, while others lean more to the nefarious tricks of Sigilo.
 
-Level 1: Gain Perform or Sigilo as a bonus habilidad.
+Level 1: Gain Interpretación or Sigilo as a bonus habilidad.
 Once per escena, reroll any failed prueba de habilidad or tirada de salvación related to maintaining an imposture or disguise.
 Create one false identity of no great social importance; you can flawlessly pretend to be that person, such that only extremely persuasive proof can connect you with it.
 You can change this identity with a week's worth of effort in building a new one.
@@ -3150,7 +3153,7 @@ You are remarkably talented at a particular habilidad.
 Whether a marvelous cat burglar, a famed athlete, a brilliant scholar, or some other savant, your expertise is extremely reliable.
 You may take this Foco more than once for different habilidades.
 
-Level 1: Gain any habilidad as a bonus, except for Magic, Cortar, Disparar, or Golpear.
+Level 1: Gain any habilidad as a bonus, except for Magia, Cortar, Disparar, or Golpear.
 Roll 3d6 y drop the lowest die for all pruebas de habilidad in this habilidad.
 
 Level 2: Roll 4d6 y drop the two lowest dice for all pruebas de habilidad in this habilidad.
@@ -3255,7 +3258,7 @@ Level 1: Gain Cortar or Golpear as a bonus habilidad.
 Gain a +2 on all pruebas de habilidad for the Screen Ally combate action.
 You can screen against one more attacker per ronda than your habilidad would normally allow.
 Once per ronda, you can Screen Ally against even intangible spells or magical attacks or bodily shield them from an area-effect explosion or magic.
-Such attempts require the usual successful opposing prueba de habilidad, with the assailant using their Magic habilidad.
+Such attempts require the usual successful opposing prueba de habilidad, with the assailant using their Magia habilidad.
 
 Level 2: The first Screen Ally prueba de habilidad you make in a ronda is always successful.
 Gain +2 CA while screening someone.
@@ -3319,9 +3322,9 @@ A novice High Mago, for example, would pick first-level spells from the Alta Mag
 ### Elegir los Idiomas Iniciales
 
 Your PC begins play speaking the lingua franca of the campaign's current city along with their native tongue if it happens to be different.
-They also have fluency in additional languages based on their Know or Connect habilidades.
+They also have fluency in additional languages based on their Saber or Contactos habilidades.
 Either habilidad at level-0 grants one extra language, or two extra if it's at level-1.
-Thus, a PC with both Know-1 y Connect-1 habilidades could pick four additional languages.
+Thus, a PC with both Saber-1 y Contactos-1 habilidades could pick four additional languages.
 
 PJs can learn additional languages to a conversational level by spending a few months immersed in it or studying it diligently during downtime.
 Obtaining native fluency is at the GM's discretion.

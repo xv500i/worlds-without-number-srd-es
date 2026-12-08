@@ -339,7 +339,7 @@ They do not have the Suerte del Veterano special ability or the Golpe Mortal pow
 | 9     | 9d6+18   | +6           |                      |
 | 10    | 10d6+20  | +7           | +1 Any               |
 
-### The Accursed
+### The Accursed [PENDIENTE]
 
 The Accursed are those men y women who have made pacts with otherworldly beings, intentionally or otherwise, y gained poderes from that bond.
 
@@ -472,7 +472,7 @@ This art does not stack.
 | 9     | 9d6+18   | +6           |                      |
 | 10    | 10d6+20  | +7           | +1 Any               |
 
-### The Bard
+### The Bard [PENDIENTE]
 
 Bards are those who have an uncanny ability to move others through the power of their performance.
 
@@ -608,7 +608,7 @@ This art can affect a creature only once per escena.
 | 9     |                              |
 | 10    | Any One                      |
 
-### The Beastmaster
+### The Beastmaster [PENDIENTE]
 
 Beastmasters are those PJs with an unnatural ability to control y influence animals.
 For some, these talentos are the fruit of rigorous magical study, while others obtain them from cultural practices, a feral upbringing, or natural aptitude.
@@ -768,7 +768,7 @@ This art allows them to temporarily speak as if they had human intellect, though
 | 9     |                            |
 | 10    | Any One                    |
 
-### The Blood Priest
+### The Blood Priest [PENDIENTE]
 
 As the devotee of a sanguinary god, a blood priest has magical poderes for strengthening y supporting their allies.
 
@@ -903,7 +903,7 @@ The first time the target takes damage before the end of the next ronda, it suff
 | 9     |                            |
 | 10    | Any One                    |
 
-### The Duelist
+### The Duelist [PENDIENTE]
 
 Some warriors indulge in unique training methods that draw on arcane forces to enhance their speed y agility.
 
@@ -1052,7 +1052,7 @@ This CA can be modified by small shields y your Destreza modifier, but not by ar
 | 9     |                            |
 | 10    | Any One                    |
 
-### The Elementalist
+### The Elementalist [PENDIENTE]
 
 Elementalists are lanzar conjuros Mages who focus on the manipulation of the material world around them.
 While they are capable of using Alta Magia, their specialist spells focus chiefly on wielding the classical elements of fire, air, water, y earth.
@@ -1298,7 +1298,7 @@ Parciales Expertos do receive this ability.
 | 9     | 9d6+18   | +6           |                                |
 | 10    | 10d6+20  | +7           | +1 Any                         |
 
-### The Healer
+### The Healer [PENDIENTE]
 
 The Healer is a partial Mago class that does not use spells.
 Instead, they gain specific artes that allow them to mend wounds, cure illnesses, y otherwise sustain their allies.
@@ -1437,7 +1437,7 @@ This ability cannot undo damage you intentionally inflict on yourself via some p
 | 9     |                            |
 | 10    | Any One                    |
 
-### The High Mago
+### The High Mago [PENDIENTE]
 
 Altos Magos represent the default spellcaster in most campaigns.
 
@@ -1609,7 +1609,7 @@ You may sleep comfortably without shelter or bedding as per the privation rules.
 | 9     | 3               | 4             | 8                 | Any One                    |
 | 10    | 3               | 4             | 9                 |                            |
 
-### The Invoker
+### The Invoker [PENDIENTE]
 
 The Invoker is an optional lanzar conjuros Mago class that allows a caster to gain flexibility in casting weaker spells.
 In exchange, an Invoker sacrifices artes y finds more powerful spells to be more draining to cast.
@@ -1723,7 +1723,7 @@ Instead, Mages excel at providing carefully-planned impossibilities, those selec
 The Mago may pick one magical tradition to represent their occult poderes, as listed in this section.
 This tradition may give them a number of additional benefits y restrictions.
 
-### The Mageslayer
+### The Mageslayer [PENDIENTE]
 
 Mageslayers are those specialist combatants who trade a more general proficiency in battle for certain special artes that make them exceptionally lethal against spellcasters.
 
@@ -1871,7 +1871,7 @@ For the rest of the escena, you gain the benefits of the Apprehend the Arcane Fo
 | 9     | Immaculate Mind                              |
 | 10    | Absolute Negation                            |
 
-### The Necromancer
+### The Necromancer [PENDIENTE]
 
 Necromancers are those lanzar conjuros Mages who deal with the energies of life y death.
 
@@ -2040,7 +2040,7 @@ This ability cannot save a subject that has experienced dismemberment or other e
 | 9     | 3               | 4             | 8                 | Any One                    |
 | 10    | 3               | 4             | 9                 |                            |
 
-### The Skinshifter
+### The Skinshifter [PENDIENTE]
 
 The Skinshifter is a partial Mago class that grants the user shapeshifting talentos, whether to adopt the form of beasts or configurations of their own devising.
 
@@ -2211,7 +2211,7 @@ It can see up to sixty feet while underwater even in the absence of normal light
 | 9     | +5         |                            |
 | 10    | +6         | Any One                    |
 
-### The Thought Noble
+### The Thought Noble [PENDIENTE]
 
 This partial Mago class allows a PC to subtly manipulate the thoughts of others y control their own mind y body's operation.
 
@@ -2376,7 +2376,7 @@ This forced ignorance lasts for up to a escena; at its end, the target will have
 | 9     | Any One                    |
 | 10    | Any One                    |
 
-### The Juramentado
+### The Juramentado [PENDIENTE]
 
 Adepts of fist y bodily discipline, the Juramentado are a partial Mago class dedicated to unarmed combate, physical training, y mental discipline.
 
@@ -2607,7 +2607,7 @@ Parciales Warriors do not get this ability.
 | 9     | 9d6+18   | +6           |                                  |
 | 10    | 10d6+20  | +7           | +1 Any                           |
 
-### The Wise
+### The Wise [PENDIENTE]
 
 Some low-magic settings have a particular place for concepts that aren't exactly magical, but have some special place in society.
 

@@ -349,7 +349,7 @@ No obtienen la Suerte del Veterano ni el Golpe Mortal.
 
 The Maldecido are those men y women who have made pacts with otherworldly beings, intentionally or otherwise, y gained poderes from that bond.
 
-#### Benefits of the Maldecido
+#### Beneficios of the Maldecido
 
 The Maldecido is a partial Mago class that must be joined with a second partial class by an Aventurero.
 A Parciales Guerrero/Maldecido might be a grim demonic warrior, a Parciales Experto/Maldecido might be a sinister tempter, while a Parciales Mago/Maldecido could be a sorcerer willing to pact with foul creatures for their poderes.
@@ -482,7 +482,7 @@ This art does not stack.
 
 Bards are those who have an uncanny ability to move others through the power of their performance.
 
-#### Benefits of the Bardo
+#### Beneficios of the Bardo
 
 The Bardo is a partial Experto class that must be joined with a second partial class by an Aventurero.
 A Parciales Guerrero/Bardo might be a martial skald, a Parciales Experto/Bardo might be a light-fingered troubadour, while a Parciales Mago/Bardo might mix true magic in with their artful performances.
@@ -601,25 +601,25 @@ This art can affect a creature only once per escena.
 
 #### Bardo Art Progression
 
-| Nivel | Artes Gained at This Nivel          |
+| Nivel | Artes Ganas en este Nivel           |
 | ----- | ----------------------------------- |
-| 1     | A Thousand Tongues + Cualquiera One |
-| 2     | Cualquiera One                      |
+| 1     | A Thousand Tongues + Una cualquiera |
+| 2     | Una cualquiera                      |
 | 3     |                                     |
-| 4     | Cualquiera One                      |
+| 4     | Una cualquiera                      |
 | 5     |                                     |
-| 6     | Cualquiera One                      |
+| 6     | Una cualquiera                      |
 | 7     |                                     |
-| 8     | Cualquiera One                      |
+| 8     | Una cualquiera                      |
 | 9     |                                     |
-| 10    | Cualquiera One                      |
+| 10    | Una cualquiera                      |
 
 ### The Entrenador de Bestias [PENDIENTE]
 
 Beastmasters are those PJs with an unnatural ability to control y influence animals.
 For some, these talentos are the fruit of rigorous magical study, while others obtain them from cultural practices, a feral upbringing, or natural aptitude.
 
-Entrenador de Bestias Benefits The Entrenador de Bestias exists only as a partial Mago class, meant to be taken by an Aventurero along with another partial class.
+Entrenador de Bestias Beneficios The Entrenador de Bestias exists only as a partial Mago class, meant to be taken by an Aventurero along with another partial class.
 A Parciales Guerrero/Entrenador de Bestias may be a savage barbarian or wood-wise ranger, while a Parciales Experto/Entrenador de Bestias might be a masterful hunter or zoologist.
 
 All Beastmasters get Supervivencia as a bonus habilidad at level-0, or at level-1 if they already have it at level-0.
@@ -761,24 +761,24 @@ This art allows them to temporarily speak as if they had human intellect, though
 
 #### Entrenador de Bestias Art Progression
 
-| Nivel | Artes Gained at This Nivel      |
+| Nivel | Artes Ganas en este Nivel       |
 | ----- | ------------------------------- |
-| 1     | Bind Companion y Cualquiera One |
-| 2     | Cualquiera One                  |
+| 1     | Bind Companion y Una cualquiera |
+| 2     | Una cualquiera                  |
 | 3     |                                 |
-| 4     | Cualquiera One                  |
+| 4     | Una cualquiera                  |
 | 5     |                                 |
-| 6     | Cualquiera One                  |
+| 6     | Una cualquiera                  |
 | 7     |                                 |
-| 8     | Cualquiera One                  |
+| 8     | Una cualquiera                  |
 | 9     |                                 |
-| 10    | Cualquiera One                  |
+| 10    | Una cualquiera                  |
 
 ### The Sacerdote de Sangre [PENDIENTE]
 
 As the devotee of a sanguinary god, a blood priest has magical poderes for strengthening y supporting their allies.
 
-#### Sacerdote de Sangre Benefits
+#### Sacerdote de Sangre Beneficios
 
 The Sacerdote de Sangre exists only as a partial Mago class, to be taken by an Aventurero alongside another partial class.
 A Parciales Guerrero/Sacerdote de Sangre might be a crusader for their god, wielding steel y terror against the evils of this world.
@@ -896,24 +896,24 @@ The first time the target takes damage before the end of the next ronda, it suff
 
 #### Sacerdote de Sangre Art Progression
 
-| Nivel | Artes Gained at This Nivel |
-| ----- | -------------------------- |
-| 1     | Cualquiera Two             |
-| 2     | Cualquiera One             |
-| 3     |                            |
-| 4     | Cualquiera One             |
-| 5     |                            |
-| 6     | Cualquiera One             |
-| 7     |                            |
-| 8     | Cualquiera One             |
-| 9     |                            |
-| 10    | Cualquiera One             |
+| Nivel | Artes Ganas en este Nivel |
+| ----- | ------------------------- |
+| 1     | Dos cualquiera            |
+| 2     | Una cualquiera            |
+| 3     |                           |
+| 4     | Una cualquiera            |
+| 5     |                           |
+| 6     | Una cualquiera            |
+| 7     |                           |
+| 8     | Una cualquiera            |
+| 9     |                           |
+| 10    | Una cualquiera            |
 
 ### The Duelista [PENDIENTE]
 
 Some warriors indulge in unique training methods that draw on arcane forces to enhance their speed y agility.
 
-#### Duelista Benefits
+#### Duelista Beneficios
 
 The Duelista is a partial Mago class, meant to be taken by an Aventurero in conjunction with another partial class.
 Parciales Guerrero/Duelista is the most common pairing, for a skilled light-armor combatant with high mobility y a number of useful combate techniques.
@@ -1045,25 +1045,25 @@ This CA can be modified by small shields y your Destreza modifier, but not by ar
 
 #### Duelista Art Progression
 
-| Nivel | Artes Gained at This Nivel    |
+| Nivel | Artes Ganas en este Nivel     |
 | ----- | ----------------------------- |
-| 1     | Favored Arma y Cualquiera One |
-| 2     | Cualquiera One                |
+| 1     | Favored Arma y Una cualquiera |
+| 2     | Una cualquiera                |
 | 3     |                               |
-| 4     | Cualquiera One                |
+| 4     | Una cualquiera                |
 | 5     |                               |
-| 6     | Cualquiera One                |
+| 6     | Una cualquiera                |
 | 7     |                               |
-| 8     | Cualquiera One                |
+| 8     | Una cualquiera                |
 | 9     |                               |
-| 10    | Cualquiera One                |
+| 10    | Una cualquiera                |
 
 ### The Elementalista [PENDIENTE]
 
 Elementalists are lanzar conjuros Mages who focus on the manipulation of the material world around them.
 While they are capable of using Alta Magia, their specialist spells focus chiefly on wielding the classical elements of fire, air, water, y earth.
 
-#### Elementalista Benefits
+#### Elementalista Beneficios
 
 All Elementalists gain Magia as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
 
@@ -1155,18 +1155,18 @@ This defense lasts only long enough to nullify the single instance of damage.
 
 #### No Parciales Elementalista Artes y Conjuros
 
-| Nivel | Max Spell Nivel | Conjuros Cast | Prepared Conjuros | Artes Gained at This Nivel                               |
-| ----- | --------------- | ------------- | ----------------- | -------------------------------------------------------- |
-| 1     | 1               | 1             | 3                 | Elemental Resilience, Elemental Sparks, y Cualquiera One |
-| 2     | 1               | 1             | 3                 | Cualquiera One                                           |
-| 3     | 2               | 2             | 4                 |                                                          |
-| 4     | 2               | 2             | 5                 | Cualquiera One                                           |
-| 5     | 3               | 3             | 6                 |                                                          |
-| 6     | 3               | 3             | 7                 | Cualquiera One                                           |
-| 7     | 4               | 4             | 8                 |                                                          |
-| 8     | 4               | 4             | 9                 | Cualquiera One                                           |
-| 9     | 5               | 5             | 10                |                                                          |
-| 10    | 5               | 6             | 12                | Cualquiera One                                           |
+| Nivel | Nivel de Hechizo Máximo | Lanzamientos de Conjuro | Conjuros Preparados | Artes Ganas en este Nivel                                |
+| ----- | ----------------------- | ----------------------- | ------------------- | -------------------------------------------------------- |
+| 1     | 1                       | 1                       | 3                   | Elemental Resilience, Elemental Sparks, y Una cualquiera |
+| 2     | 1                       | 1                       | 3                   | Una cualquiera                                           |
+| 3     | 2                       | 2                       | 4                   |                                                          |
+| 4     | 2                       | 2                       | 5                   | Una cualquiera                                           |
+| 5     | 3                       | 3                       | 6                   |                                                          |
+| 6     | 3                       | 3                       | 7                   | Una cualquiera                                           |
+| 7     | 4                       | 4                       | 8                   |                                                          |
+| 8     | 4                       | 4                       | 9                   | Una cualquiera                                           |
+| 9     | 5                       | 5                       | 10                  |                                                          |
+| 10    | 5                       | 6                       | 12                  | Una cualquiera                                           |
 
 #### Parciales Experto / Parciales Elementalista
 
@@ -1215,18 +1215,18 @@ This defense lasts only long enough to nullify the single instance of damage.
 
 #### Parciales Elementalista Artes y Conjuros
 
-| Nivel | Max Spell Nivel | Conjuros Cast | Prepared Conjuros | Artes Gained at This Nivel                               |
-| ----- | --------------- | ------------- | ----------------- | -------------------------------------------------------- |
-| 1     | 1               | 1             | 2                 | Elemental Resilience, Elemental Sparks, y Cualquiera One |
-| 2     | 1               | 1             | 3                 |                                                          |
-| 3     | 1               | 1             | 3                 | Cualquiera One                                           |
-| 4     | 1               | 2             | 4                 |                                                          |
-| 5     | 2               | 2             | 5                 |                                                          |
-| 6     | 2               | 3             | 6                 | Cualquiera One                                           |
-| 7     | 2               | 3             | 7                 |                                                          |
-| 8     | 2               | 3             | 7                 |                                                          |
-| 9     | 3               | 4             | 8                 | Cualquiera One                                           |
-| 10    | 3               | 4             | 9                 |                                                          |
+| Nivel | Nivel de Hechizo Máximo | Lanzamientos de Conjuro | Conjuros Preparados | Artes Ganas en este Nivel                                |
+| ----- | ----------------------- | ----------------------- | ------------------- | -------------------------------------------------------- |
+| 1     | 1                       | 1                       | 2                   | Elemental Resilience, Elemental Sparks, y Una cualquiera |
+| 2     | 1                       | 1                       | 3                   |                                                          |
+| 3     | 1                       | 1                       | 3                   | Una cualquiera                                           |
+| 4     | 1                       | 2                       | 4                   |                                                          |
+| 5     | 2                       | 2                       | 5                   |                                                          |
+| 6     | 2                       | 3                       | 6                   | Una cualquiera                                           |
+| 7     | 2                       | 3                       | 7                   |                                                          |
+| 8     | 2                       | 3                       | 7                   |                                                          |
+| 9     | 3                       | 4                       | 8                   | Una cualquiera                                           |
+| 10    | 3                       | 4                       | 9                   |                                                          |
 
 ### The Experto
 
@@ -1308,7 +1308,7 @@ Los expertos parciales no reciben esta habilidad.
 The Curandero is a partial Mago class that does not use spells.
 Instead, they gain specific artes that allow them to mend wounds, cure illnesses, y otherwise sustain their allies.
 
-#### Curandero Benefits
+#### Curandero Beneficios
 
 The Curandero class exists only as a partial Mago class, to be taken by an Aventurero along with another partial class.
 Thus, a Parciales Guerrero/Parciales Curandero might be a grizzled combate medic, a Parciales Experto/Parciales Curandero might be an erudite physician gifted in both mundane y magical healing methods, y a Parciales Nigromante/Parciales Curandero might be an adept of life y death.
@@ -1429,102 +1429,104 @@ This ability cannot undo damage you intentionally inflict on yourself via some p
 
 #### Curandero Art Progression
 
-| Nivel | Artes Gained at This Nivel      |
+| Nivel | Artes Ganas en este Nivel       |
 | ----- | ------------------------------- |
-| 1     | Curación Touch y Cualquiera One |
-| 2     | Cualquiera One                  |
+| 1     | Curación Touch y Una cualquiera |
+| 2     | Una cualquiera                  |
 | 3     |                                 |
-| 4     | Cualquiera One                  |
-| 5     | Cualquiera One                  |
-| 6     | Cualquiera One                  |
+| 4     | Una cualquiera                  |
+| 5     | Una cualquiera                  |
+| 6     | Una cualquiera                  |
 | 7     |                                 |
-| 8     | Cualquiera One                  |
+| 8     | Una cualquiera                  |
 | 9     |                                 |
-| 10    | Cualquiera One                  |
+| 10    | Una cualquiera                  |
 
 ### The Alto Mago
 
-Altos Magos represent the default spellcaster in most campaigns.
+Los Altos Magos representan el lanzador de hechizos típico en la mayoría de campañas.
 
-Their spells tend to be generalist in nature rather than focusing on particular specific themes, but their artes make them extremely skilled at manipulating y augmenting the magics they use.
+Sus hechizos suelen ser generalistas en su naturaleza en vez de enfocarse en temas específicos, pero sus artes los hacen extremamente hábiles en manipular y aumentar las magias que usan.
 
-#### Alto Mago Benefits
+#### Beneficios del Alto Mago
 
-All Altos Magos gain Magia as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
-Every Alto Mago is well-educated in the principles of magic as understood by the sorcerers of this world.
+Todos los Altos Magos ganan Magia como habilidad bonus, adquiriendo el nivel-0 (o nivel-1 si ya la tenía).
+Los hechiceros educan a cada Alto Mago en los principios del entendimiento mágico.
 
-Altos Magos can prepare y cast Alta Magia spells, y have a number of artes dedicated to improving their use of these incantations.
+Los Altos Magos pueden preparar y lanzar hechizos de Alta Magia y tienen artes dedicadas a mejorar su uso.
 
-As usual for spellcasters, they cannot wear bulky clothing or armor while casting or using artes, nor use shields.
-Mages who have trained to overcome these limits with the Magia Con Armadura Foco have more latitude.
+Como los demás lanzadores de hechizos, no pueden llevar ropa pesada o armadura cuando lanzan hechizos o usan sus artes.
+Tampoco pueden usar escudos.
+Algunos Magos entrenan para sobrellevar estas limitaciones con el foco [magia con armadura](#magia-con-armadura).
 
-Altos Magos conduct extensive experimentation y study as part of their daily activities.
-Each time they advance a level, they may pick two Alta Magia spells from the list in this book to add to their repertoire.
-These spells must be of a level they can cast.
+Cada vez que avanzan de nivel, deben elegir dos hechizos de Alta Magia para añadirlos a su repertorio.
+Los hechizos deben ser de un nivel que puedan lanzar.
 
-Altos Magos also gain artes specific to their tradition.
-At first level, a full Alto Mago picks two artes y a partial Alto Mago picks one.
-As they gain levels y experience, they'll learn additional artes from the adjacent list.
-Once picked, an art cannot be changed.
+Los Altos Magos también ganan artes específicas a su tradición.
+A primer nivel, un Alto Mago no parcial elije 2 artes mientras que un Alto Mago parcial elije 1.
+Cuando ganan niveles, aprenden artes adicionales según la lista.
+Los artes no se pueden cambiar una vez elegidos.
 
 #### Alto Mago Artes
 
-Alto Mago Effort is calculated as usual, with each PC's maximum being equal to one plus their Magia habilidad level plus the better of their Inteligencia or Carisma modifiers.
-Parciales Altos Magos have a score one point lower than this, albeit not less than one.
+El esfuerzo del Alto Mago se calcula como usual, usando la habilidad Magia y el modificador de atributo que convenga mejor entre Inteligencia o Carisma.
 
-Arcane Lexicon: Commit Effort for the escena.
-For the rest of the escena, you can read any script that was not intentionally obfuscated or encoded by its writer.
-Extremely esoteric or nonhuman scripts may not be comprehensible this way; the "plain meaning" of the text might be utterly foreign to human logic.
+Léxico Arcano: Dedica esfuerzo durante la escena.
+Para el resto de la escena, puedes leer cualquier escritura que no se haya ofuscado o codificado.
+Escritos esotéricos o textos no humanos pueden no ser comprensibles aunque entiendas el texto.
 
-Counter Magia: Commit Effort for the día as an Instantánea action when a visible enemy mage casts a spell.
-Both of you make opposed Int/Magia or Cha/Magia pruebas de habilidad; if you win, their spell fizzles y is wasted.
-This art only works on actual spellcasters y not creatures that merely activate magical poderes.
-You can use this art no more than once per ronda.
+Contrahechizo: Dedica esfuerzo durante el día como acción instantánea cuando un enemigo lance un hechizo.
+Los dos hacéis una tirada opuesta de Inteligencia/Magia o Carisma/Magia.
+Si ganas, su hechizo no surge efecto y se gasta.
+Este arte solo funciona con lanzadores de hechizos y no con criaturas que puedan activar poderes mágicos.
+Puedes usar este arte 1 vez por ronda.
 
-Empowered Sorcery: Commit Effort for the día as an Instantánea action to re-roll any variable die roll associated with a spell's effects, such as a damage roll; take the roll you prefer.
+Hechicería Sobrecargada: Dedica esfuerzo durante el día como acción instantánea para volver a tirar un dado asociado a los efectos de un hechizo (como el daño) y quédate con el resultado que quieras.
 
-Hang Sorcery: Commit Effort for the escena as an Instantánea action when casting a spell.
-The spell does not go off, but remains "hung" y waiting to be triggered as an Rápida action, with details of targeting y effect determined at that time.
-Damage does not disrupt a hung spell, but no additional spells can be cast until the hung spell is released or allowed to dissipate.
+Retener Hechicería: Dedica esfuerzo durante la escena como acción instantánea cuando lances un hechizo.
+El hechizo no se lanza pero se mantiene esperando a que lo actives mediante una acción rápida, eligiendo entonces el objetivo y el efecto.
+El daño no arruina el hechizo en espero, pero no se pueden lanzar hechizos en espera adicionales mientras haya ya uno.
 
-Inexorable Effect: Commit Effort for the día as an Instantánea action to force an enemy to re-roll a successful tirada de salvación y take the worse result.
-You may use this art only once per escena.
+Efecto Inexorable: Dedica esfuerzo durante el día como acción instantánea para obligar a un enemigo a relanzar una tirada de salvación y elegir el peor resultado.
+Puedes usar este arte 1 vez por escena.
 
-Iron Resolution: Commit Effort for the día when injured or disturbed in combate; you may make a Física tirada de salvación to resist spell disruption y ignore the damage for purposes of lanzar conjuros.
+Resolución de Acero: Dedica esfuerzo durante el día cuando te distraigan o te hieran en combate.
+Puedes hacer una salvación física para evitar perder los hechizos y ignorar el daño con el propósito de lanzar hechizos.
 
-Preparatory Countermagic: Commit Effort for the escena when you are affected by a spell you have prepared, including when you are standing in the area of effect of one of your own damaging spells.
+Contingencia Preparada: Dedica esfuerzo durante la escena cuando te afecte un hechizo que tienes preparado, incluído cuando estés dentro de una area de un hechizo que tu mismo hayas lanzado.
+El hechizo no te afecta.
 
-You are unaffected by the spell's direct effects.
+Conversión Psíquica: Una vez por día como acción rápida gasta un hueco de lanzamiento para quitar un punto de Estrés Corporal y recuperar 2 puntos de golpe por nivel.
 
-Psychic Conversion: Once per día as an Rápida action, expend one casting slot to remove one point of accrued Estrés Corporal y heal 2 hit points per level.
+Lanzamiento sin Componentes: Dedica esfuerzo durante el día como acción instantánea cuando lances un hechizo de Alta Magia.
+Puedes lanzarlo en perfecto silencio y sin el uso de gestos somáticos, aunque el daño aún podría arruinar el hechizo.
 
-Restrained Casting: Commit Effort for the día as an Instantánea action when casting a Alta Magia spell.
-You may do so in perfect silence y without need for somatic gestures, though damage will still disrupt the casting.
+Retener Hechicería: Dedica esfuerzo durante el día como acción rápida después de lanzar un hechizo.
+Este no cuenta para el límite de hechizos por día.
+Puedes usar este arte 1 vez por día y el estrés que te provoca usarlo impide que lances hechizos hasta el final de tu próximo turno.
 
-Retain Sorcery: Commit Effort for the día as an Rápida action after casting a spell; it does not count against your casting limits for the día.
-You can use this art no more than once per día, y the stress of using it prevents you from casting another spell before the end of your next turn.
+Sentir Magia: Dedica esfuerzo como una acción instantánea.
+Mientras esté dedicado, puedes percibir la energía mágica visualmente y obtener una frase descriptiva del efecto de cualquier magia o objeto mágico que inspecciones.
+La magia ambiente de la mayoría de areas te permite ver claramente aunque estés en la oscuridad absoluta.
 
-Sense Magia: Commit Effort as an Instantánea action; while it remains committed, you can visually perceive magical energy y get a one-sentence description of the effect of any standing magics or magical items you inspect.
-The ambient magical energies in most areas allow you to see clearly even in conditions of perfect darkness.
+Suprimir Magia: Dedica esfuerzo durante el día como acción rápida y elije un objetivo visible o un efecto mágico dentro de 100 pies.
+El efecto es suprimido como si hubiera sido afectado por el hechizo Extirpar Arcanos duranet 1d6 rondas más el nivel del personaje.
+Los conjuros lanzados por hechiceros más poderosos pueden no ser suprimidos de forma segura, como dice la descripción del hechizo
 
-Suppress Magia: Commit Effort for the día as an Rápida action y target a visible or known magical effect within one hundred feet.
-The effect is suppressed as if by the Extirpate Arcana spell for 1d6 rondas plus the caster's personaje level.
-Conjuros cast by more powerful casters may not be successfully suppressed, as noted in the spell description.
+Solo se puede intentar suprimir un efecto una vez.
 
-The caster can attempt to suppress an effect only once.
+Lanzamiento Apresurado: Una vez por escena, puedes dedicar esfuerzo durante el día para lanzar un hechizo que requiera una acción principal con una acción rápida.
+No puedes lanzar otros hechizos durante la ronda y no puedes usar el arte si ya lanzaste un hechizo esta ronda, te hirieron o no puedes lanzar hechizos.
 
-Swift Casting: Once per escena, you may Commit Effort for the día to turn a spell that normally requires a Acción Principal to cast into an Rápida action.
-You can cast no other spell this ronda y you can't use this art if you've already cast a spell this ronda or been injured or otherwise disqualified from casting.
+Proteger Aliados: Dedica esfuerzo durante el día como acción instantánea para evitar los efectos negativos sobre hasta 6 aliados de un hechizo de area de efecto.
+Esto no les protege de efectos indirectos ni de las consecuencias después del hechizo.
 
-Ward Allies: Commit Effort for the día as an Instantánea action to omit up to six allies from the effects of an area-effect spell you cast, allowing them to avoid any damage or other negative effect that would be directly produced by the spell.
-This does not protect them from indirect consequences, however, such as destroying the building they are standing in.
+Grandiosidad del Mago: Dedica esfuerzo como acción rápida.
+Mientras dediques el esfuerzo, no puedes ensuciarte, sudar, mancharte o arrugarte independientemente de las circunstancias.
+Sustancias nocivas resbalarán sobre tu superficie y estarás protegido de cualquier efecto climático no mágico.
+Puedes dormir confortablemente sin refugio o cama.
 
-Wizard's Grandeur: Commit Effort as an Rápida action.
-As long as it remains Committed, you will not become dirty, sweaty, stained, or rumpled regardless of the circumstances.
-Noxious substances will slide off you without staining y you will remain comfortable regardless of your attire in any normal climate.
-You may sleep comfortably without shelter or bedding as per the privation rules.
-
-#### No Parciales Alto Mago
+#### Alto Mago no Parcial
 
 | Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
 | ----- | ------------- | -------------- | ----------------- |
@@ -1539,22 +1541,22 @@ You may sleep comfortably without shelter or bedding as per the privation rules.
 | 9     | 9d6-9         | +1             |                   |
 | 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
-#### No Parciales Alto Mago Artes y Conjuros
+#### Artes y Conjuros del Alto Mago no Parcial
 
-| Nivel | Max Spell Nivel | Conjuros Cast | Prepared Conjuros | Artes Gained at This Nivel |
-| ----- | --------------- | ------------- | ----------------- | -------------------------- |
-| 1     | 1               | 1             | 3                 | Cualquiera Two             |
-| 2     | 1               | 1             | 3                 | Cualquiera One             |
-| 3     | 2               | 2             | 4                 |                            |
-| 4     | 2               | 2             | 5                 | Cualquiera One             |
-| 5     | 3               | 3             | 6                 |                            |
-| 6     | 3               | 3             | 7                 | Cualquiera One             |
-| 7     | 4               | 4             | 8                 |                            |
-| 8     | 4               | 4             | 9                 | Cualquiera One             |
-| 9     | 5               | 5             | 10                |                            |
-| 10    | 5               | 6             | 12                | Cualquiera One             |
+| Nivel | Nivel de Hechizo Máximo | Lanzamientos de Conjuro | Conjuros Preparados | Artes Ganas en este Nivel |
+| ----- | ----------------------- | ----------------------- | ------------------- | ------------------------- |
+| 1     | 1                       | 1                       | 3                   | Dos cualquiera            |
+| 2     | 1                       | 1                       | 3                   | Una cualquiera            |
+| 3     | 2                       | 2                       | 4                   |                           |
+| 4     | 2                       | 2                       | 5                   | Una cualquiera            |
+| 5     | 3                       | 3                       | 6                   |                           |
+| 6     | 3                       | 3                       | 7                   | Una cualquiera            |
+| 7     | 4                       | 4                       | 8                   |                           |
+| 8     | 4                       | 4                       | 9                   | Una cualquiera            |
+| 9     | 5                       | 5                       | 10                  |                           |
+| 10    | 5                       | 6                       | 12                  | Una cualquiera            |
 
-#### Parciales Experto / Parciales Alto Mago
+#### Experto Parcial / Alto Mago Parcial
 
 | Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
 | ----- | ------------- | -------------- | -------------------------- |
@@ -1569,7 +1571,7 @@ You may sleep comfortably without shelter or bedding as per the privation rules.
 | 9     | 9d6           | +4             |                            |
 | 10    | 10d6          | +5             | +1 Cualquiera              |
 
-#### Parciales Other Mago / Parciales Alto Mago
+#### Otro Mago Parcial / Alto Mago Parcial
 
 | Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
 | ----- | ------------- | -------------- | ----------------- |
@@ -1584,7 +1586,7 @@ You may sleep comfortably without shelter or bedding as per the privation rules.
 | 9     | 9d6-9         | +1             |                   |
 | 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
-#### Parciales Guerrero / Parciales Alto Mago
+#### Guerrero Parcial / Alto Mago Parcial
 
 | Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
 | ----- | ------------- | -------------- | --------------------------- |
@@ -1599,27 +1601,27 @@ You may sleep comfortably without shelter or bedding as per the privation rules.
 | 9     | 9d6+18        | +6             |                             |
 | 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
-#### Parciales Alto Mago Artes y Conjuros
+#### Artes y Conjuros del Alto Mago Parcial
 
-| Nivel | Max Spell Nivel | Conjuros Cast | Prepared Conjuros | Artes Gained at This Nivel |
-| ----- | --------------- | ------------- | ----------------- | -------------------------- |
-| 1     | 1               | 1             | 2                 | Cualquiera One             |
-| 2     | 1               | 1             | 3                 | Cualquiera One             |
-| 3     | 1               | 1             | 3                 | Cualquiera One             |
-| 4     | 1               | 2             | 4                 |                            |
-| 5     | 2               | 2             | 5                 |                            |
-| 6     | 2               | 3             | 6                 | Cualquiera One             |
-| 7     | 2               | 3             | 7                 |                            |
-| 8     | 2               | 3             | 7                 |                            |
-| 9     | 3               | 4             | 8                 | Cualquiera One             |
-| 10    | 3               | 4             | 9                 |                            |
+| Nivel | Nivel de Hechizo Máximo | Lanzamientos de Conjuro | Conjuros Preparados | Artes Ganas en este Nivel |
+| ----- | ----------------------- | ----------------------- | ------------------- | ------------------------- |
+| 1     | 1                       | 1                       | 2                   | Una cualquiera            |
+| 2     | 1                       | 1                       | 3                   | Una cualquiera            |
+| 3     | 1                       | 1                       | 3                   | Una cualquiera            |
+| 4     | 1                       | 2                       | 4                   |                           |
+| 5     | 2                       | 2                       | 5                   |                           |
+| 6     | 2                       | 3                       | 6                   | Una cualquiera            |
+| 7     | 2                       | 3                       | 7                   |                           |
+| 8     | 2                       | 3                       | 7                   |                           |
+| 9     | 3                       | 4                       | 8                   | Una cualquiera            |
+| 10    | 3                       | 4                       | 9                   |                           |
 
 ### The Invocador [PENDIENTE]
 
 The Invocador is an optional lanzar conjuros Mago class that allows a caster to gain flexibility in casting weaker spells.
 In exchange, an Invocador sacrifices artes y finds more powerful spells to be more draining to cast.
 
-#### Invocador Benefits
+#### Invocador Beneficios
 
 All Invocadores gain Magia as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
 Their arcane versatility requires a thorough grounding in theory.
@@ -1668,33 +1670,33 @@ Parciales Invocadores use the Alto Mago partial-class tables for hit dice y atta
 
 #### No Parciales Invocador Conjuros
 
-| Nivel | Max Spell Nivel | Spell Points | Prepared Conjuros |
-| ----- | --------------- | ------------ | ----------------- |
-| 1     | 1               | 1 + Int Mod  | 2 + Int Mod       |
-| 2     | 1               | 3 + Int Mod  | 3 + Int Mod       |
-| 3     | 2               | 4 + Int Mod  | 4 + Int Mod       |
-| 4     | 2               | 5 + Int Mod  | 4 + Int Mod       |
-| 5     | 3               | 6 + Int Mod  | 5 + Int Mod       |
-| 6     | 3               | 7 + Int Mod  | 6 + Int Mod       |
-| 7     | 4               | 8 + Int Mod  | 7 + Int Mod       |
-| 8     | 4               | 9 + Int Mod  | 7 + Int Mod       |
-| 9     | 5               | 10 + Int Mod | 8 + Int Mod       |
-| 10    | 5               | 11 + Int Mod | 9 + Int Mod       |
+| Nivel | Nivel de Hechizo Máximo | Spell Points | Conjuros Preparados |
+| ----- | ----------------------- | ------------ | ------------------- |
+| 1     | 1                       | 1 + Int Mod  | 2 + Int Mod         |
+| 2     | 1                       | 3 + Int Mod  | 3 + Int Mod         |
+| 3     | 2                       | 4 + Int Mod  | 4 + Int Mod         |
+| 4     | 2                       | 5 + Int Mod  | 4 + Int Mod         |
+| 5     | 3                       | 6 + Int Mod  | 5 + Int Mod         |
+| 6     | 3                       | 7 + Int Mod  | 6 + Int Mod         |
+| 7     | 4                       | 8 + Int Mod  | 7 + Int Mod         |
+| 8     | 4                       | 9 + Int Mod  | 7 + Int Mod         |
+| 9     | 5                       | 10 + Int Mod | 8 + Int Mod         |
+| 10    | 5                       | 11 + Int Mod | 9 + Int Mod         |
 
 #### Parciales Invocador Conjuros
 
-| Nivel | Max Spell Nivel | Spell Points | Prepared Conjuros |
-| ----- | --------------- | ------------ | ----------------- |
-| 1     | 1               | 1 + Int Mod  | 1 + Int Mod       |
-| 2     | 1               | 1 + Int Mod  | 3 + Int Mod       |
-| 3     | 2               | 2 + Int Mod  | 3 + Int Mod       |
-| 4     | 2               | 2 + Int Mod  | 4 + Int Mod       |
-| 5     | 3               | 3 + Int Mod  | 4 + Int Mod       |
-| 6     | 3               | 3 + Int Mod  | 5 + Int Mod       |
-| 7     | 4               | 4 + Int Mod  | 6 + Int Mod       |
-| 8     | 4               | 4 + Int Mod  | 6 + Int Mod       |
-| 9     | 5               | 5 + Int Mod  | 6 + Int Mod       |
-| 10    | 5               | 6 + Int Mod  | 7 + Int Mod       |
+| Nivel | Nivel de Hechizo Máximo | Spell Points | Conjuros Preparados |
+| ----- | ----------------------- | ------------ | ------------------- |
+| 1     | 1                       | 1 + Int Mod  | 1 + Int Mod         |
+| 2     | 1                       | 1 + Int Mod  | 3 + Int Mod         |
+| 3     | 2                       | 2 + Int Mod  | 3 + Int Mod         |
+| 4     | 2                       | 2 + Int Mod  | 4 + Int Mod         |
+| 5     | 3                       | 3 + Int Mod  | 4 + Int Mod         |
+| 6     | 3                       | 3 + Int Mod  | 5 + Int Mod         |
+| 7     | 4                       | 4 + Int Mod  | 6 + Int Mod         |
+| 8     | 4                       | 4 + Int Mod  | 6 + Int Mod         |
+| 9     | 5                       | 5 + Int Mod  | 6 + Int Mod         |
+| 10    | 5                       | 6 + Int Mod  | 7 + Int Mod         |
 
 ### The Mago
 
@@ -1732,7 +1734,7 @@ This tradition may give them a number of additional benefits y restrictions.
 
 Mageslayers are those specialist combatants who trade a more general proficiency in battle for certain special artes that make them exceptionally lethal against spellcasters.
 
-#### Benefits of the Cazador de Magos
+#### Beneficios of the Cazador de Magos
 
 The Cazador de Magos is a partial Guerrero class that must be joined with a second partial class by an Aventurero.
 As no Mago class is allowed to pair with this profession, this usually means a Parciales Guerrero/Cazador de Magos or Parciales Experto/Cazador de Magos.
@@ -1779,7 +1781,7 @@ Get one level of the Nullifier Foco for free, or a free Foco if you somehow have
 ##### Dispel Enchantment
 
 As a Acción Principal, touch an ally y Commit Effort for the día.
-Your touch acts as an Extirpate Arcana spell.
+Your touch acts as an Extirpar Arcanos spell.
 This art can only be applied to creatures, not objects, y can be applied to yourself or a given target only once per día.
 
 ##### Disrupt Sorcery
@@ -1880,7 +1882,7 @@ For the rest of the escena, you gain the benefits of the Apprehend the Arcane Fo
 
 Necromancers are those lanzar conjuros Mages who deal with the energies of life y death.
 
-#### Nigromante Benefits
+#### Nigromante Beneficios
 
 All Necromancers gain Magia as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
 
@@ -1972,18 +1974,18 @@ This ability cannot save a subject that has experienced dismemberment or other e
 
 #### No Parciales Nigromante Artes y Conjuros
 
-| Nivel | Max Spell Nivel | Conjuros Cast | Prepared Conjuros | Artes Gained at This Nivel |
-| ----- | --------------- | ------------- | ----------------- | -------------------------- |
-| 1     | 1               | 1             | 3                 | Cualquiera Two             |
-| 2     | 1               | 1             | 3                 | Cualquiera One             |
-| 3     | 2               | 2             | 4                 |                            |
-| 4     | 2               | 2             | 5                 | Cualquiera One             |
-| 5     | 3               | 3             | 6                 |                            |
-| 6     | 3               | 3             | 7                 | Cualquiera One             |
-| 7     | 4               | 4             | 8                 |                            |
-| 8     | 4               | 4             | 9                 | Cualquiera One             |
-| 9     | 5               | 5             | 10                |                            |
-| 10    | 5               | 6             | 12                | Cualquiera One             |
+| Nivel | Nivel de Hechizo Máximo | Lanzamientos de Conjuro | Conjuros Preparados | Artes Ganas en este Nivel |
+| ----- | ----------------------- | ----------------------- | ------------------- | ------------------------- |
+| 1     | 1                       | 1                       | 3                   | Dos cualquiera            |
+| 2     | 1                       | 1                       | 3                   | Una cualquiera            |
+| 3     | 2                       | 2                       | 4                   |                           |
+| 4     | 2                       | 2                       | 5                   | Una cualquiera            |
+| 5     | 3                       | 3                       | 6                   |                           |
+| 6     | 3                       | 3                       | 7                   | Una cualquiera            |
+| 7     | 4                       | 4                       | 8                   |                           |
+| 8     | 4                       | 4                       | 9                   | Una cualquiera            |
+| 9     | 5                       | 5                       | 10                  |                           |
+| 10    | 5                       | 6                       | 12                  | Una cualquiera            |
 
 #### Parciales Experto / Parciales Nigromante
 
@@ -2032,24 +2034,24 @@ This ability cannot save a subject that has experienced dismemberment or other e
 
 #### Parciales Nigromante Artes y Conjuros
 
-| Nivel | Max Spell Nivel | Conjuros Cast | Prepared Conjuros | Artes Gained at This Nivel |
-| ----- | --------------- | ------------- | ----------------- | -------------------------- |
-| 1     | 1               | 1             | 2                 | Cualquiera One             |
-| 2     | 1               | 1             | 3                 |                            |
-| 3     | 1               | 1             | 3                 | Cualquiera One             |
-| 4     | 1               | 2             | 4                 |                            |
-| 5     | 2               | 2             | 5                 |                            |
-| 6     | 2               | 3             | 6                 | Cualquiera One             |
-| 7     | 2               | 3             | 7                 |                            |
-| 8     | 2               | 3             | 7                 |                            |
-| 9     | 3               | 4             | 8                 | Cualquiera One             |
-| 10    | 3               | 4             | 9                 |                            |
+| Nivel | Nivel de Hechizo Máximo | Lanzamientos de Conjuro | Conjuros Preparados | Artes Ganas en este Nivel |
+| ----- | ----------------------- | ----------------------- | ------------------- | ------------------------- |
+| 1     | 1                       | 1                       | 2                   | Una cualquiera            |
+| 2     | 1                       | 1                       | 3                   |                           |
+| 3     | 1                       | 1                       | 3                   | Una cualquiera            |
+| 4     | 1                       | 2                       | 4                   |                           |
+| 5     | 2                       | 2                       | 5                   |                           |
+| 6     | 2                       | 3                       | 6                   | Una cualquiera            |
+| 7     | 2                       | 3                       | 7                   |                           |
+| 8     | 2                       | 3                       | 7                   |                           |
+| 9     | 3                       | 4                       | 8                   | Una cualquiera            |
+| 10    | 3                       | 4                       | 9                   |                           |
 
 ### The Cambiapieles [PENDIENTE]
 
 The Cambiapieles is a partial Mago class that grants the user shapeshifting talentos, whether to adopt the form of beasts or configurations of their own devising.
 
-#### Cambiapieles Benefits
+#### Cambiapieles Beneficios
 
 Cambiapieles is a partial Mago class, meant to be taken by an Aventurero in conjunction with another partial class.
 A Parciales Guerrero/Cambiapieles might be a shapeshifting assassin or feral savage warrior, while a Parciales Experto/Cambiapieles could be an undetectable impostor or con artist.
@@ -2203,24 +2205,24 @@ It can see up to sixty feet while underwater even in the absence of normal light
 
 #### Cambiapieles Artes y Form Bonus
 
-| Nivel | Form Bonus | Artes Gained at This Nivel   |
+| Nivel | Form Bonus | Artes Ganas en este Nivel    |
 | ----- | ---------- | ---------------------------- |
-| 1     | +1         | Change Form y Cualquiera One |
-| 2     | +1         | Cualquiera One               |
+| 1     | +1         | Change Form y Una cualquiera |
+| 2     | +1         | Una cualquiera               |
 | 3     | +2         |                              |
-| 4     | +2         | Cualquiera One               |
-| 5     | +3         | Cualquiera One               |
-| 6     | +3         | Cualquiera One               |
+| 4     | +2         | Una cualquiera               |
+| 5     | +3         | Una cualquiera               |
+| 6     | +3         | Una cualquiera               |
 | 7     | +4         |                              |
-| 8     | +4         | Cualquiera One               |
+| 8     | +4         | Una cualquiera               |
 | 9     | +5         |                              |
-| 10    | +6         | Cualquiera One               |
+| 10    | +6         | Una cualquiera               |
 
 ### The Noble [PENDIENTE]
 
 This partial Mago class allows a PC to subtly manipulate the thoughts of others y control their own mind y body's operation.
 
-#### Noble Benefits
+#### Noble Beneficios
 
 A Noble exists only as a partial Mago class, to be taken by an Aventurero alongside another partial class.
 A Parciales Guerrero/Noble might be a cunning duelist who chooses his enemies with uncanny foreknowledge, while a Parciales Alto Mago/
@@ -2368,24 +2370,24 @@ This forced ignorance lasts for up to a escena; at its end, the target will have
 
 #### Noble Artes
 
-| Nivel | Artes Gained at This Nivel |
+| Nivel | Artes Ganas en este Nivel  |
 | ----- | -------------------------- |
-| 1     | Open Mind y Cualquiera One |
-| 2     | Cualquiera One             |
-| 3     | Cualquiera One             |
-| 4     | Cualquiera One             |
-| 5     | Cualquiera One             |
-| 6     | Cualquiera One             |
-| 7     | Cualquiera One             |
-| 8     | Cualquiera One             |
-| 9     | Cualquiera One             |
-| 10    | Cualquiera One             |
+| 1     | Open Mind y Una cualquiera |
+| 2     | Una cualquiera             |
+| 3     | Una cualquiera             |
+| 4     | Una cualquiera             |
+| 5     | Una cualquiera             |
+| 6     | Una cualquiera             |
+| 7     | Una cualquiera             |
+| 8     | Una cualquiera             |
+| 9     | Una cualquiera             |
+| 10    | Una cualquiera             |
 
 ### The Juramentado [PENDIENTE]
 
 Adepts of fist y bodily discipline, the Juramentado are a partial Mago class dedicated to unarmed combate, physical training, y mental discipline.
 
-#### Juramentado Benefits
+#### Juramentado Beneficios
 
 The Juramentado class exists only as a partial Mago class, to be taken by an Aventurero along with another partial class.
 Thus, a Parciales Guerrero/Parciales Juramentado might be a hardened temple warrior-monk, a Parciales Experto/Parciales Juramentado might be a sage teacher of religious or philosophical truths, y a Parciales Elementalista/Parciales Juramentado might be a mountain sage who wields the elemental forces of nature.
@@ -2518,18 +2520,18 @@ Once per escena, you may Commit Effort for the día as an Instantánea action to
 
 #### Juramentado Artes y Unarmed Abilities
 
-| Nivel | Golpear Hit Bonus | Golpear Damage | Golpear Shock | Artes Gained at This Nivel                                     |
+| Nivel | Golpear Hit Bonus | Golpear Damage | Golpear Shock | Artes Ganas en este Nivel                                      |
 | ----- | ----------------- | -------------- | ------------- | -------------------------------------------------------------- |
-| 1     | +0                | 1d6            | 1/15          | Martial Style, Unarmed Might, Unarmed Defense y Cualquiera One |
-| 2     | +1                | 1d6            | 2/15          | Cualquiera One                                                 |
+| 1     | +0                | 1d6            | 1/15          | Martial Style, Unarmed Might, Unarmed Defense y Una cualquiera |
+| 2     | +1                | 1d6            | 2/15          | Una cualquiera                                                 |
 | 3     | +1                | 1d8            | 2/15          |                                                                |
-| 4     | +2                | 1d8            | 2/15          | Cualquiera One                                                 |
-| 5     | +2                | 1d10           | 2/15          | Cualquiera One                                                 |
-| 6     | +3                | 1d10           | 3/15          | Cualquiera One                                                 |
+| 4     | +2                | 1d8            | 2/15          | Una cualquiera                                                 |
+| 5     | +2                | 1d10           | 2/15          | Una cualquiera                                                 |
+| 6     | +3                | 1d10           | 3/15          | Una cualquiera                                                 |
 | 7     | +3                | 1d10+1         | 3/15          |                                                                |
-| 8     | +4                | 1d10+1         | 3/15          | Cualquiera One                                                 |
+| 8     | +4                | 1d10+1         | 3/15          | Una cualquiera                                                 |
 | 9     | +4                | 1d10+2         | 4/15          |                                                                |
-| 10    | +5                | 1d10+3         | 4/15          | Cualquiera One                                                 |
+| 10    | +5                | 1d10+3         | 4/15          | Una cualquiera                                                 |
 
 ### The Guerrero
 
@@ -2623,7 +2625,7 @@ Some of these Sabio may have very minor or subtle magical poderes suitable to a 
 In general, the Sabio class is usually only viable in a low- or no-magic setting where their limited poderes are still more than almost anyone else has access to.
 If standard magic exists in your campaign the Sabio may not offer enough to appeal to players.
 
-Benefits of the Sabio The Sabio is a partial Experto class that must be taken by an Aventurero with another partial class.
+Beneficios of the Sabio The Sabio is a partial Experto class that must be taken by an Aventurero with another partial class.
 It's generally suited for low-magic campaigns, but strictly mundane versions of it may pass muster for a no-magic setting.
 
 While the Sabio count as a partial Experto class for other purposes, they do not gain the advantage of the partial Experto's Aprendiz Rápido rasgo de clase or the bonus non-combate Foco that a partial Experto normally gets at first level.
@@ -3190,8 +3192,8 @@ Only one such improvised trap can be maintained at a time.
 More fearsome traps may be laid with congenial circumstances y the GM's permission.
 
 Nivel 2: You know secrets for unraveling even magical traps or arcane hazards that would normally require a wizard to dispel them.
-Once per escena, your efforts count as an Extirpate Arcana spell against the trap or hazard, cast as if a Mago of twice your level, with any relevant prueba de habilidad being Int/Descubrir or Des/Descubrir.
-This ability can be used against any stationary magical effect that's susceptible to being dispelled by Extirpate Arcana.
+Once per escena, your efforts count as an Extirpar Arcanos spell against the trap or hazard, cast as if a Mago of twice your level, with any relevant prueba de habilidad being Int/Descubrir or Des/Descubrir.
+This ability can be used against any stationary magical effect that's susceptible to being dispelled by Extirpar Arcanos.
 
 #### Combate sin Armas
 

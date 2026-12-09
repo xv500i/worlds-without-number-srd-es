@@ -54,7 +54,7 @@ The mage may prepare any spell they have in their spellbook; there's no obligati
 Preparing a new set of spells takes an hour, y can only be done after a good night's rest, when the mage's mind is most fresh y malleable.
 Once spells have been prepared they remain so indefinitely until replaced with a different set of magics.
 
-### Casting Prepared Conjuros
+### Casting Conjuros Preparados
 
 Once a set of spells is prepared, the mage may then cast them at their leisure.
 Casting a spell usually requires a Acción Principal y at least one free hand, along with vocalizations at least as loud as clear normal conversation.
@@ -100,18 +100,18 @@ PJs who pick one spellcaster partial y one non-spellcaster, like a Nigromante/Cu
 
 ### PJs with Dual Spellcasting Traditions
 
-| Nivel | Max Nivel | Conjuros Cast | Conjuros Prepared | Artes Gained                                                          |
-| ----- | --------- | ------------- | ----------------- | --------------------------------------------------------------------- |
-| 1     | 1         | 1             | 3                 | As per both partial classes, gaining each level's art picks as usual. |
-| 2     | 1         | 1             | 4                 |                                                                       |
-| 3     | 1         | 2             | 5                 |                                                                       |
-| 4     | 2         | 2             | 6                 |                                                                       |
-| 5     | 2         | 2             | 8                 |                                                                       |
-| 6     | 2         | 3             | 9                 |                                                                       |
-| 7     | 3         | 3             | 10                |                                                                       |
-| 8     | 3         | 4             | 12                |                                                                       |
-| 9     | 3         | 4             | 13                |                                                                       |
-| 10    | 4         | 5             | 15                |                                                                       |
+| Nivel | Max Nivel | Lanzamientos de Conjuro | Conjuros Prepared | Artes Gained                                                          |
+| ----- | --------- | ----------------------- | ----------------- | --------------------------------------------------------------------- |
+| 1     | 1         | 1                       | 3                 | As per both partial classes, gaining each level's art picks as usual. |
+| 2     | 1         | 1                       | 4                 |                                                                       |
+| 3     | 1         | 2                       | 5                 |                                                                       |
+| 4     | 2         | 2                       | 6                 |                                                                       |
+| 5     | 2         | 2                       | 8                 |                                                                       |
+| 6     | 2         | 3                       | 9                 |                                                                       |
+| 7     | 3         | 3                       | 10                |                                                                       |
+| 8     | 3         | 4                       | 12                |                                                                       |
+| 9     | 3         | 4                       | 13                |                                                                       |
+| 10    | 4         | 5                       | 15                |                                                                       |
 
 ## Alta Magia Conjuros
 
@@ -212,7 +212,7 @@ Unwilling creatures targeted by this spell may make a Mental tirada de salvació
 ### Contingent Excision of Arcana Nivel 4 [PENDIENTE]
 
 The caster sets up a triggered resonance of dispelling magic which may later be invoked as an Instantánea action.
-Until the next dawn, the mage may negate magic as if with an Extirpate Arcana spell as an Instantánea action.
+Until the next dawn, the mage may negate magic as if with an Extirpar Arcanos spell as an Instantánea action.
 Once this negation is triggered, the spell ends.
 
 ### The Coruscating Coffin Nivel 1 [PENDIENTE]
@@ -300,7 +300,7 @@ All liquids freeze solid down to a depth of two feet y all living creatures not 
 Those who fail their Salvaciones físicas are numbed by the cold y lose their Acción de Movimiento each ronda for the next 1d4 rondas.
 The frozen area warms again at the usual rate for the surrounding environment.
 
-### Extirpate Arcana Nivel 2 [PENDIENTE]
+### Extirpar Arcanos Nivel 2 [PENDIENTE]
 
 The caster sweeps away all unwanted magical effects y enchantments within a twenty-foot radius, centered on any visible point within one hundred feet per level.
 If the magical effect was cast by a creature with equal or fewer hit dice or levels, the effect is negated automatically.

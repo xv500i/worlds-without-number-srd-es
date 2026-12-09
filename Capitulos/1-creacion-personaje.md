@@ -2538,41 +2538,41 @@ Once per escena, you may Commit Effort for the día as an Instantánea action to
 | 9     | +4                | 1d10+2         | 4/15          |                                                                |
 | 10    | +5                | 1d10+3         | 4/15          | Una cualquiera                                                 |
 
-### The Guerrero
+### El Guerrero
 
-The Guerrero is a hero born to the blade, a man or woman gifted with a superb capacity for physical violence.
-Savage barbarians, hardened mercenaries, courageous young farm boys, y ordinary laborers who just happen to have an undiscovered capacity for massive bloodshed all might qualify as Warriors.
+El Guerrero es un héroe nacido de la hoja, una persona bendecida con una soberbia capacidad para la violencia física.
+Bárbaros salvajes, mercenarios curtidos, jóvenes granjeros y trabajadores que han descubierto su capacidad para los baños de sangre pueden ser Guerreros.
 
-Warriors aren't all formal soldiers or recognized veterans of the blade.
-Cualquiera adventurer who excels in dealing with their problems through violence might qualify as a Guerrero, however peaceful their background.
-It's possible that their very talent for killing was what forced them out of their old life after some terrible event or awful encounter compelled them to recognize their gifts.
+Los Guerreros pueden no ser soldados o veteranos de guerra.
+Cualquier personaje que solucione sus problemas mediante la violencia puede ser un Guerrero, da igual si su trasfondo es pacífico.
+Es posible que este mismo talento para matar fuera enseñado a la fuerza o que un terrible evento les obligara a usarlo.
 
-Warriors have more hit points than heroes of other class, y are capable of surviving wounds y hardships that would kill an ordinary man.
-They're also gifted with a superior attack bonus, y a native ability to inflict more damage than other PJs.
-No Parciales Warriors even have the ability to ensure a hit or force a miss by an enemy once per escena, making them lethal foes to common combatants.
+Los Guerreros tienen más puntos de golpes que cualquier otra clase y son capaces de sobrevivir heridas y castigo que matarían a un humano ordinario.
+Tienen un bono de ataque superior y inflijen más daño que las otras clases.
+Los Guerreros no parciales tienen una habilidad para asegurar un golpe o un fallo una vez por escena, haciéndolos oponentes letales o protectores de aliados.
 
 #### Habilidad de Clase: Golpe Mortal
 
-Whenever a Guerrero inflicts damage with any attack, spell, or special ability they may add half their personaje level, rounded up, to the damage done.
-This damage is also added to any Shock they may inflict.
+Cuando un Guerrero infije daño con un ataque, hechizo o habilidad especial, añaden la mitad del nivel de personaje (redondeado hacia arriba) al daño.
+Este daño también se añade al Shock que inflijen.
 
-Combined with Focos meant to improve Shock attacks such as Armsmaster, Close Combatant, or Shocking Assault, this ability ensures that an experienced Guerrero will almost always kill any ordinary human soldier or minor monster, regardless of their attack roll result.
+Combinado con Focos que mejoran el daño de Shock ([maestro de armas](#maestro-de-armas), [asalto chocante](#asalto-chocante)), esta habilidad asegura que un Guerrero experimentado puede despachar un soldado ordinario o un monstruo menor dando igual el resultado de su tirada de ataque.
 
-Parciales Warriors do not get this ability.
+Los Guerreros parciales no reciben esta habilidad.
 
 #### Habilidad de Clase: Suerte del Veterano
 
-Once per escena, as an Instantánea action, the Guerrero may turn a missed attack they have made into a hit.
-Alternately, they may turn a successful attack against them into a miss, also as an Instantánea action.
+Una vez por escena, como acción instantánea, el Guerrero puede cambiar un fallo en su ataque en un acierto.
+De otro modo, puede cambiar un acierto hacia él en un fallo.
 
-This ability is particularly lethal when used with the Make a Ataque Preparado action y leveled against weaker monsters or ordinary human warriors.
+Esta habilidad es particularmente letal si se combina con un Ataque Preparado y se usa contra monstruos débiles o soldados ordinarios.
 
-Only one exercise of this ability is possible in a escena, either to force a miss or ensure a hit on a foe; both options may not be employed in the same fight.
+Sólo puedes usar esta habilidad una vez por escena, para forzar un fallo o un éxito.
 
-A Guerrero may use this ability with crew-served weapons they are assisting in firing.
-This ability cannot be used to negate environmental damage or damage done to a vehicle or mount they are riding.
+Un Guerrero podría usar esta habilidad si participa en el disparo de una arma que requiera dotación (como una catapulta).
+No se puede usar para negar el daño ambiental o el daño que reciba un vehículo o montura.
 
-Parciales Warriors do not get this ability.
+Los Guerreros parciales no reciben esta habilidad.
 
 #### No Parciales Guerrero
 

@@ -1228,7 +1228,7 @@ This defense lasts only long enough to nullify the single instance of damage.
 | 9     | 3                       | 4                       | 8                   | Una cualquiera                                           |
 | 10    | 3                       | 4                       | 9                   |                                                          |
 
-### The Experto
+### El Experto
 
 El héroe es un experto en alguna habilidad útil.
 Ladrones, diplomáticos, curanderos, académicos, exploradores, artesanos y cualquier otro héroe elegirá ser un experto si quieren enfocarse en desarrollar sus habilidades hasta la maestría.
@@ -1442,7 +1442,7 @@ This ability cannot undo damage you intentionally inflict on yourself via some p
 | 9     |                                 |
 | 10    | Una cualquiera                  |
 
-### The Alto Mago
+### El Alto Mago
 
 Los Altos Magos representan el lanzador de hechizos típico en la mayoría de campañas.
 
@@ -1467,7 +1467,7 @@ A primer nivel, un Alto Mago no parcial elije 2 artes mientras que un Alto Mago 
 Cuando ganan niveles, aprenden artes adicionales según la lista.
 Los artes no se pueden cambiar una vez elegidos.
 
-#### Alto Mago Artes
+#### Artes del Alto Mago
 
 El esfuerzo del Alto Mago se calcula como usual, usando la habilidad Magia y el modificador de atributo que convenga mejor entre Inteligencia o Carisma.
 
@@ -1698,37 +1698,42 @@ Parciales Invocadores use the Alto Mago partial-class tables for hit dice y atta
 | 9     | 5                       | 5 + Int Mod  | 6 + Int Mod         |
 | 10    | 5                       | 6 + Int Mod  | 7 + Int Mod         |
 
-### The Mago
+### El Mago
 
-The Mago class is a general header under which all heroes with fundamentally supernatural poderes or lanzar conjuros ability are place.
+La clase de Mago acoge a todos los héroes que trastean con poderes sobrenaturales o lanzan hechizos.
 
-Once this class is chosen, the PC must choose a specific arcane tradition to follow; one is a Alto Mago, or a Juramentado, or an Elementalista, for example.
+Una vez se elije la clase, el PC debe elegir qué tradición arcana seguirá:
 
-Not all magical traditions necessarily involve classical spell-flinging y conjury.
-Some traditions are much more physical in nature, granting the practitioners remarkable bodily prowess or unique magical gifts they can exercise.
-Some Mago traditions involve no lanzar conjuros at all, restricting their focus entirely to the strange arcane gifts their forebears have developed.
+- Elementalista
+- Alto Mago
+- Juramentado
 
-While these spells y occult poderes are impressive, they tend to come at a cost.
-A Mago must spend so much time focused on their studies y training that they have little time to master any other art.
-Most are notably weak combatants with little ability to survive hardships that would merely wound or weary a Guerrero.
+No todas las tradiciones involucran el lanzamiento y conjuración clásicos.
+Algunas tradiciones son mucho más físicas, dando a los usuarios poder en su cuerpo o bendiciones mágicas.
+Otras tradiciones pueden no usar hechizos, relegando su poder en regalos arcanos que hayan recibido.
 
-In addition to this, many traditions have their own specific limits on practitioners.
-Initiates of the Alto Mago tradition, for example, cannot cast their spells while wearing anything heavier than normal clothing, thus making it impossible for them to wear armor y still wield their spells.
-The hindrances of some traditions extend beyond physical limitations to social penalties or difficulties in dealing with mundane humanity; a necromancer may have impressive poderes of magic, but they are often unwelcome in civilized lands y are sometimes subject to the panicked justice of frightened locals y their lords.
+Aunque los poderes mágicos y ocultistas son impresionantes, suelen tener un coste.
+Un Mago debe invertir tiempo en sus estudios y entrenamiento y no puede dedicarse a otra cosa.
+La mayoría son combatientes vulnerables con poca habilidad para sobrevivir en conflictos armados.
 
-The ways of magic tend to be specific to settings in a way that swordplay or skillful artes are not.
-Your GM may disallow certain Mago traditions or partial classes based on the particulars of their own campaign world or the specific sort of game they want to play.
-Some campaigns set in historical periods or very low-magic worlds might not include Mages at all, leaving heroes reliant on the fuerza of their own arms y the cunning of their own native wits.
+Además, muchas tradiciones tienen límites adicionales.
+Los Altos Magos, por ejemplo, no pueden lanzar hechizos si visten armadura.
+Las penalizaciones de algunas tradiciones se extienden más allá de lo físico hasta requerir ajustes sociales o dificultades para conservar tu humanidad.
+Un Nigromante puede tener grandes poderes, pero raramente serán bienvenidos en cualquier tierra civilizada, provocando pánico y reclamando justícia a los gobernantes.
 
-Whatever the setting, Mago heroes need to rely on careful planning y a cooperative party to get the most from their talentos.
+El GM puede vetar algunas tradiciones que no apliquen en su partida.
+Algunas campañas pueden estar ambientadas en periodos históricos donde hay poca magia o ninguna, dejando a los héroes huérfanos de la hechicería.
 
-While potent, the spells they wield are few in number y usually narrow in effect; even the mightiest sorcerer is just not going to be as effective as their Guerrero peers in slaying fearsome enemies or their Experto companions in carrying out the mundane activities of stealth, persuasion, or investigation.
-Instead, Mages excel at providing carefully-planned impossibilities, those selective defiances of reality that allow their teammates to pull off incredible schemes or overcome otherwise insurmountable odds.
+En cualquier caso, los Magos necesitan planificar encarecidamente y cooperar con el grupo para sacar el mayor beneficio de sus talentos.
+
+Aunque potentes, los hechizos son escasos y tienen efecto limitado.
+Aún el hechicero más poderoso no será más efectivo que su aliado Guerrero eliminando amenazas o que su compañero Experto cuando realiza actividades mundanas como el sigilo o la investigación.
+En cambio, los Magos se dedican a hacer realidad planes imposibles, incluso aquellos que desafían la realidad, que permiten a sus aliados acometer hazañas o superar la peor adversidad.
 
 #### Habilidad de Clase: Tradición Arcana
 
-The Mago may pick one magical tradition to represent their occult poderes, as listed in this section.
-This tradition may give them a number of additional benefits y restrictions.
+Un Mago debe elegir una tradición arcana para representar sus poderes.
+La tradición le otorgará beneficios y restricciones adicionales.
 
 ### The Cazador de Magos [PENDIENTE]
 

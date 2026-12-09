@@ -204,169 +204,172 @@ Habilidad gratuíta: Supervivencia
 
 ## Clases
 
-PJs are uncommon in that each of them has a class.
-A class represents the particular habilidades, talentos, or talents that make the PC a viable adventurer.
-PNJs do not normally have classes, though they may have special talentos or poderes of their own.
+Cada PJ tiene una clase.
+Las clases representan habilidades particulares y talentos que hacen viables las aventuras de los PCs.
+Los PNJs usualmente no tienen clases, aunque podrían tener algún talento o poderes. of their own.
 
 ### Las Tres Clases Básicas
 
-The three base classes are Experto, Mago, y Guerrero.
-Each of these base classes has its own hit die, attack progression, y Foco advancement.
-PJs use the tables for the class they choose.
+Las 3 clases básicas son Experto, Mago y Guerrero.
+Cada una de las clases básicas tiene su dado de golpe, progresión de ataque y avance de focos.
+Los PJs usan las tablas de la clase que elijan.
 
 ### Clases Parciales o Clases no Parciales
 
-There are two kinds of classes: No Parciales classes y Parciales classes.
-A PC may choose to pick a single No Parciales class, committing completely to that class' profession, or they may choose to become an Aventurero y pick two Parciales classes instead, mixing their talentos.
-The Guerrero, Experto, Alto Mago, Nigromante, Invoker, y Elementalista classes may be taken either as a No Parciales class or as a Parciales class.
-In the former case, the PC gains the full range of poderes granted to the profession.
-If taken as a Parciales class, a more restricted range of talentos are granted.
-The Healer, Juramentado, Bard, Thought Noble, Accursed, Wise, Mageslayer, Skinshifter, Duelist, Beastmaster, y Blood Priest can only be taken as Parciales classes.
-These classes are limited in scope, y must be paired with another Parciales class.
+Hay 2 tipos de clases: las clases parciales o las clases no parciales.
+Un PC puede elegir una clase no parcial, dedicándose completamente a esa profesión, o puede ser un Aventurero y elegir 2 clases parciales, mezclando sus talentos.
+Las clases de guerrero, experto, alto mago, nigromante, invocador y elementalista pueden ser elegidas como parciales o no.
+En el caso de que se elijan como no parciales, el PJ tendrá acceso a la totalidad de la profesión.
+Si elije las clases como parciales, tendrá acceso a un rango restrictivo de talentos.
+
+Las clases Curandero, Juramentado, Bardo, Noble, Maldecido, Sabio, Cazador de Magos, Cambiapieles, Duelista, Entrenador de Bestias y Sacerdote de Sangre sólo se pueden elegir como clases parciales.
+Estas clases tienen un ámbito limitado y se deben combinar con otra clase parcial.
 
 ### La Clase Aventurero
 
-The Aventurero is a special class that allows the PC to take two Parciales classes y mix them together.
-These may be Parciales-only classes, such as a Healer/Juramentado, or they may be Parciales versions of Guerrero, Experto, or Mago classes, such as a Parciales Experto/Thought Noble.
-A dual-specialization spellcaster is also possible by mixing a Parciales Alto Mago/Parciales Elementalista together, for example.
+El aventurero es una clase especial que permite al PC combinar 2 clases parciales.
+Esas 2 clases pueden ser cualquier combinación de clases parciales como Curandero/Juramentado o versiones parciales del Guerrero, Experto o Mago con otra parcial como Experto/Noble.
+Incluso puedes mezclar 2 clases de lanzadores de hechizos como Alto Mago/Elementalista.
 
 ### Clases y Esfuerzo
 
-Some classes have special talentos that are fueled with magical power, inner focus, or some other reserve of energy.
-This capacity is measured in points of Effort, a resource the PC can commit to activate their talentos.
-Every class that uses Effort has its own unique pool: Alto Mago Effort, Juramentado Effort, Healer Effort, y so forth.
-Adventurers with two Parciales classes that use Effort have two separately-tracked pools, one for each class.
-Points of Effort from one class cannot be used to fuel poderes from another.
-The maximum Effort of a No Parciales class is equal to 1 plus a relevant habilidad level y ability modifier given by the class.
-A Parciales class uses the same formula, but with 1 fewer point of Effort, to a minimum of 1.
+Algunas clases tiene talentos que usan poder mágico, energía interna o tu foco interno.
+Esta capacidad se mide en puntos de esfuerzo, un recurso que el PC puede dedicar para activar los talentos.
+Cada clase que use esfuerzo tiene su reserva independiente (Esfuerzo de Alto Mago, Esfuerzo de Juramentado, etc.).
+Aventureros con 2 clases parciales deberán medir las reservas de esfuerzo de cada clase.
+Los puntos de esfuerzo de una clase no se pueden usar para otra.
+El máximo de puntos de esfuerzo de las clases no parciales es igual a 1 más el nivel de habilidad relacionado y el modificador de atributo definido en la clase.
+Las clases parciales usan la misma fórmula pero tienen 1 punto menos (mínimo 1).
 
 ### Dedicar Esfuerzo
 
-Most class poderes require that Effort be Committed.
-Committing Effort is done as part of activating a power, y ties up the Effort for a varying amount of time depending on the ability used.
-Some poderes Commit Effort for the duration.
-This means the Effort remains Committed as long as the power is active.
-The PC can reclaim the Committed Effort at any time as an Instantánea action, deactivating the power.
-Some poderes Commit Effort for the escena.
-The Effort remains Committed until the end of the escena, after which it returns to the PC.
-It cannot be reclaimed earlier, even if the ability it fuels is only good for a single attack or action.
-A escena usually amounts to a single fight, event, or dungeon turn, almost never lasting more than fifteen minutes.
-Further specifics are provided in the time section of the game rules.
-Some poderes Commit Effort for the día.
-Once Committed, this Effort can be recovered only after a comfortable night's rest.
-If the PC is hungry, cold, sick, or sleeping without the benefits of a bedroll or other basic comforts, this Effort cannot be recovered.
-Activating a power only ever requires Committing a single point of Effort, unless the power itself says otherwise.
+Muchos poderes de clases requieren que es esfuerzo se dedique.
+Dedicar esfuerzo se hace como parte de la activación del poder y retiene esa cantidad de esfuerzo durante un tiempo variable.
+
+Algunos talentos dedican el esfuerzo mientras duren.
+Esto significa que el esfuerzo queda retenido hasta que terminen.
+El PC puede reclamar el esfuerzo dedicado en qualquier momento como una acción instantánea, desactivando el poder.
+
+Algunos poderes dedican el esfuerzo durante la escena.
+El esfuerzo se retiene hasta el final de la escena, momento en el que se devuelve a la reserva.
+La escena usualmente dura hasta el final de una pelea, evento o turno de mazmorra, casi nunca extendiéndose más allá de 15 minutos dentro del juego.
+
+Los poderes también pueden dedicar el esfuerzo durante el día.
+Un vez dedicado, el esfuerzo solo se recupera después de un descanso confortable por la noche.
+Si el PC está hambriento, pasa frío, está enfermo o no tiene un sitio cómodo donde dormir, el esfuerzo no se recupera.
+Activar un poder usa 1 punto de esfuerzo a menos que especifique otra cantidad.
 
 ## Lista de Clases
 
-The classes that follow are flavor-stripped versions of those found in Worlds Without Number y its supplement, The Atlas of the Latter Earth.
-While mainstays such as the Guerrero, the Experto, or the Alto Mago are appropriate to almost any fantasy setting, others may not fit specific campaigns.
-A GM always has the right to omit classes that do not fit the flavor of the game they are running.
+Las clases que siguen son las que incluyen los libros "Worlds Without Number" y "The Atlas of the Latter Earth" a las que se les ha extirpado la ambientación para que se puedan usar en este manual.
+Aunque algunas como el Guerrero, el Experto o el Alto Mago son apropiadas para cualquier ambientación de fantasía, otros pueden no encajar.
+El GM puede omitir las clases que no tengan sentido en sus partidas.
 
 ### El Aventurero
 
-Not every hero is perfectly reflected by one of the three principal classes, even with the wide latitude of concepts each one allows.
-For those heroes that straddle the roles, there remains the class of Aventurero.
-An Aventurero picks two classes to reflect their own particular talents.
-A spell-slinging swordsman might choose to be a Parciales Mago/Parciales Guerrero, while a stealthy assassin might be a Parciales Experto/Parciales Guerrero, y a grifting mountebank-wizard might be a Parciales Experto/Parciales Mago.
-The player should pick whichever pairing serves best.
+No cada héroe es perfectamente representado por una de las 3 clases principales, aún con la amplitud que admite cada una.
+Para aquellos héroes, existe la clase del aventurero.
+Un aventurero elije 2 clases parciales para combinar sus talentos.
+Un cantador de la hoja puede elegir Mago/Guerrero o un asesino sigiloso puede elegir Experto/Guerrero.
 
-The tables below provide the hit dice, attack bonus, y Focos picks gained by each of the three possible pairings.
-Thus, a first level Parciales Experto/Parciales Guerrero would roll 1d6+2 for their hit points, have a +1 attack bonus, y pick three Focos: one expert, one warrior, y one free pick.
+Las tablas siguientes proporcionan el dado de golpe, bono de ataque y los focos obtenidos a cada nivel según las combinaciones posibles.
+Por ejemplo, un Experto/Guerrero de nivel 1 usará 1d6+2 para calcular sus puntos de golpe, tendrá un bono de ataque de +1 y elegirá 3 focos (uno de experto, otro de guerrero y otro libre).
 
-Adventurers tend to have a wider range of talentos than a more focused PC, y the extra Foco pick can make a significant difference at low levels.
-The absence of the strongest class talentos of Expertos y Warriors make a difference in the longer run, however, y a Parciales Mago will never attain the same magical power in their tradition as a focused specialist.
+Los aventureros tienen un rango mayor de talentos que un PC con una clase no parcial.
+El foco extra que obtienen puede ser muy significativo a niveles bajos.
+Sin embargo, a largo plazo, la absencia de los talentos más poderosos de los expertos y guerreros marcará la diferencia con aquellas clases no parciales.
+Similarmente, un mago parcial nunca tendrá el mismo dominio que una clase enfocada plenamente en la magia.
 
 #### Expertos Parciales
 
-A Parciales Experto is treated just as a full Experto, including gaining the benefits of the Aprendiz Rápido ability.
-They do not have the Masterful Expertise ability, however, as they lack the versatility of a full Experto.
+Un experto parcial obtienen los beneficios de un experto no parcial, incluyendo los beneficios de Aprendiz Rápido.
+Sin embargo, no tienen Maestría Experta.
 
 #### Magos Parciales
 
-A Parciales Mago is treated as a Mago, y gains the Arcane Tradition ability, allowing them to pick a magical tradition for their poderes.
-That tradition's talentos will be more limited for Parciales Mages, however, as described under each of the paths.
+Los magos parciales obtienen los beneficios de un mago no parcial, ganan Tradición Arcana, permitiendo elegir el origen de sus poderes.
+Los talentos serán más limitados, como se describe en las tradiciones.
 
-It's even possible for a PC to pick the Parciales Mago class twice for two different magical traditions, gaining portions of both arcane poderes.
-They then use the usual full Mago chart for hit dice, attack bonus, y Focos, y the lanzar conjuros table for dual casters if both partial classes cast spells.
+Es posible elegir dos clases parciales de mago para combinar 2 tradiciones arcanas, ganando una porción de los poderes de ambas.
+Utiliza la tabla de mago no parcial para sus dados de golpe, bono de ataque y focos, mientras que usa la tabla de lanzamiento de hechizos para lanzadores duales si ambas clases lanzan hechizos.
 
-A Parciales Mago must adhere to the restrictions y limits of their magical tradition in order to use its talentos, regardless of whatever other partial class they may have.
+Los magos parciales deben atender a las restricciones y límites de sus tradiciones arcanas para poder usar sus talentos.
 
 #### Guerreros Parciales
 
-A Parciales Guerrero gains certain of the benefits of a full Guerrero, including the improved hit die y a somewhat improved attack bonus.
-They do not have the Suerte del Veterano special ability or the Golpe Mortal power, however, y must trust to their own talents to land blows y crush their enemies.
+Un guerrero parcial obtiene algunos de los beneficios de un guerrero no parcial, inluyendo un mejor dado de golpe y bono de ataque.
+No obtienen la Suerte del Veterano ni el Golpe Mortal.
 
 #### Expertos / Guerreros Parciales
 
-| Level | Hit Dice | Attack Bonus | Foco Picks                       |
-| ----- | -------- | ------------ | -------------------------------- |
-| 1     | 1d6+2    | +1           | + 1 Experto + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any                          |
-| 3     | 3d6+6    | +2           |                                  |
-| 4     | 4d6+8    | +3           |                                  |
-| 5     | 5d6+10   | +4           | +1 Any                           |
-| 6     | 6d6+12   | +5           |                                  |
-| 7     | 7d6+14   | +5           | +1 Any                           |
-| 8     | 8d6+16   | +6           |                                  |
-| 9     | 9d6+18   | +6           |                                  |
-| 10    | 10d6+20  | +7           | +1 Any                           |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos                       |
+| ----- | ------------- | -------------- | --------------------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Experto + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera                          |
+| 3     | 3d6+6         | +2             |                                         |
+| 4     | 4d6+8         | +3             |                                         |
+| 5     | 5d6+10        | +4             | +1 Cualquiera                           |
+| 6     | 6d6+12        | +5             |                                         |
+| 7     | 7d6+14        | +5             | +1 Cualquiera                           |
+| 8     | 8d6+16        | +6             |                                         |
+| 9     | 9d6+18        | +6             |                                         |
+| 10    | 10d6+20       | +7             | +1 Cualquiera                           |
 
 #### Expertos / Magos Parciales
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +0           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +1           | + 1 Any             |
-| 3     | 3d6      | +1           |                     |
-| 4     | 4d6      | +2           |                     |
-| 5     | 5d6      | +2           | +1 Any              |
-| 6     | 6d6      | +3           |                     |
-| 7     | 7d6      | +3           | +1 Any              |
-| 8     | 8d6      | +4           |                     |
-| 9     | 9d6      | +4           |                     |
-| 10    | 10d6     | +5           | +1 Any              |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +0             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +1             | + 1 Cualquiera             |
+| 3     | 3d6           | +1             |                            |
+| 4     | 4d6           | +2             |                            |
+| 5     | 5d6           | +2             | +1 Cualquiera              |
+| 6     | 6d6           | +3             |                            |
+| 7     | 7d6           | +3             | +1 Cualquiera              |
+| 8     | 8d6           | +4             |                            |
+| 9     | 9d6           | +4             |                            |
+| 10    | 10d6          | +5             | +1 Cualquiera              |
 
 #### Magos / Guerreros Parciales
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +2           |                      |
-| 4     | 4d6+8    | +3           |                      |
-| 5     | 5d6+10   | +4           | +1 Any               |
-| 6     | 6d6+12   | +5           |                      |
-| 7     | 7d6+14   | +5           | +1 Any               |
-| 8     | 8d6+16   | +6           |                      |
-| 9     | 9d6+18   | +6           |                      |
-| 10    | 10d6+20  | +7           | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +2             |                             |
+| 4     | 4d6+8         | +3             |                             |
+| 5     | 5d6+10        | +4             | +1 Cualquiera               |
+| 6     | 6d6+12        | +5             |                             |
+| 7     | 7d6+14        | +5             | +1 Cualquiera               |
+| 8     | 8d6+16        | +6             |                             |
+| 9     | 9d6+18        | +6             |                             |
+| 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
-### The Accursed [PENDIENTE]
+### The Maldecido [PENDIENTE]
 
-The Accursed are those men y women who have made pacts with otherworldly beings, intentionally or otherwise, y gained poderes from that bond.
+The Maldecido are those men y women who have made pacts with otherworldly beings, intentionally or otherwise, y gained poderes from that bond.
 
-#### Benefits of the Accursed
+#### Benefits of the Maldecido
 
-The Accursed is a partial Mago class that must be joined with a second partial class by an Aventurero.
-A Parciales Guerrero/Accursed might be a grim demonic warrior, a Parciales Experto/Accursed might be a sinister tempter, while a Parciales Mago/Accursed could be a sorcerer willing to pact with foul creatures for their poderes.
+The Maldecido is a partial Mago class that must be joined with a second partial class by an Aventurero.
+A Parciales Guerrero/Maldecido might be a grim demonic warrior, a Parciales Experto/Maldecido might be a sinister tempter, while a Parciales Mago/Maldecido could be a sorcerer willing to pact with foul creatures for their poderes.
 
-All Accursed gain Magia-0 during personaje creation.
+All Maldecido gain Magia-0 during personaje creation.
 Even those who are not spellcasters must understand the ways of eldritch beings y the subtleties of sorcery.
 
-While the artes of Accursed Blade y Accursed Bolt use Magia as their combate habilidad, Focos that normally apply to mundane weapons such as Armsmaster or Deadeye also benefit their relevant melee or ranged attacks.
+While the artes of Maldecido Blade y Maldecido Bolt use Magia as their combate habilidad, Focos that normally apply to mundane weapons such as Armsmaster or Deadeye also benefit their relevant melee or ranged attacks.
 For these Focos, read "Magia" in place of "Disparar" or "Cortar" when gaining their benefits, including the granted habilidad y the stacking damage bonus that the first level of the Foco may grant.
 
-#### Accursed Artes
+#### Maldecido Artes
 
-An Accursed has an Effort score equal to their Magia habilidad level plus their Inteligencia or Carisma modifier, to a minimum of one point.
-Every Accursed gains either Accursed Bolt or Accursed Blade as a starting art, plus one more of their choice.
-Accursed artes may be used in or out of armor.
+An Maldecido has an Effort score equal to their Magia habilidad level plus their Inteligencia or Carisma modifier, to a minimum of one point.
+Every Maldecido gains either Maldecido Bolt or Maldecido Blade as a starting art, plus one more of their choice.
+Maldecido artes may be used in or out of armor.
 
-Accursed Blade: As an Rápida action, manifest an occult melee weapon as a one-handed 1d8 weapon or a two-handed 2d6 weapon.
+Maldecido Blade: As an Rápida action, manifest an occult melee weapon as a one-handed 1d8 weapon or a two-handed 2d6 weapon.
 Both add your Magia habilidad to the damage roll, have a Shock rating of 2/15, y use Magia as the attack habilidad y the best of Fue, Des, Int, or Cha as its modifying attribute.
 
-Accursed Bolt: As Accursed Blade, but you launch blasts of occult force instead of meleeing.
+Maldecido Bolt: As Maldecido Blade, but you launch blasts of occult force instead of meleeing.
 Their damage is 1d8 plus your Magia habilidad, their range is 200', y the bolts can be thrown in melee at a -4 penalty to hit.
 These bolts need both hands free to hurl them.
 
@@ -380,7 +383,7 @@ Chosen targets who hear y understand must make a Mental save or perform that act
 Devil's Bargain: As a Acción Principal, consecrate a deal you've made with an uncoerced person.
 If they violate the deal or its spirit, you know instantly y may inflict 1d6 damage per level on them if desired.
 
-Dire Pact: Adversarios suffer a penalty equal to your Magia habilidad on all saves versus your Accursed artes.
+Dire Pact: Adversarios suffer a penalty equal to your Magia habilidad on all saves versus your Maldecido artes.
 If they succeed, however, you gain one Estrés Corporal.
 
 Lying Face: Commit Effort as a Acción Principal; while it remains Committed, you can disguise yourself as any humanoid of the same general size, including clothing, scent, y voice.
@@ -410,7 +413,7 @@ Sorcerous Battery: Once per día, as an Rápida action, Commit Effort for the d�
 You or a visible ally refresh the spell slot of a spell that has been cast since the start of the prior ronda.
 Gain one Estrés Corporal.
 
-Soul Consumption: As an Instantánea action, Commit Effort for the día when you fell an intelligent target with Accursed Bolt or Accursed Blade.
+Soul Consumption: As an Instantánea action, Commit Effort for the día when you fell an intelligent target with Maldecido Bolt or Maldecido Blade.
 They die instantly.
 You heal 1d6 hit points plus your level y lose one accumulated Estrés Corporal.
 
@@ -430,59 +433,59 @@ They must make a Física save or suffer 1d6 damage per ronda for one ronda per l
 They cannot heal or regenerate any hit point damage during this effect.
 This art does not stack.
 
-#### Parciales Experto / Parciales Accursed
+#### Parciales Experto / Parciales Maldecido
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +0           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +1           | + 1 Any             |
-| 3     | 3d6      | +1           |                     |
-| 4     | 4d6      | +2           |                     |
-| 5     | 5d6      | +2           | +1 Any              |
-| 6     | 6d6      | +3           |                     |
-| 7     | 7d6      | +3           | +1 Any              |
-| 8     | 8d6      | +4           |                     |
-| 9     | 9d6      | +4           |                     |
-| 10    | 10d6     | +5           | +1 Any              |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +0             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +1             | + 1 Cualquiera             |
+| 3     | 3d6           | +1             |                            |
+| 4     | 4d6           | +2             |                            |
+| 5     | 5d6           | +2             | +1 Cualquiera              |
+| 6     | 6d6           | +3             |                            |
+| 7     | 7d6           | +3             | +1 Cualquiera              |
+| 8     | 8d6           | +4             |                            |
+| 9     | 9d6           | +4             |                            |
+| 10    | 10d6          | +5             | +1 Cualquiera              |
 
-#### Parciales Mago / Parciales Accursed
+#### Parciales Mago / Parciales Maldecido
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6-1    | +0           | + 1 Any    |
-| 2     | 2d6-2    | +0           | + 1 Any    |
-| 3     | 3d6-3    | +0           |            |
-| 4     | 4d6-4    | +0           |            |
-| 5     | 5d6-5    | +1           | +1 Any     |
-| 6     | 6d6-6    | +1           |            |
-| 7     | 7d6-7    | +1           | +1 Any     |
-| 8     | 8d6-8    | +1           |            |
-| 9     | 9d6-9    | +1           |            |
-| 10    | 10d6-10  | +2           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6-1         | +0             | + 1 Cualquiera    |
+| 2     | 2d6-2         | +0             | + 1 Cualquiera    |
+| 3     | 3d6-3         | +0             |                   |
+| 4     | 4d6-4         | +0             |                   |
+| 5     | 5d6-5         | +1             | +1 Cualquiera     |
+| 6     | 6d6-6         | +1             |                   |
+| 7     | 7d6-7         | +1             | +1 Cualquiera     |
+| 8     | 8d6-8         | +1             |                   |
+| 9     | 9d6-9         | +1             |                   |
+| 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
-#### Parciales Guerrero / Parciales Accursed
+#### Parciales Guerrero / Parciales Maldecido
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +2           |                      |
-| 4     | 4d6+8    | +3           |                      |
-| 5     | 5d6+10   | +4           | +1 Any               |
-| 6     | 6d6+12   | +5           |                      |
-| 7     | 7d6+14   | +5           | +1 Any               |
-| 8     | 8d6+16   | +6           |                      |
-| 9     | 9d6+18   | +6           |                      |
-| 10    | 10d6+20  | +7           | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +2             |                             |
+| 4     | 4d6+8         | +3             |                             |
+| 5     | 5d6+10        | +4             | +1 Cualquiera               |
+| 6     | 6d6+12        | +5             |                             |
+| 7     | 7d6+14        | +5             | +1 Cualquiera               |
+| 8     | 8d6+16        | +6             |                             |
+| 9     | 9d6+18        | +6             |                             |
+| 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
-### The Bard [PENDIENTE]
+### The Bardo [PENDIENTE]
 
 Bards are those who have an uncanny ability to move others through the power of their performance.
 
-#### Benefits of the Bard
+#### Benefits of the Bardo
 
-The Bard is a partial Experto class that must be joined with a second partial class by an Aventurero.
-A Parciales Guerrero/Bard might be a martial skald, a Parciales Experto/Bard might be a light-fingered troubadour, while a Parciales Mago/Bard might mix true magic in with their artful performances.
+The Bardo is a partial Experto class that must be joined with a second partial class by an Aventurero.
+A Parciales Guerrero/Bardo might be a martial skald, a Parciales Experto/Bardo might be a light-fingered troubadour, while a Parciales Mago/Bardo might mix true magic in with their artful performances.
 
 All Bards gain Interpretación-0 during personaje creation.
 Their talentos hinge on their power to move a listener, whether that is by song, musicianship, or stirring oratory.
@@ -490,13 +493,13 @@ Their talentos hinge on their power to move a listener, whether that is by song,
 Unlike the normal Parciales Experto class, Bards do not get a bonus non-combate Foco at first level, nor do they get a Parciales Experto's bonus habilidad point when advancing a personaje level.
 One who takes the standard Parciales Experto for their other class gains these things normally.
 
-#### Bard Artes
+#### Bardo Artes
 
-A Bard has an Effort score equal to their Interpretación habilidad level plus their Carisma modifier, to a minimum of one point.
-Bard artes may be used in or out of armor, y do not count as magical effects for the purposes of talentos that counter or detect magic.
+A Bardo has an Effort score equal to their Interpretación habilidad level plus their Carisma modifier, to a minimum of one point.
+Bardo artes may be used in or out of armor, y do not count as magical effects for the purposes of talentos that counter or detect magic.
 Unless specified otherwise, their range is out to normal unaided voice range.
 
-Every Bard gains A Thousand Tongues as a starting art, plus one more of their choice.
+Every Bardo gains A Thousand Tongues as a starting art, plus one more of their choice.
 As they advance in levels, they can pick additional artes.
 
 A Thousand Tongues: Your artes that require communication are intuitively understood by all intelligent creatures, whether or not you speak their language.
@@ -551,109 +554,109 @@ Tell them something in no more than one sentence; unless what you say is physica
 After that, they can judge your words with their normal reason.
 This art can affect a creature only once per escena.
 
-#### Parciales Experto / Parciales Bard
+#### Parciales Experto / Parciales Bardo
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +0           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +1           | + 1 Any             |
-| 3     | 3d6      | +1           |                     |
-| 4     | 4d6      | +2           |                     |
-| 5     | 5d6      | +2           | +1 Any              |
-| 6     | 6d6      | +3           |                     |
-| 7     | 7d6      | +3           | +1 Any              |
-| 8     | 8d6      | +4           |                     |
-| 9     | 9d6      | +4           |                     |
-| 10    | 10d6     | +5           | +1 Any              |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +0             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +1             | + 1 Cualquiera             |
+| 3     | 3d6           | +1             |                            |
+| 4     | 4d6           | +2             |                            |
+| 5     | 5d6           | +2             | +1 Cualquiera              |
+| 6     | 6d6           | +3             |                            |
+| 7     | 7d6           | +3             | +1 Cualquiera              |
+| 8     | 8d6           | +4             |                            |
+| 9     | 9d6           | +4             |                            |
+| 10    | 10d6          | +5             | +1 Cualquiera              |
 
-#### Parciales Mago / Parciales Bard
+#### Parciales Mago / Parciales Bardo
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6      | +0           | + 1 Any    |
-| 2     | 2d6      | +1           | + 1 Any    |
-| 3     | 3d6      | +1           |            |
-| 4     | 4d6      | +2           |            |
-| 5     | 5d6      | +2           | +1 Any     |
-| 6     | 6d6      | +3           |            |
-| 7     | 7d6      | +3           | +1 Any     |
-| 8     | 8d6      | +4           |            |
-| 9     | 9d6      | +4           |            |
-| 10    | 10d6     | +5           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6           | +0             | + 1 Cualquiera    |
+| 2     | 2d6           | +1             | + 1 Cualquiera    |
+| 3     | 3d6           | +1             |                   |
+| 4     | 4d6           | +2             |                   |
+| 5     | 5d6           | +2             | +1 Cualquiera     |
+| 6     | 6d6           | +3             |                   |
+| 7     | 7d6           | +3             | +1 Cualquiera     |
+| 8     | 8d6           | +4             |                   |
+| 9     | 9d6           | +4             |                   |
+| 10    | 10d6          | +5             | +1 Cualquiera     |
 
-#### Parciales Guerrero / Parciales Bard
+#### Parciales Guerrero / Parciales Bardo
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +2           |                      |
-| 4     | 4d6+8    | +3           |                      |
-| 5     | 5d6+10   | +4           | +1 Any               |
-| 6     | 6d6+12   | +5           |                      |
-| 7     | 7d6+14   | +5           | +1 Any               |
-| 8     | 8d6+16   | +6           |                      |
-| 9     | 9d6+18   | +6           |                      |
-| 10    | 10d6+20  | +7           | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +2             |                             |
+| 4     | 4d6+8         | +3             |                             |
+| 5     | 5d6+10        | +4             | +1 Cualquiera               |
+| 6     | 6d6+12        | +5             |                             |
+| 7     | 7d6+14        | +5             | +1 Cualquiera               |
+| 8     | 8d6+16        | +6             |                             |
+| 9     | 9d6+18        | +6             |                             |
+| 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
-#### Bard Art Progression
+#### Bardo Art Progression
 
-| Level | Artes Gained at This Level   |
-| ----- | ---------------------------- |
-| 1     | A Thousand Tongues + Any One |
-| 2     | Any One                      |
-| 3     |                              |
-| 4     | Any One                      |
-| 5     |                              |
-| 6     | Any One                      |
-| 7     |                              |
-| 8     | Any One                      |
-| 9     |                              |
-| 10    | Any One                      |
+| Nivel | Artes Gained at This Nivel          |
+| ----- | ----------------------------------- |
+| 1     | A Thousand Tongues + Cualquiera One |
+| 2     | Cualquiera One                      |
+| 3     |                                     |
+| 4     | Cualquiera One                      |
+| 5     |                                     |
+| 6     | Cualquiera One                      |
+| 7     |                                     |
+| 8     | Cualquiera One                      |
+| 9     |                                     |
+| 10    | Cualquiera One                      |
 
-### The Beastmaster [PENDIENTE]
+### The Entrenador de Bestias [PENDIENTE]
 
 Beastmasters are those PJs with an unnatural ability to control y influence animals.
 For some, these talentos are the fruit of rigorous magical study, while others obtain them from cultural practices, a feral upbringing, or natural aptitude.
 
-Beastmaster Benefits The Beastmaster exists only as a partial Mago class, meant to be taken by an Aventurero along with another partial class.
-A Parciales Guerrero/Beastmaster may be a savage barbarian or wood-wise ranger, while a Parciales Experto/Beastmaster might be a masterful hunter or zoologist.
+Entrenador de Bestias Benefits The Entrenador de Bestias exists only as a partial Mago class, meant to be taken by an Aventurero along with another partial class.
+A Parciales Guerrero/Entrenador de Bestias may be a savage barbarian or wood-wise ranger, while a Parciales Experto/Entrenador de Bestias might be a masterful hunter or zoologist.
 
 All Beastmasters get Supervivencia as a bonus habilidad at level-0, or at level-1 if they already have it at level-0.
 The amount of time they spend in the wilderness aprendizaje of its ways can't help but teach them how to survive in hard conditions y navigate the perils of an untamed land.
 
-#### Beastmaster Companions
+#### Entrenador de Bestias Companions
 
-Many Beastmaster artes apply to the PC's animal companion.
+Many Entrenador de Bestias artes apply to the PC's animal companion.
 There are a few basic guidelines for such companions that a GM should keep in mind during play.
 
-A companion animal cannot have a number of hit dice greater than the Beastmaster's level plus one.
-Thus a 2 hit die wolf is an acceptable companion for a first-level Beastmaster, but a 5 hit die tentacular horror is too potent to be bound to service.
+A companion animal cannot have a number of hit dice greater than the Entrenador de Bestias's level plus one.
+Thus a 2 hit die wolf is an acceptable companion for a first-level Entrenador de Bestias, but a 5 hit die tentacular horror is too potent to be bound to service.
 
 A companion animal cannot have human levels of inteligencia.
 It must be more-or-less animal in its thought patterns, though it can be a magical beast or supernatural entity of some kind.
 
-A Beastmaster can normally have only one companion animal at a time.
+A Entrenador de Bestias can normally have only one companion animal at a time.
 They can leave an animal behind in any terrain suitable for its survival y expect it to be in the same vicinity later if they choose to return for it y no one has killed it in the meanwhile.
-Released creatures are usually friendly to the Beastmaster still, unless they have been mistreated or are exceptionally savage.
+Released creatures are usually friendly to the Entrenador de Bestias still, unless they have been mistreated or are exceptionally savage.
 
 A companion animal functions as an independent allied creature.
-It will obey commands from the Beastmaster that are not contrary to its own nature or beyond its intellect, but it will fight, move, check Instinct y Moral as normal, y act independently in combate.
+It will obey commands from the Entrenador de Bestias that are not contrary to its own nature or beyond its intellect, but it will fight, move, check Instinct y Moral as normal, y act independently in combate.
 If the creature is mistreated or used as mere cannon fodder, it can flee or turn on its former master.
 
-A companion animal must be given a name by the Beastmaster.
+A companion animal must be given a name by the Entrenador de Bestias.
 Without a name to focus the PC's artes, the creature cannot be controlled.
 
 #### The Chosen Friend
 
 Some Beastmasters form a lifelong bond with a single dear companion.
 If a PC chooses this option, they can only ever Bind one companion, but it gains the benefit of the Shared Vitality y Mind Call artes automatically.
-So long as the Beastmaster lives, this chosen friend cannot truly die; if reduced to zero hit points, it disappears, but will manifest again at the Beastmaster's side the following dawn with its full hit points.
+So long as the Entrenador de Bestias lives, this chosen friend cannot truly die; if reduced to zero hit points, it disappears, but will manifest again at the Entrenador de Bestias's side the following dawn with its full hit points.
 Of course, the master is expected to treat this companion as the beloved friend it is, y not as mere battle-fodder.
 
-#### Beastmaster Artes
+#### Entrenador de Bestias Artes
 
-Beastmaster Effort is calculated with Supervivencia, y is equal to the PC's Supervivencia habilidad level plus the higher of their Sabiduría or Carisma modifiers, to a minimum of one point.
+Entrenador de Bestias Effort is calculated with Supervivencia, y is equal to the PC's Supervivencia habilidad level plus the higher of their Sabiduría or Carisma modifiers, to a minimum of one point.
 All Beastmasters start play with the Bind Companion art y one more of their choosing.
 They learn additional artes as they gain experience.
 Unlike some Mago traditions, Beastmasters can use their artes normally while armored.
@@ -663,10 +666,10 @@ If looking for a particular type of companion, it must be found in the area y ma
 If you encounter a suitable animal on an adventure, you may bind it as a Acción Principal, with the creature allowed a Mental tirada de salvación to resist y become impervious to your poderes.
 You may release a companion as a Acción Principal if you no longer wish its service or want to bind a different beast.
 
-#### Other Beastmaster Artes
+#### Other Entrenador de Bestias Artes
 
 Beast Ward: Commit Effort as an Rápida action.
-So long as the Effort remains Committed, the Beastmaster will not be attacked by unintelligent beasts unless the beast is commanded to do so by its master, the beast is starving, or the Beastmaster or their allies performs some hostile act against it.
+So long as the Effort remains Committed, the Entrenador de Bestias will not be attacked by unintelligent beasts unless the beast is commanded to do so by its master, the beast is starving, or the Entrenador de Bestias or their allies performs some hostile act against it.
 Once the ward ends or is broken, it cannot be re-established in the same escena.
 Magical beasts y those trained specifically as guardians of an area get a Mental save to resist this power.
 
@@ -700,9 +703,9 @@ Savage Senses: Commit Effort for the escena as an Rápida action.
 For the remainder of the escena you are capable of seeing clearly even in pitch blackness, can scent out trails y belongings as perfectly as a wolf could, y gain a +2 bonus on all Descubrir pruebas de habilidad involving sight, sound, or smell.
 
 Shared Vitality: The animal companions you bind have hit dice no lower than your level, even if they normally have far fewer.
-Thus, a 2 hit die beast bound by a 7th level Beastmaster would have 7 hit dice while it remained bound.
+Thus, a 2 hit die beast bound by a 7th level Entrenador de Bestias would have 7 hit dice while it remained bound.
 Its hit bonus can't be less than half its hit dice, rounded up.
-A Beastmaster can stabilize a Herido Mortalmente companion by Committing Effort for the escena as an Instantánea action.
+A Entrenador de Bestias can stabilize a Herido Mortalmente companion by Committing Effort for the escena as an Instantánea action.
 
 Swift Curación: Commit Effort for the día as a Acción Principal to heal 1d6 damage per personaje level to a wounded companion.
 This healing can be extended only once per escena or fifteen minutes.
@@ -711,84 +714,84 @@ Tongue of the Animales: Commit Effort as an Rápida action.
 While the Effort remains committed, you can speak with any animal that has fur, feathers, scales, or skin.
 This art allows them to temporarily speak as if they had human intellect, though their interests, knowledge, y desires do not change.
 
-#### Parciales Experto / Parciales Beastmaster
+#### Parciales Experto / Parciales Entrenador de Bestias
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +0           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +1           | + 1 Any             |
-| 3     | 3d6      | +1           |                     |
-| 4     | 4d6      | +2           |                     |
-| 5     | 5d6      | +2           | +1 Any              |
-| 6     | 6d6      | +3           |                     |
-| 7     | 7d6      | +3           | +1 Any              |
-| 8     | 8d6      | +4           |                     |
-| 9     | 9d6      | +4           |                     |
-| 10    | 10d6     | +5           | +1 Any              |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +0             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +1             | + 1 Cualquiera             |
+| 3     | 3d6           | +1             |                            |
+| 4     | 4d6           | +2             |                            |
+| 5     | 5d6           | +2             | +1 Cualquiera              |
+| 6     | 6d6           | +3             |                            |
+| 7     | 7d6           | +3             | +1 Cualquiera              |
+| 8     | 8d6           | +4             |                            |
+| 9     | 9d6           | +4             |                            |
+| 10    | 10d6          | +5             | +1 Cualquiera              |
 
-#### Parciales Mago / Parciales Beastmaster
+#### Parciales Mago / Parciales Entrenador de Bestias
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6-1    | +0           | + 1 Any    |
-| 2     | 2d6-2    | +0           | + 1 Any    |
-| 3     | 3d6-3    | +0           |            |
-| 4     | 4d6-4    | +0           |            |
-| 5     | 5d6-5    | +1           | +1 Any     |
-| 6     | 6d6-6    | +1           |            |
-| 7     | 7d6-7    | +1           | +1 Any     |
-| 8     | 8d6-8    | +1           |            |
-| 9     | 9d6-9    | +1           |            |
-| 10    | 10d6-10  | +2           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6-1         | +0             | + 1 Cualquiera    |
+| 2     | 2d6-2         | +0             | + 1 Cualquiera    |
+| 3     | 3d6-3         | +0             |                   |
+| 4     | 4d6-4         | +0             |                   |
+| 5     | 5d6-5         | +1             | +1 Cualquiera     |
+| 6     | 6d6-6         | +1             |                   |
+| 7     | 7d6-7         | +1             | +1 Cualquiera     |
+| 8     | 8d6-8         | +1             |                   |
+| 9     | 9d6-9         | +1             |                   |
+| 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
-#### Parciales Guerrero / Parciales Beastmaster
+#### Parciales Guerrero / Parciales Entrenador de Bestias
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +2           |                      |
-| 4     | 4d6+8    | +3           |                      |
-| 5     | 5d6+10   | +4           | +1 Any               |
-| 6     | 6d6+12   | +5           |                      |
-| 7     | 7d6+14   | +5           | +1 Any               |
-| 8     | 8d6+16   | +6           |                      |
-| 9     | 9d6+18   | +6           |                      |
-| 10    | 10d6+20  | +7           | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +2             |                             |
+| 4     | 4d6+8         | +3             |                             |
+| 5     | 5d6+10        | +4             | +1 Cualquiera               |
+| 6     | 6d6+12        | +5             |                             |
+| 7     | 7d6+14        | +5             | +1 Cualquiera               |
+| 8     | 8d6+16        | +6             |                             |
+| 9     | 9d6+18        | +6             |                             |
+| 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
-#### Beastmaster Art Progression
+#### Entrenador de Bestias Art Progression
 
-| Level | Artes Gained at This Level |
-| ----- | -------------------------- |
-| 1     | Bind Companion y Any One   |
-| 2     | Any One                    |
-| 3     |                            |
-| 4     | Any One                    |
-| 5     |                            |
-| 6     | Any One                    |
-| 7     |                            |
-| 8     | Any One                    |
-| 9     |                            |
-| 10    | Any One                    |
+| Nivel | Artes Gained at This Nivel      |
+| ----- | ------------------------------- |
+| 1     | Bind Companion y Cualquiera One |
+| 2     | Cualquiera One                  |
+| 3     |                                 |
+| 4     | Cualquiera One                  |
+| 5     |                                 |
+| 6     | Cualquiera One                  |
+| 7     |                                 |
+| 8     | Cualquiera One                  |
+| 9     |                                 |
+| 10    | Cualquiera One                  |
 
-### The Blood Priest [PENDIENTE]
+### The Sacerdote de Sangre [PENDIENTE]
 
 As the devotee of a sanguinary god, a blood priest has magical poderes for strengthening y supporting their allies.
 
-#### Blood Priest Benefits
+#### Sacerdote de Sangre Benefits
 
-The Blood Priest exists only as a partial Mago class, to be taken by an Aventurero alongside another partial class.
-A Parciales Guerrero/Blood Priest might be a crusader for their god, wielding steel y terror against the evils of this world.
-A Parciales Experto/Blood Priest might be an inquisitor, investigating dubious figures y sifting out the truth of mysterious events.
+The Sacerdote de Sangre exists only as a partial Mago class, to be taken by an Aventurero alongside another partial class.
+A Parciales Guerrero/Sacerdote de Sangre might be a crusader for their god, wielding steel y terror against the evils of this world.
+A Parciales Experto/Sacerdote de Sangre might be an inquisitor, investigating dubious figures y sifting out the truth of mysterious events.
 
 All Blood Priests gain Rezar as a bonus habilidad, acquiring it at level-0, or level-1 if they already have it at level-0.
-Even a "Blood Priest" who has only learned their talentos through study of their scriptures must master a wide variety of ecclesiastical rites y rituals in order to activate their poderes.
+Even a "Sacerdote de Sangre" who has only learned their talentos through study of their scriptures must master a wide variety of ecclesiastical rites y rituals in order to activate their poderes.
 
-#### Blood Priest Artes
+#### Sacerdote de Sangre Artes
 
-Blood Priest Effort is calculated with Rezar, with their total maximum Effort being equal to their Rezar habilidad plus the higher of their Sabiduría or Carisma modifiers, to a minimum of one point.
+Sacerdote de Sangre Effort is calculated with Rezar, with their total maximum Effort being equal to their Rezar habilidad plus the higher of their Sabiduría or Carisma modifiers, to a minimum of one point.
 
-At first level, the Blood Priest may choose two of the following miracles to master, y gain more as they advance in levels.
+At first level, the Sacerdote de Sangre may choose two of the following miracles to master, y gain more as they advance in levels.
 Once chosen, a miracle pick is permanent y cannot be changed later.
 Miracles are not hindered by the wearing of armor y require no gestures or free hand to employ, though usually a prayer must be vocalized as part of the action.
 
@@ -846,78 +849,78 @@ This art can be used only once on any given prueba de habilidad.
 Wrath of the Most High: Commit Effort for the escena as a Acción Principal while you rebuke a visible target.
 The first time the target takes damage before the end of the next ronda, it suffers automatic additional damage equal to 1d8 plus your level.
 
-#### Parciales Experto / Parciales Blood Priest
+#### Parciales Experto / Parciales Sacerdote de Sangre
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +0           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +1           | + 1 Any             |
-| 3     | 3d6      | +1           |                     |
-| 4     | 4d6      | +2           |                     |
-| 5     | 5d6      | +2           | +1 Any              |
-| 6     | 6d6      | +3           |                     |
-| 7     | 7d6      | +3           | +1 Any              |
-| 8     | 8d6      | +4           |                     |
-| 9     | 9d6      | +4           |                     |
-| 10    | 10d6     | +5           | +1 Any              |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +0             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +1             | + 1 Cualquiera             |
+| 3     | 3d6           | +1             |                            |
+| 4     | 4d6           | +2             |                            |
+| 5     | 5d6           | +2             | +1 Cualquiera              |
+| 6     | 6d6           | +3             |                            |
+| 7     | 7d6           | +3             | +1 Cualquiera              |
+| 8     | 8d6           | +4             |                            |
+| 9     | 9d6           | +4             |                            |
+| 10    | 10d6          | +5             | +1 Cualquiera              |
 
-#### Parciales Mago / Parciales Blood Priest
+#### Parciales Mago / Parciales Sacerdote de Sangre
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6-1    | +0           | + 1 Any    |
-| 2     | 2d6-2    | +0           | + 1 Any    |
-| 3     | 3d6-3    | +0           |            |
-| 4     | 4d6-4    | +0           |            |
-| 5     | 5d6-5    | +1           | +1 Any     |
-| 6     | 6d6-6    | +1           |            |
-| 7     | 7d6-7    | +1           | +1 Any     |
-| 8     | 8d6-8    | +1           |            |
-| 9     | 9d6-9    | +1           |            |
-| 10    | 10d6-10  | +2           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6-1         | +0             | + 1 Cualquiera    |
+| 2     | 2d6-2         | +0             | + 1 Cualquiera    |
+| 3     | 3d6-3         | +0             |                   |
+| 4     | 4d6-4         | +0             |                   |
+| 5     | 5d6-5         | +1             | +1 Cualquiera     |
+| 6     | 6d6-6         | +1             |                   |
+| 7     | 7d6-7         | +1             | +1 Cualquiera     |
+| 8     | 8d6-8         | +1             |                   |
+| 9     | 9d6-9         | +1             |                   |
+| 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
-#### Parciales Guerrero / Parciales Blood Priest
+#### Parciales Guerrero / Parciales Sacerdote de Sangre
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +2           |                      |
-| 4     | 4d6+8    | +3           |                      |
-| 5     | 5d6+10   | +4           | +1 Any               |
-| 6     | 6d6+12   | +5           |                      |
-| 7     | 7d6+14   | +5           | +1 Any               |
-| 8     | 8d6+16   | +6           |                      |
-| 9     | 9d6+18   | +6           |                      |
-| 10    | 10d6+20  | +7           | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +2             |                             |
+| 4     | 4d6+8         | +3             |                             |
+| 5     | 5d6+10        | +4             | +1 Cualquiera               |
+| 6     | 6d6+12        | +5             |                             |
+| 7     | 7d6+14        | +5             | +1 Cualquiera               |
+| 8     | 8d6+16        | +6             |                             |
+| 9     | 9d6+18        | +6             |                             |
+| 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
-#### Blood Priest Art Progression
+#### Sacerdote de Sangre Art Progression
 
-| Level | Artes Gained at This Level |
+| Nivel | Artes Gained at This Nivel |
 | ----- | -------------------------- |
-| 1     | Any Two                    |
-| 2     | Any One                    |
+| 1     | Cualquiera Two             |
+| 2     | Cualquiera One             |
 | 3     |                            |
-| 4     | Any One                    |
+| 4     | Cualquiera One             |
 | 5     |                            |
-| 6     | Any One                    |
+| 6     | Cualquiera One             |
 | 7     |                            |
-| 8     | Any One                    |
+| 8     | Cualquiera One             |
 | 9     |                            |
-| 10    | Any One                    |
+| 10    | Cualquiera One             |
 
-### The Duelist [PENDIENTE]
+### The Duelista [PENDIENTE]
 
 Some warriors indulge in unique training methods that draw on arcane forces to enhance their speed y agility.
 
-#### Duelist Benefits
+#### Duelista Benefits
 
-The Duelist is a partial Mago class, meant to be taken by an Aventurero in conjunction with another partial class.
-Parciales Guerrero/Duelist is the most common pairing, for a skilled light-armor combatant with high mobility y a number of useful combate techniques.
-Parciales Experto/Duelist might represent an assassin who relies on stealth as much as steel, while a rare few Mago/Duelist combinations speak of adventuring wizards who perhaps have more talent for the sword than for the spell.
+The Duelista is a partial Mago class, meant to be taken by an Aventurero in conjunction with another partial class.
+Parciales Guerrero/Duelista is the most common pairing, for a skilled light-armor combatant with high mobility y a number of useful combate techniques.
+Parciales Experto/Duelista might represent an assassin who relies on stealth as much as steel, while a rare few Mago/Duelista combinations speak of adventuring wizards who perhaps have more talent for the sword than for the spell.
 
 All Duelists gain Cortar as a bonus habilidad.
-No Duelist worth the name is entirely incapable of effective use of melee weapons, though the style lends itself heavily to specialization.
+No Duelista worth the name is entirely incapable of effective use of melee weapons, though the style lends itself heavily to specialization.
 
 The Flaw of Fragility While the canons of the duelist make for an excellent one-on-one combatant, their practitioners spend much less time at raw physical conditioning than their more traditional warrior peers.
 The techniques they use are swift y lethal, but they aren't as generally applicable to enduring harm as are standard training methods.
@@ -925,22 +928,22 @@ The techniques they use are swift y lethal, but they aren't as generally applica
 As such, Parciales Warriors/Parciales Duelists use 1d6 for their hit dice, rather than the Parciales Guerrero's usual 1d6+2.
 Other partial class mixes are unaffected by this flaw.
 
-#### Duelist Artes
+#### Duelista Artes
 
-Duelist Effort is based on Cortar, y is equal to the PC's Cortar habilidad plus the highest of their Destreza or Inteligencia modifiers, to a minimum of one point.
+Duelista Effort is based on Cortar, y is equal to the PC's Cortar habilidad plus the highest of their Destreza or Inteligencia modifiers, to a minimum of one point.
 All Duelists begin with the Favored Arma art y one more of their choice.
 Additional artes are learned as the PC advances in experience.
 
-The artes of the Duelist require agility y free motion.
-The Duelist cannot benefit from any art of this class while wearing medium or heavy armor or carrying a large shield.
+The artes of the Duelista require agility y free motion.
+The Duelista cannot benefit from any art of this class while wearing medium or heavy armor or carrying a large shield.
 Dual-wielding is practiced by some Duelists, but most prefer the defensive advantages of a small offhand shield.
 
 Favored Arma: Choose one specific type of non-unarmed melee weapon.
-You begin play with such a weapon, y when using this type you may use the Favored Arma attack bonus column on the Duelist table to determine your base hit bonus, unless it's already better for some other reason.
+You begin play with such a weapon, y when using this type you may use the Favored Arma attack bonus column on the Duelista table to determine your base hit bonus, unless it's already better for some other reason.
 If your second partial class is Parciales Guerrero, your class' base hit bonus with the weapon is instead equal to your level.
-You cannot apply this or other Duelist artes to thrown weapons.
+You cannot apply this or other Duelista artes to thrown weapons.
 
-#### Other Duelist Artes
+#### Other Duelista Artes
 
 Blood for Blood: Commit Effort for the escena as an Instantánea action when an enemy hits you with a physical attack.
 If you attack that enemy with your favored weapon before the end of the next ronda, the first blow hits automatically y can do no less damage than was done to you, up to the weapon's maximum.
@@ -980,7 +983,7 @@ Piercing Strike: Commit Effort for the escena as an Rápida action y choose a vi
 For the rest of the escena, their CA is treated as 10 for purposes of resisting the Shock of your favored weapon.
 
 Spiritual Arma: You are able to translate examples of your favored weapon into a spiritual template that you may manifest as you wish.
-Any favored weapon can be turned into such a template, including a magical weapon, but the process destroys the object's physical form.
+Cualquiera favored weapon can be turned into such a template, including a magical weapon, but the process destroys the object's physical form.
 To manifest a template, Commit Effort as an Instantánea action; a ghostly copy of the weapon appears Preparado in hand for you until you release the Effort or stop touching the weapon.
 Dual-wielders can summon the same weapon into both hands with one use of this art.
 
@@ -995,65 +998,65 @@ At eighth level, this ability applies to foes with two hit dice.
 Whirling Evasion: Your base Clase de Armadura becomes equal to 13 plus half your level, rounded up.
 This CA can be modified by small shields y your Destreza modifier, but not by armor or large shields.
 
-#### Parciales Experto / Parciales Duelist
+#### Parciales Experto / Parciales Duelista
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +0           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +1           | + 1 Any             |
-| 3     | 3d6      | +1           |                     |
-| 4     | 4d6      | +2           |                     |
-| 5     | 5d6      | +2           | +1 Any              |
-| 6     | 6d6      | +3           |                     |
-| 7     | 7d6      | +3           | +1 Any              |
-| 8     | 8d6      | +4           |                     |
-| 9     | 9d6      | +4           |                     |
-| 10    | 10d6     | +5           | +1 Any              |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +0             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +1             | + 1 Cualquiera             |
+| 3     | 3d6           | +1             |                            |
+| 4     | 4d6           | +2             |                            |
+| 5     | 5d6           | +2             | +1 Cualquiera              |
+| 6     | 6d6           | +3             |                            |
+| 7     | 7d6           | +3             | +1 Cualquiera              |
+| 8     | 8d6           | +4             |                            |
+| 9     | 9d6           | +4             |                            |
+| 10    | 10d6          | +5             | +1 Cualquiera              |
 
-#### Parciales Mago / Parciales Duelist
+#### Parciales Mago / Parciales Duelista
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6-1    | +0           | + 1 Any    |
-| 2     | 2d6-2    | +0           | + 1 Any    |
-| 3     | 3d6-3    | +0           |            |
-| 4     | 4d6-4    | +0           |            |
-| 5     | 5d6-5    | +1           | +1 Any     |
-| 6     | 6d6-6    | +1           |            |
-| 7     | 7d6-7    | +1           | +1 Any     |
-| 8     | 8d6-8    | +1           |            |
-| 9     | 9d6-9    | +1           |            |
-| 10    | 10d6-10  | +2           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6-1         | +0             | + 1 Cualquiera    |
+| 2     | 2d6-2         | +0             | + 1 Cualquiera    |
+| 3     | 3d6-3         | +0             |                   |
+| 4     | 4d6-4         | +0             |                   |
+| 5     | 5d6-5         | +1             | +1 Cualquiera     |
+| 6     | 6d6-6         | +1             |                   |
+| 7     | 7d6-7         | +1             | +1 Cualquiera     |
+| 8     | 8d6-8         | +1             |                   |
+| 9     | 9d6-9         | +1             |                   |
+| 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
-#### Parciales Guerrero / Parciales Duelist
+#### Parciales Guerrero / Parciales Duelista
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +2           |                      |
-| 4     | 4d6+8    | +3           |                      |
-| 5     | 5d6+10   | +4           | +1 Any               |
-| 6     | 6d6+12   | +5           |                      |
-| 7     | 7d6+14   | +5           | +1 Any               |
-| 8     | 8d6+16   | +6           |                      |
-| 9     | 9d6+18   | +6           |                      |
-| 10    | 10d6+20  | +7           | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +2             |                             |
+| 4     | 4d6+8         | +3             |                             |
+| 5     | 5d6+10        | +4             | +1 Cualquiera               |
+| 6     | 6d6+12        | +5             |                             |
+| 7     | 7d6+14        | +5             | +1 Cualquiera               |
+| 8     | 8d6+16        | +6             |                             |
+| 9     | 9d6+18        | +6             |                             |
+| 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
-#### Duelist Art Progression
+#### Duelista Art Progression
 
-| Level | Artes Gained at This Level |
-| ----- | -------------------------- |
-| 1     | Favored Arma y Any One     |
-| 2     | Any One                    |
-| 3     |                            |
-| 4     | Any One                    |
-| 5     |                            |
-| 6     | Any One                    |
-| 7     |                            |
-| 8     | Any One                    |
-| 9     |                            |
-| 10    | Any One                    |
+| Nivel | Artes Gained at This Nivel    |
+| ----- | ----------------------------- |
+| 1     | Favored Arma y Cualquiera One |
+| 2     | Cualquiera One                |
+| 3     |                               |
+| 4     | Cualquiera One                |
+| 5     |                               |
+| 6     | Cualquiera One                |
+| 7     |                               |
+| 8     | Cualquiera One                |
+| 9     |                               |
+| 10    | Cualquiera One                |
 
 ### The Elementalista [PENDIENTE]
 
@@ -1117,7 +1120,7 @@ Flying creatures are forced to land by this art y swimming creatures will inevit
 
 Rune of Destruction: Commit Effort for the día as a Acción Principal y target an adjacent solid surface.
 A glowing rune the size of a handprint forms on the surface y persists for one hour per caster level.
-Any creature who gets within two feet of the rune will trigger it, causing it to explode in a five-foot radius with an elemental force of your choice y suffering 2d6 damage plus your caster level.
+Cualquiera creature who gets within two feet of the rune will trigger it, causing it to explode in a five-foot radius with an elemental force of your choice y suffering 2d6 damage plus your caster level.
 
 Creatures already within five feet of the rune when it is laid will not trigger it until they re-enter the area, nor will the caster trigger their own runes.
 Runes cannot overlap their areas of effect.
@@ -1137,179 +1140,178 @@ This defense lasts only long enough to nullify the single instance of damage.
 
 #### No Parciales Elementalista
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6-1    | +0           | + 1 Any    |
-| 2     | 2d6-2    | +0           | + 1 Any    |
-| 3     | 3d6-3    | +0           |            |
-| 4     | 4d6-4    | +0           |            |
-| 5     | 5d6-5    | +1           | +1 Any     |
-| 6     | 6d6-6    | +1           |            |
-| 7     | 7d6-7    | +1           | +1 Any     |
-| 8     | 8d6-8    | +1           |            |
-| 9     | 9d6-9    | +1           |            |
-| 10    | 10d6-10  | +2           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6-1         | +0             | + 1 Cualquiera    |
+| 2     | 2d6-2         | +0             | + 1 Cualquiera    |
+| 3     | 3d6-3         | +0             |                   |
+| 4     | 4d6-4         | +0             |                   |
+| 5     | 5d6-5         | +1             | +1 Cualquiera     |
+| 6     | 6d6-6         | +1             |                   |
+| 7     | 7d6-7         | +1             | +1 Cualquiera     |
+| 8     | 8d6-8         | +1             |                   |
+| 9     | 9d6-9         | +1             |                   |
+| 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
 #### No Parciales Elementalista Artes y Conjuros
 
-| Level | Max Spell Level | Conjuros Cast | Prepared Conjuros | Artes Gained at This Level                        |
-| ----- | --------------- | ------------- | ----------------- | ------------------------------------------------- |
-| 1     | 1               | 1             | 3                 | Elemental Resilience, Elemental Sparks, y Any One |
-| 2     | 1               | 1             | 3                 | Any One                                           |
-| 3     | 2               | 2             | 4                 |                                                   |
-| 4     | 2               | 2             | 5                 | Any One                                           |
-| 5     | 3               | 3             | 6                 |                                                   |
-| 6     | 3               | 3             | 7                 | Any One                                           |
-| 7     | 4               | 4             | 8                 |                                                   |
-| 8     | 4               | 4             | 9                 | Any One                                           |
-| 9     | 5               | 5             | 10                |                                                   |
-| 10    | 5               | 6             | 12                | Any One                                           |
+| Nivel | Max Spell Nivel | Conjuros Cast | Prepared Conjuros | Artes Gained at This Nivel                               |
+| ----- | --------------- | ------------- | ----------------- | -------------------------------------------------------- |
+| 1     | 1               | 1             | 3                 | Elemental Resilience, Elemental Sparks, y Cualquiera One |
+| 2     | 1               | 1             | 3                 | Cualquiera One                                           |
+| 3     | 2               | 2             | 4                 |                                                          |
+| 4     | 2               | 2             | 5                 | Cualquiera One                                           |
+| 5     | 3               | 3             | 6                 |                                                          |
+| 6     | 3               | 3             | 7                 | Cualquiera One                                           |
+| 7     | 4               | 4             | 8                 |                                                          |
+| 8     | 4               | 4             | 9                 | Cualquiera One                                           |
+| 9     | 5               | 5             | 10                |                                                          |
+| 10    | 5               | 6             | 12                | Cualquiera One                                           |
 
 #### Parciales Experto / Parciales Elementalista
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +0           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +1           | + 1 Any             |
-| 3     | 3d6      | +1           |                     |
-| 4     | 4d6      | +2           |                     |
-| 5     | 5d6      | +2           | +1 Any              |
-| 6     | 6d6      | +3           |                     |
-| 7     | 7d6      | +3           | +1 Any              |
-| 8     | 8d6      | +4           |                     |
-| 9     | 9d6      | +4           |                     |
-| 10    | 10d6     | +5           | +1 Any              |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +0             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +1             | + 1 Cualquiera             |
+| 3     | 3d6           | +1             |                            |
+| 4     | 4d6           | +2             |                            |
+| 5     | 5d6           | +2             | +1 Cualquiera              |
+| 6     | 6d6           | +3             |                            |
+| 7     | 7d6           | +3             | +1 Cualquiera              |
+| 8     | 8d6           | +4             |                            |
+| 9     | 9d6           | +4             |                            |
+| 10    | 10d6          | +5             | +1 Cualquiera              |
 
 #### Parciales Other Mago / Parciales Elementalista
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6-1    | +0           | + 1 Any    |
-| 2     | 2d6-2    | +0           | + 1 Any    |
-| 3     | 3d6-3    | +0           |            |
-| 4     | 4d6-4    | +0           |            |
-| 5     | 5d6-5    | +1           | +1 Any     |
-| 6     | 6d6-6    | +1           |            |
-| 7     | 7d6-7    | +1           | +1 Any     |
-| 8     | 8d6-8    | +1           |            |
-| 9     | 9d6-9    | +1           |            |
-| 10    | 10d6-10  | +2           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6-1         | +0             | + 1 Cualquiera    |
+| 2     | 2d6-2         | +0             | + 1 Cualquiera    |
+| 3     | 3d6-3         | +0             |                   |
+| 4     | 4d6-4         | +0             |                   |
+| 5     | 5d6-5         | +1             | +1 Cualquiera     |
+| 6     | 6d6-6         | +1             |                   |
+| 7     | 7d6-7         | +1             | +1 Cualquiera     |
+| 8     | 8d6-8         | +1             |                   |
+| 9     | 9d6-9         | +1             |                   |
+| 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
 #### Parciales Guerrero / Parciales Elementalista
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +2           |                      |
-| 4     | 4d6+8    | +3           |                      |
-| 5     | 5d6+10   | +4           | +1 Any               |
-| 6     | 6d6+12   | +5           |                      |
-| 7     | 7d6+14   | +5           | +1 Any               |
-| 8     | 8d6+16   | +6           |                      |
-| 9     | 9d6+18   | +6           |                      |
-| 10    | 10d6+20  | +7           | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +2             |                             |
+| 4     | 4d6+8         | +3             |                             |
+| 5     | 5d6+10        | +4             | +1 Cualquiera               |
+| 6     | 6d6+12        | +5             |                             |
+| 7     | 7d6+14        | +5             | +1 Cualquiera               |
+| 8     | 8d6+16        | +6             |                             |
+| 9     | 9d6+18        | +6             |                             |
+| 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
 #### Parciales Elementalista Artes y Conjuros
 
-| Level | Max Spell Level | Conjuros Cast | Prepared Conjuros | Artes Gained at This Level                        |
-| ----- | --------------- | ------------- | ----------------- | ------------------------------------------------- |
-| 1     | 1               | 1             | 2                 | Elemental Resilience, Elemental Sparks, y Any One |
-| 2     | 1               | 1             | 3                 |                                                   |
-| 3     | 1               | 1             | 3                 | Any One                                           |
-| 4     | 1               | 2             | 4                 |                                                   |
-| 5     | 2               | 2             | 5                 |                                                   |
-| 6     | 2               | 3             | 6                 | Any One                                           |
-| 7     | 2               | 3             | 7                 |                                                   |
-| 8     | 2               | 3             | 7                 |                                                   |
-| 9     | 3               | 4             | 8                 | Any One                                           |
-| 10    | 3               | 4             | 9                 |                                                   |
+| Nivel | Max Spell Nivel | Conjuros Cast | Prepared Conjuros | Artes Gained at This Nivel                               |
+| ----- | --------------- | ------------- | ----------------- | -------------------------------------------------------- |
+| 1     | 1               | 1             | 2                 | Elemental Resilience, Elemental Sparks, y Cualquiera One |
+| 2     | 1               | 1             | 3                 |                                                          |
+| 3     | 1               | 1             | 3                 | Cualquiera One                                           |
+| 4     | 1               | 2             | 4                 |                                                          |
+| 5     | 2               | 2             | 5                 |                                                          |
+| 6     | 2               | 3             | 6                 | Cualquiera One                                           |
+| 7     | 2               | 3             | 7                 |                                                          |
+| 8     | 2               | 3             | 7                 |                                                          |
+| 9     | 3               | 4             | 8                 | Cualquiera One                                           |
+| 10    | 3               | 4             | 9                 |                                                          |
 
 ### The Experto
 
-Your hero is an expert at some useful habilidad.
-Thieves, diplomats, healers, scholars, explorers, artisans, y other such heroes should pick the Experto class if they wish to focus on developing their special habilidades y performing tremendous feats of mastery with them.
+El héroe es un experto en alguna habilidad útil.
+Ladrones, diplomáticos, curanderos, académicos, exploradores, artesanos y cualquier otro héroe elegirá ser un experto si quieren enfocarse en desarrollar sus habilidades hasta la maestría.
+Los expertos tienen la mayor variedad de habilidades fuera de combate y las aprenden más rápido.
 
-Expertos gain the widest variety of non-combate habilidades y are the quickest to learn more of them.
+Un experto tiene un instinto para usar sus habilidades exitosamente en el momento adecuado, incluso cuando no es su especialidad.
+Una vez por escena, el experto puede volver a lanzar los dados en una tirada fallida no relacionada con el combate, obteniendo una segunda oportunidad.
+Su enfoque en el desarrollo personal y su refinamiento de las habilidades se transfiere incluso a los dominios que no han entrenado.
 
-An Experto has an uncanny knack for wielding their habilidades successfully at a crucial moment, whether or not it's a habilidad they've taken for their specialty.
-Once per escena, the Experto can reroll a failed non-combate prueba de habilidad, gaining a second chance to yank victory from the jaws of otherwise certain failure.
-Their natural focus on personal development y determined refinement of their habilidades bleeds through even into those talents they don't make their special domain.
+Los expertos también son combatientes capaces, pudiendo mantenerse vivos en medio de una refriega.
+Existen expertos especializados en profesiones relacionadas con metas marciales, como los asesinos que dependen de su excelente sigilo y engaño para llegar a sus víctimas.
 
-Expertos are also capable combatants, fully able to hold their own in the midst of a murderous fray.
-It's not unknown for some Expertos to specialize in professions related to martial pursuits, such as an assassin who relies heavily on their superb poderes of stealth y deception to reach their unwary foes.
+#### Habilidad de Clase: Maestría Experta
 
-#### Class Ability: Masterful Expertise
+Una vez por escena, un experto no parcial puede volver a tirar una prueba de habilidad (acción instantánea).
+Esto permite al experto hacer una tirada y usar esta habilidad si ha fallado o el total no es suficiente.
+Se puede usar la mejor de las dos tiradas.
 
-Once per escena, a No Parciales Experto may reroll any non-combate prueba de habilidad as an Instantánea action.
-This allows the Experto to make a roll y then immediately use this ability if the resulting total isn't good enough to succeed.
-In cases where it matters, the better of the two rolls may be used.
+Ten en cuenta que el típico turno de exploración de mazmorra cuenta como una escena, con lo que los expertos pueden usar esta habilidad cada turno.
 
-Note that the typical ten-minute dungeon exploration turn generally counts as a escena, allowing the No Parciales Experto to use this ability every turn if they so wish.
+Los expertos parciales no reciben esta habilidad.
 
-Parciales Expertos do not receive this ability.
+#### Habilidad de Clase: Aprendiz Rápido
 
-#### Class Ability: Aprendiz Rápido
+Cuando avanzas de nivel, ganas un punto de habilidad extra que solo puedes usar para habilidad de no combate o para mejorar atributos.
+Puedes guardar este punto para un futuro.
 
-When you advance a personaje level, you gain an extra habilidad point which may only be spent on gaining or improving non-combate habilidades or raising attributes.
-You may save this point to spend later if you wish.
+Los expertos parciales no reciben esta habilidad.
 
-Parciales Expertos do receive this ability.
+#### Experto no Parcial
 
-#### No Parciales Experto
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +0             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +1             | + 1 Cualquiera             |
+| 3     | 3d6           | +1             |                            |
+| 4     | 4d6           | +2             |                            |
+| 5     | 5d6           | +2             | +1 Cualquiera              |
+| 6     | 6d6           | +3             |                            |
+| 7     | 7d6           | +3             | +1 Cualquiera              |
+| 8     | 8d6           | +4             |                            |
+| 9     | 9d6           | +4             |                            |
+| 10    | 10d6          | +5             | +1 Cualquiera              |
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +0           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +1           | + 1 Any             |
-| 3     | 3d6      | +1           |                     |
-| 4     | 4d6      | +2           |                     |
-| 5     | 5d6      | +2           | +1 Any              |
-| 6     | 6d6      | +3           |                     |
-| 7     | 7d6      | +3           | +1 Any              |
-| 8     | 8d6      | +4           |                     |
-| 9     | 9d6      | +4           |                     |
-| 10    | 10d6     | +5           | +1 Any              |
+#### Mago Parcial / Experto Parcial
 
-#### Parciales Mago / Parciales Experto
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +0             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +1             | + 1 Cualquiera             |
+| 3     | 3d6           | +1             |                            |
+| 4     | 4d6           | +2             |                            |
+| 5     | 5d6           | +2             | +1 Cualquiera              |
+| 6     | 6d6           | +3             |                            |
+| 7     | 7d6           | +3             | +1 Cualquiera              |
+| 8     | 8d6           | +4             |                            |
+| 9     | 9d6           | +4             |                            |
+| 10    | 10d6          | +5             | +1 Cualquiera              |
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +0           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +1           | + 1 Any             |
-| 3     | 3d6      | +1           |                     |
-| 4     | 4d6      | +2           |                     |
-| 5     | 5d6      | +2           | +1 Any              |
-| 6     | 6d6      | +3           |                     |
-| 7     | 7d6      | +3           | +1 Any              |
-| 8     | 8d6      | +4           |                     |
-| 9     | 9d6      | +4           |                     |
-| 10    | 10d6     | +5           | +1 Any              |
+#### Guerrero Parcial / Experto Parcial
 
-#### Parciales Guerrero / Parciales Experto
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos                     |
+| ----- | ------------- | -------------- | ------------------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + Experto + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera                        |
+| 3     | 3d6+6         | +2             |                                       |
+| 4     | 4d6+8         | +3             |                                       |
+| 5     | 5d6+10        | +4             | +1 Cualquiera                         |
+| 6     | 6d6+12        | +5             |                                       |
+| 7     | 7d6+14        | +5             | +1 Cualquiera                         |
+| 8     | 8d6+16        | +6             |                                       |
+| 9     | 9d6+18        | +6             |                                       |
+| 10    | 10d6+20       | +7             | +1 Cualquiera                         |
 
-| Level | Hit Dice | Attack Bonus | Foco Picks                     |
-| ----- | -------- | ------------ | ------------------------------ |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + Experto + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any                        |
-| 3     | 3d6+6    | +2           |                                |
-| 4     | 4d6+8    | +3           |                                |
-| 5     | 5d6+10   | +4           | +1 Any                         |
-| 6     | 6d6+12   | +5           |                                |
-| 7     | 7d6+14   | +5           | +1 Any                         |
-| 8     | 8d6+16   | +6           |                                |
-| 9     | 9d6+18   | +6           |                                |
-| 10    | 10d6+20  | +7           | +1 Any                         |
+### The Curandero [PENDIENTE]
 
-### The Healer [PENDIENTE]
-
-The Healer is a partial Mago class that does not use spells.
+The Curandero is a partial Mago class that does not use spells.
 Instead, they gain specific artes that allow them to mend wounds, cure illnesses, y otherwise sustain their allies.
 
-#### Healer Benefits
+#### Curandero Benefits
 
-The Healer class exists only as a partial Mago class, to be taken by an Aventurero along with another partial class.
-Thus, a Parciales Guerrero/Parciales Healer might be a grizzled combate medic, a Parciales Experto/Parciales Healer might be an erudite physician gifted in both mundane y magical healing methods, y a Parciales Nigromante/Parciales Healer might be an adept of life y death.
+The Curandero class exists only as a partial Mago class, to be taken by an Aventurero along with another partial class.
+Thus, a Parciales Guerrero/Parciales Curandero might be a grizzled combate medic, a Parciales Experto/Parciales Curandero might be an erudite physician gifted in both mundane y magical healing methods, y a Parciales Nigromante/Parciales Curandero might be an adept of life y death.
 
 All Healers gain Curar as a bonus habilidad, acquiring it at level-0, or level-1 if they already have it at level-0.
 A basic grounding in mundane healing techniques is necessary in order to learn their more sophisticated magical artes.
@@ -1320,32 +1322,32 @@ Wielding these artes usually requires nothing more than touching the target y co
 
 These artes are usually quite subtle, y don't produce visible or audible indications of their use.
 
-At first level, a Healer gains the Curación Touch art y can pick one more of their choice.
+At first level, a Curandero gains the Curación Touch art y can pick one more of their choice.
 As they advance in levels afterwards, they can learn new artes.
 Once chosen, an art is permanent y cannot be exchanged.
 
-#### Healer Artes
+#### Curandero Artes
 
-Healer Effort is calculated with Curar rather than Magia, with each PC's maximum being equal to their Curar habilidad level plus the better of their Inteligencia or Carisma modifiers, to a minimum of one point.
+Curandero Effort is calculated with Curar rather than Magia, with each PC's maximum being equal to their Curar habilidad level plus the better of their Inteligencia or Carisma modifiers, to a minimum of one point.
 
 All Healers are trained in the Curación Touch art, but may develop other techniques with time.
 
 Curación Touch: Commit Effort for the escena as an Instantánea action; for the rest of the escena, you may heal 2d6 damage plus your Curar habilidad to a touched ally as a Acción Principal.
 This healing adds 1 Estrés Corporal to the target each time it is applied.
 
-#### Other Healer Artes
+#### Other Curandero Artes
 
-Empowered Healer: Your Curación Touch becomes more powerful, adding your level to any healing.
+Empowered Curandero: Your Curación Touch becomes more powerful, adding your level to any healing.
 
-Facile Healer: Your Curación Touch ability is improved;, y you no longer need to Commit Effort to activate it.
+Facile Curandero: Your Curación Touch ability is improved;, y you no longer need to Commit Effort to activate it.
 
-Far Healer: Your Curación Touch ability is improved, y may be used on a visible target within ten feet per personaje level.
+Far Curandero: Your Curación Touch ability is improved, y may be used on a visible target within ten feet per personaje level.
 
 Final Repose: Target a visible living creature y Commit Effort for the día as an Instantánea action.
 For the rest of the escena, they take a Física tirada de salvación penalty equal to your Curar habilidad.
 If they are reduced to zero hit points before the end of the escena, they die with no chance for stabilization or revival.
 
-Healer's Eye: Commit Effort as an Rápida action; while the Effort remains committed, you can use a Acción Principal to visually detect diseases y poisons, diagnose creatures flawlessly, perceive their physiology, y learn their current hit point totals.
+Curandero's Eye: Commit Effort as an Rápida action; while the Effort remains committed, you can use a Acción Principal to visually detect diseases y poisons, diagnose creatures flawlessly, perceive their physiology, y learn their current hit point totals.
 As a side effect, you can detect living creatures by sight regardless of available light or obscuring mists.
 
 Limb Restoration: Only expert healers can master this art, which cannot be learned earlier than 8th level.
@@ -1365,12 +1367,12 @@ Commit Effort for the día as a Acción Principal to revive a recently-slain liv
 This ability must be used on a target within one minute per caster level of their death, y will not work on a corpse that has been dismembered, incinerated, or otherwise disjected.
 The target's Estrés Corporal is automatically maximized y they'll be unconscious for twenty-four hours after their restoration before awakening with 1 hit point.
 
-Swift Healer: Your Curación Touch ability is improved, y may be used as an Rápida action once per día per personaje level, though not more than once per ronda on any given target.
+Swift Curandero: Your Curación Touch ability is improved, y may be used as an Rápida action once per día per personaje level, though not more than once per ronda on any given target.
 
-The Healer's Knife: Your Curación Touch ability is altered, y may be used to inflict damage to a living target instead of healing it.
+The Curandero's Knife: Your Curación Touch ability is altered, y may be used to inflict damage to a living target instead of healing it.
 The damage done is equivalent to the healing that would normally be done, albeit you receive 1 Estrés Corporal instead of the target.
 Using this power in melee requires a successful Golpear attack with a hit bonus equal to your Curar habilidad, with the damage added to any done by the blow, or simply touching an unwary target.
-Ranged use with Far Healer is impossible with this art.
+Ranged use with Far Curandero is impossible with this art.
 
 Tireless Vigor: Commit Effort; while it remains Committed your need to eat, drink, breathe, or sleep does not grow further.
 You may exert yourself tirelessly y regenerate 1 lost hit point per hour.
@@ -1380,67 +1382,67 @@ Commit Effort for the día as an Instantánea action to negate the damage from a
 Aside from this ability, you automatically stabilize if reduced to zero hit points y awaken ten minutes later with 1 hit point.
 This ability cannot undo damage you intentionally inflict on yourself via some power or magical exchange.
 
-#### Parciales Experto / Parciales Healer
+#### Parciales Experto / Parciales Curandero
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +0           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +1           | + 1 Any             |
-| 3     | 3d6      | +1           |                     |
-| 4     | 4d6      | +2           |                     |
-| 5     | 5d6      | +2           | +1 Any              |
-| 6     | 6d6      | +3           |                     |
-| 7     | 7d6      | +3           | +1 Any              |
-| 8     | 8d6      | +4           |                     |
-| 9     | 9d6      | +4           |                     |
-| 10    | 10d6     | +5           | +1 Any              |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +0             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +1             | + 1 Cualquiera             |
+| 3     | 3d6           | +1             |                            |
+| 4     | 4d6           | +2             |                            |
+| 5     | 5d6           | +2             | +1 Cualquiera              |
+| 6     | 6d6           | +3             |                            |
+| 7     | 7d6           | +3             | +1 Cualquiera              |
+| 8     | 8d6           | +4             |                            |
+| 9     | 9d6           | +4             |                            |
+| 10    | 10d6          | +5             | +1 Cualquiera              |
 
-#### Parciales Mago / Parciales Healer
+#### Parciales Mago / Parciales Curandero
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6-1    | +0           | + 1 Any    |
-| 2     | 2d6-2    | +0           | + 1 Any    |
-| 3     | 3d6-3    | +0           |            |
-| 4     | 4d6-4    | +0           |            |
-| 5     | 5d6-5    | +1           | +1 Any     |
-| 6     | 6d6-6    | +1           |            |
-| 7     | 7d6-7    | +1           | +1 Any     |
-| 8     | 8d6-8    | +1           |            |
-| 9     | 9d6-9    | +1           |            |
-| 10    | 10d6-10  | +2           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6-1         | +0             | + 1 Cualquiera    |
+| 2     | 2d6-2         | +0             | + 1 Cualquiera    |
+| 3     | 3d6-3         | +0             |                   |
+| 4     | 4d6-4         | +0             |                   |
+| 5     | 5d6-5         | +1             | +1 Cualquiera     |
+| 6     | 6d6-6         | +1             |                   |
+| 7     | 7d6-7         | +1             | +1 Cualquiera     |
+| 8     | 8d6-8         | +1             |                   |
+| 9     | 9d6-9         | +1             |                   |
+| 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
-#### Parciales Guerrero / Parciales Healer
+#### Parciales Guerrero / Parciales Curandero
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +2           |                      |
-| 4     | 4d6+8    | +3           |                      |
-| 5     | 5d6+10   | +4           | +1 Any               |
-| 6     | 6d6+12   | +5           |                      |
-| 7     | 7d6+14   | +5           | +1 Any               |
-| 8     | 8d6+16   | +6           |                      |
-| 9     | 9d6+18   | +6           |                      |
-| 10    | 10d6+20  | +7           | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +2             |                             |
+| 4     | 4d6+8         | +3             |                             |
+| 5     | 5d6+10        | +4             | +1 Cualquiera               |
+| 6     | 6d6+12        | +5             |                             |
+| 7     | 7d6+14        | +5             | +1 Cualquiera               |
+| 8     | 8d6+16        | +6             |                             |
+| 9     | 9d6+18        | +6             |                             |
+| 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
-#### Healer Art Progression
+#### Curandero Art Progression
 
-| Level | Artes Gained at This Level |
-| ----- | -------------------------- |
-| 1     | Curación Touch y Any One   |
-| 2     | Any One                    |
-| 3     |                            |
-| 4     | Any One                    |
-| 5     | Any One                    |
-| 6     | Any One                    |
-| 7     |                            |
-| 8     | Any One                    |
-| 9     |                            |
-| 10    | Any One                    |
+| Nivel | Artes Gained at This Nivel      |
+| ----- | ------------------------------- |
+| 1     | Curación Touch y Cualquiera One |
+| 2     | Cualquiera One                  |
+| 3     |                                 |
+| 4     | Cualquiera One                  |
+| 5     | Cualquiera One                  |
+| 6     | Cualquiera One                  |
+| 7     |                                 |
+| 8     | Cualquiera One                  |
+| 9     |                                 |
+| 10    | Cualquiera One                  |
 
-### The Alto Mago [PENDIENTE]
+### The Alto Mago
 
 Altos Magos represent the default spellcaster in most campaigns.
 
@@ -1524,149 +1526,149 @@ You may sleep comfortably without shelter or bedding as per the privation rules.
 
 #### No Parciales Alto Mago
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6-1    | +0           | + 1 Any    |
-| 2     | 2d6-2    | +0           | + 1 Any    |
-| 3     | 3d6-3    | +0           |            |
-| 4     | 4d6-4    | +0           |            |
-| 5     | 5d6-5    | +1           | +1 Any     |
-| 6     | 6d6-6    | +1           |            |
-| 7     | 7d6-7    | +1           | +1 Any     |
-| 8     | 8d6-8    | +1           |            |
-| 9     | 9d6-9    | +1           |            |
-| 10    | 10d6-10  | +2           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6-1         | +0             | + 1 Cualquiera    |
+| 2     | 2d6-2         | +0             | + 1 Cualquiera    |
+| 3     | 3d6-3         | +0             |                   |
+| 4     | 4d6-4         | +0             |                   |
+| 5     | 5d6-5         | +1             | +1 Cualquiera     |
+| 6     | 6d6-6         | +1             |                   |
+| 7     | 7d6-7         | +1             | +1 Cualquiera     |
+| 8     | 8d6-8         | +1             |                   |
+| 9     | 9d6-9         | +1             |                   |
+| 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
 #### No Parciales Alto Mago Artes y Conjuros
 
-| Level | Max Spell Level | Conjuros Cast | Prepared Conjuros | Artes Gained at This Level |
+| Nivel | Max Spell Nivel | Conjuros Cast | Prepared Conjuros | Artes Gained at This Nivel |
 | ----- | --------------- | ------------- | ----------------- | -------------------------- |
-| 1     | 1               | 1             | 3                 | Any Two                    |
-| 2     | 1               | 1             | 3                 | Any One                    |
+| 1     | 1               | 1             | 3                 | Cualquiera Two             |
+| 2     | 1               | 1             | 3                 | Cualquiera One             |
 | 3     | 2               | 2             | 4                 |                            |
-| 4     | 2               | 2             | 5                 | Any One                    |
+| 4     | 2               | 2             | 5                 | Cualquiera One             |
 | 5     | 3               | 3             | 6                 |                            |
-| 6     | 3               | 3             | 7                 | Any One                    |
+| 6     | 3               | 3             | 7                 | Cualquiera One             |
 | 7     | 4               | 4             | 8                 |                            |
-| 8     | 4               | 4             | 9                 | Any One                    |
+| 8     | 4               | 4             | 9                 | Cualquiera One             |
 | 9     | 5               | 5             | 10                |                            |
-| 10    | 5               | 6             | 12                | Any One                    |
+| 10    | 5               | 6             | 12                | Cualquiera One             |
 
 #### Parciales Experto / Parciales Alto Mago
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +0           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +1           | + 1 Any             |
-| 3     | 3d6      | +1           |                     |
-| 4     | 4d6      | +2           |                     |
-| 5     | 5d6      | +2           | +1 Any              |
-| 6     | 6d6      | +3           |                     |
-| 7     | 7d6      | +3           | +1 Any              |
-| 8     | 8d6      | +4           |                     |
-| 9     | 9d6      | +4           |                     |
-| 10    | 10d6     | +5           | +1 Any              |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +0             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +1             | + 1 Cualquiera             |
+| 3     | 3d6           | +1             |                            |
+| 4     | 4d6           | +2             |                            |
+| 5     | 5d6           | +2             | +1 Cualquiera              |
+| 6     | 6d6           | +3             |                            |
+| 7     | 7d6           | +3             | +1 Cualquiera              |
+| 8     | 8d6           | +4             |                            |
+| 9     | 9d6           | +4             |                            |
+| 10    | 10d6          | +5             | +1 Cualquiera              |
 
 #### Parciales Other Mago / Parciales Alto Mago
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6-1    | +0           | + 1 Any    |
-| 2     | 2d6-2    | +0           | + 1 Any    |
-| 3     | 3d6-3    | +0           |            |
-| 4     | 4d6-4    | +0           |            |
-| 5     | 5d6-5    | +1           | +1 Any     |
-| 6     | 6d6-6    | +1           |            |
-| 7     | 7d6-7    | +1           | +1 Any     |
-| 8     | 8d6-8    | +1           |            |
-| 9     | 9d6-9    | +1           |            |
-| 10    | 10d6-10  | +2           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6-1         | +0             | + 1 Cualquiera    |
+| 2     | 2d6-2         | +0             | + 1 Cualquiera    |
+| 3     | 3d6-3         | +0             |                   |
+| 4     | 4d6-4         | +0             |                   |
+| 5     | 5d6-5         | +1             | +1 Cualquiera     |
+| 6     | 6d6-6         | +1             |                   |
+| 7     | 7d6-7         | +1             | +1 Cualquiera     |
+| 8     | 8d6-8         | +1             |                   |
+| 9     | 9d6-9         | +1             |                   |
+| 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
 #### Parciales Guerrero / Parciales Alto Mago
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +2           |                      |
-| 4     | 4d6+8    | +3           |                      |
-| 5     | 5d6+10   | +4           | +1 Any               |
-| 6     | 6d6+12   | +5           |                      |
-| 7     | 7d6+14   | +5           | +1 Any               |
-| 8     | 8d6+16   | +6           |                      |
-| 9     | 9d6+18   | +6           |                      |
-| 10    | 10d6+20  | +7           | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +2             |                             |
+| 4     | 4d6+8         | +3             |                             |
+| 5     | 5d6+10        | +4             | +1 Cualquiera               |
+| 6     | 6d6+12        | +5             |                             |
+| 7     | 7d6+14        | +5             | +1 Cualquiera               |
+| 8     | 8d6+16        | +6             |                             |
+| 9     | 9d6+18        | +6             |                             |
+| 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
 #### Parciales Alto Mago Artes y Conjuros
 
-| Level | Max Spell Level | Conjuros Cast | Prepared Conjuros | Artes Gained at This Level |
+| Nivel | Max Spell Nivel | Conjuros Cast | Prepared Conjuros | Artes Gained at This Nivel |
 | ----- | --------------- | ------------- | ----------------- | -------------------------- |
-| 1     | 1               | 1             | 2                 | Any One                    |
-| 2     | 1               | 1             | 3                 | Any One                    |
-| 3     | 1               | 1             | 3                 | Any One                    |
+| 1     | 1               | 1             | 2                 | Cualquiera One             |
+| 2     | 1               | 1             | 3                 | Cualquiera One             |
+| 3     | 1               | 1             | 3                 | Cualquiera One             |
 | 4     | 1               | 2             | 4                 |                            |
 | 5     | 2               | 2             | 5                 |                            |
-| 6     | 2               | 3             | 6                 | Any One                    |
+| 6     | 2               | 3             | 6                 | Cualquiera One             |
 | 7     | 2               | 3             | 7                 |                            |
 | 8     | 2               | 3             | 7                 |                            |
-| 9     | 3               | 4             | 8                 | Any One                    |
+| 9     | 3               | 4             | 8                 | Cualquiera One             |
 | 10    | 3               | 4             | 9                 |                            |
 
-### The Invoker [PENDIENTE]
+### The Invocador [PENDIENTE]
 
-The Invoker is an optional lanzar conjuros Mago class that allows a caster to gain flexibility in casting weaker spells.
-In exchange, an Invoker sacrifices artes y finds more powerful spells to be more draining to cast.
+The Invocador is an optional lanzar conjuros Mago class that allows a caster to gain flexibility in casting weaker spells.
+In exchange, an Invocador sacrifices artes y finds more powerful spells to be more draining to cast.
 
-#### Invoker Benefits
+#### Invocador Benefits
 
 All Invocadores gain Magia as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
 Their arcane versatility requires a thorough grounding in theory.
 
 Invocadores can learn y prepare spells of the Alta Magia tradition, y have the same limits on casting in armor as they do.
-Each Invoker can prepare a number of known spells as indicated by the table each día, plus their Inteligencia modifier.
+Each Invocador can prepare a number of known spells as indicated by the table each día, plus their Inteligencia modifier.
 
-Each Invoker has a number of spell points based on their level, to which is added their Inteligencia modifier.
+Each Invocador has a number of spell points based on their level, to which is added their Inteligencia modifier.
 When they cast the spell, they subtract its level from their available spell points for the día.
 So long as they have sufficient spell points left, they can cast the same spell repeatedly.
 Spell points refresh each morning.
 
-Invocadores do not normally gain artes; their versatility requires complete focus, barring those who take the Invoker-specific Traditional Education Foco.
-While it's possible to be a Parciales Invoker, this partial class may not be mixed with another partial lanzar conjuros class.
+Invocadores do not normally gain artes; their versatility requires complete focus, barring those who take the Invocador-specific Traditional Education Foco.
+While it's possible to be a Parciales Invocador, this partial class may not be mixed with another partial lanzar conjuros class.
 
 Invocadores begin play knowing four first level Alta Magia spells, or two if a partial class.
-When they advance a level, they learn two more of any level or tradition from which they can cast, or one if a partial Invoker.
+When they advance a level, they learn two more of any level or tradition from which they can cast, or one if a partial Invocador.
 
 #### Foco: Traditional Education
 
-Your Invoker has received a great deal of education in a specialist arcane lanzar conjuros tradition such as Alta Magia artes, Elementalism or Necromancy.
+Your Invocador has received a great deal of education in a specialist arcane lanzar conjuros tradition such as Alta Magia artes, Elementalism or Necromancy.
 Only Invocadores can take this Foco, y it can only be taken once.
 
-Level 1: You may learn y prepare spells of your chosen tradition as well as those of Alta Magia.
-You gain artes as if a first level practitioner of that tradition, full or partial based on whether you're a full or partial Invoker, y your maximum Effort score is equal to your Magia habilidad, to a minimum of 1.
+Nivel 1: You may learn y prepare spells of your chosen tradition as well as those of Alta Magia.
+You gain artes as if a first level practitioner of that tradition, full or partial based on whether you're a full or partial Invocador, y your maximum Effort score is equal to your Magia habilidad, to a minimum of 1.
 You cannot gain further artes from this tradition.
 
-#### Parciales Invoker Hit Dice y Attack Bonuses
+#### Parciales Invocador Dado de Golpe y Attack Bonuses
 
 Parciales Invocadores use the Alto Mago partial-class tables for hit dice y attack bonuses when blending with other classes.
 
-#### No Parciales Invoker
+#### No Parciales Invocador
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6-1    | +0           | + 1 Any    |
-| 2     | 2d6-2    | +0           | + 1 Any    |
-| 3     | 3d6-3    | +0           |            |
-| 4     | 4d6-4    | +0           |            |
-| 5     | 5d6-5    | +1           | +1 Any     |
-| 6     | 6d6-6    | +1           |            |
-| 7     | 7d6-7    | +1           | +1 Any     |
-| 8     | 8d6-8    | +1           |            |
-| 9     | 9d6-9    | +1           |            |
-| 10    | 10d6-10  | +2           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6-1         | +0             | + 1 Cualquiera    |
+| 2     | 2d6-2         | +0             | + 1 Cualquiera    |
+| 3     | 3d6-3         | +0             |                   |
+| 4     | 4d6-4         | +0             |                   |
+| 5     | 5d6-5         | +1             | +1 Cualquiera     |
+| 6     | 6d6-6         | +1             |                   |
+| 7     | 7d6-7         | +1             | +1 Cualquiera     |
+| 8     | 8d6-8         | +1             |                   |
+| 9     | 9d6-9         | +1             |                   |
+| 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
-#### No Parciales Invoker Conjuros
+#### No Parciales Invocador Conjuros
 
-| Level | Max Spell Level | Spell Points | Prepared Conjuros |
+| Nivel | Max Spell Nivel | Spell Points | Prepared Conjuros |
 | ----- | --------------- | ------------ | ----------------- |
 | 1     | 1               | 1 + Int Mod  | 2 + Int Mod       |
 | 2     | 1               | 3 + Int Mod  | 3 + Int Mod       |
@@ -1679,9 +1681,9 @@ Parciales Invocadores use the Alto Mago partial-class tables for hit dice y atta
 | 9     | 5               | 10 + Int Mod | 8 + Int Mod       |
 | 10    | 5               | 11 + Int Mod | 9 + Int Mod       |
 
-#### Parciales Invoker Conjuros
+#### Parciales Invocador Conjuros
 
-| Level | Max Spell Level | Spell Points | Prepared Conjuros |
+| Nivel | Max Spell Nivel | Spell Points | Prepared Conjuros |
 | ----- | --------------- | ------------ | ----------------- |
 | 1     | 1               | 1 + Int Mod  | 1 + Int Mod       |
 | 2     | 1               | 1 + Int Mod  | 3 + Int Mod       |
@@ -1721,19 +1723,19 @@ Whatever the setting, Mago heroes need to rely on careful planning y a cooperati
 While potent, the spells they wield are few in number y usually narrow in effect; even the mightiest sorcerer is just not going to be as effective as their Guerrero peers in slaying fearsome enemies or their Experto companions in carrying out the mundane activities of stealth, persuasion, or investigation.
 Instead, Mages excel at providing carefully-planned impossibilities, those selective defiances of reality that allow their teammates to pull off incredible schemes or overcome otherwise insurmountable odds.
 
-#### Class Ability: Arcane Tradition
+#### Habilidad de Clase: Tradición Arcana
 
 The Mago may pick one magical tradition to represent their occult poderes, as listed in this section.
 This tradition may give them a number of additional benefits y restrictions.
 
-### The Mageslayer [PENDIENTE]
+### The Cazador de Magos [PENDIENTE]
 
 Mageslayers are those specialist combatants who trade a more general proficiency in battle for certain special artes that make them exceptionally lethal against spellcasters.
 
-#### Benefits of the Mageslayer
+#### Benefits of the Cazador de Magos
 
-The Mageslayer is a partial Guerrero class that must be joined with a second partial class by an Aventurero.
-As no Mago class is allowed to pair with this profession, this usually means a Parciales Guerrero/Mageslayer or Parciales Experto/Mageslayer.
+The Cazador de Magos is a partial Guerrero class that must be joined with a second partial class by an Aventurero.
+As no Mago class is allowed to pair with this profession, this usually means a Parciales Guerrero/Cazador de Magos or Parciales Experto/Cazador de Magos.
 
 Unlike the normal Parciales Guerrero class, Mageslayers do not get a bonus combate Foco at first level, nor do they grant a Parciales Guerrero's +2 hit points per hit die.
 If their other Parciales class is Guerrero, they gain these benefits normally.
@@ -1756,14 +1758,14 @@ Neither are a magical creature's innate supernatural poderes or magical talentos
 
 A "caster" is any creature that is capable of casting spells using the usual lanzar conjuros rules or triggering Mago class artes, whatever their brand of magic may be.
 
-Potent as the Mageslayer's artes may be, they are not strong enough to negate magic generated by gods, demi-divinities, or other quasi-divine entities.
+Potent as the Cazador de Magos's artes may be, they are not strong enough to negate magic generated by gods, demi-divinities, or other quasi-divine entities.
 
-#### Mageslayer Artes
+#### Cazador de Magos Artes
 
-A Mageslayer has an Effort score equal to their Magia habilidad level plus their highest attribute modifier among Inteligencia y Constitución, to a minimum of one point.
-Mageslayer artes may be used in or out of armor, y require no free hands, incantations, or other overt acciones, though some sects have favored prayers or oaths.
+A Cazador de Magos has an Effort score equal to their Magia habilidad level plus their highest attribute modifier among Inteligencia y Constitución, to a minimum of one point.
+Cazador de Magos artes may be used in or out of armor, y require no free hands, incantations, or other overt acciones, though some sects have favored prayers or oaths.
 
-A Mageslayer gains their artes at a set rate, beginning with Antimage y Magebane at first level, y acquiring other talents as they gain experience.
+A Cazador de Magos gains their artes at a set rate, beginning with Antimage y Magebane at first level, y acquiring other talents as they gain experience.
 
 ##### Absolute Negation
 
@@ -1822,46 +1824,46 @@ When a spell inflicts hit point damage on you, it's automatically halved, rounde
 
 As an Instantánea action, Commit Effort for the escena when an ally within thirty feet is affected by a spell; you are affected by the spell in place of your ally.
 If you are both in the same area of effect, the spell hits you twice.
-Any defenses or artes you have against sorcery may be applied as usual to this transferred effect.
+Cualquiera defenses or artes you have against sorcery may be applied as usual to this transferred effect.
 
 ##### Witchfinder
 
 As a Acción Principal, Commit Effort for the escena.
 For the rest of the escena, you gain the benefits of the Apprehend the Arcane Form spell, except for the spell's dark-vision ability.
 
-#### Parciales Experto / Parciales Mageslayer
+#### Parciales Experto / Parciales Cazador de Magos
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +1           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +2           | + 1 Any             |
-| 3     | 3d6      | +2           |                     |
-| 4     | 4d6      | +3           |                     |
-| 5     | 5d6      | +4           | +1 Any              |
-| 6     | 6d6      | +5           |                     |
-| 7     | 7d6      | +5           | +1 Any              |
-| 8     | 8d6      | +6           |                     |
-| 9     | 9d6      | +6           |                     |
-| 10    | 10d6     | +7           | +1 Any              |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +1             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +2             | + 1 Cualquiera             |
+| 3     | 3d6           | +2             |                            |
+| 4     | 4d6           | +3             |                            |
+| 5     | 5d6           | +4             | +1 Cualquiera              |
+| 6     | 6d6           | +5             |                            |
+| 7     | 7d6           | +5             | +1 Cualquiera              |
+| 8     | 8d6           | +6             |                            |
+| 9     | 9d6           | +6             |                            |
+| 10    | 10d6          | +7             | +1 Cualquiera              |
 
-#### Parciales Guerrero / Parciales Mageslayer
+#### Parciales Guerrero / Parciales Cazador de Magos
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +2           |                      |
-| 4     | 4d6+8    | +3           |                      |
-| 5     | 5d6+10   | +4           | +1 Any               |
-| 6     | 6d6+12   | +5           |                      |
-| 7     | 7d6+14   | +5           | +1 Any               |
-| 8     | 8d6+16   | +6           |                      |
-| 9     | 9d6+18   | +6           |                      |
-| 10    | 10d6+20  | +7           | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +2             |                             |
+| 4     | 4d6+8         | +3             |                             |
+| 5     | 5d6+10        | +4             | +1 Cualquiera               |
+| 6     | 6d6+12        | +5             |                             |
+| 7     | 7d6+14        | +5             | +1 Cualquiera               |
+| 8     | 8d6+16        | +6             |                             |
+| 9     | 9d6+18        | +6             |                             |
+| 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
-#### Mageslayer Art Progression
+#### Cazador de Magos Art Progression
 
-| Level | Artes Gained at this level                   |
+| Nivel | Artes Gained at this level                   |
 | ----- | -------------------------------------------- |
 | 1     | [Antimage](#antimage), [Magebane](#magebane) |
 | 2     | Witchfinder, Spellshield                     |
@@ -1955,134 +1957,134 @@ This ability cannot save a subject that has experienced dismemberment or other e
 
 #### No Parciales Nigromante
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6-1    | +0           | + 1 Any    |
-| 2     | 2d6-2    | +0           | + 1 Any    |
-| 3     | 3d6-3    | +0           |            |
-| 4     | 4d6-4    | +0           |            |
-| 5     | 5d6-5    | +1           | +1 Any     |
-| 6     | 6d6-6    | +1           |            |
-| 7     | 7d6-7    | +1           | +1 Any     |
-| 8     | 8d6-8    | +1           |            |
-| 9     | 9d6-9    | +1           |            |
-| 10    | 10d6-10  | +2           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6-1         | +0             | + 1 Cualquiera    |
+| 2     | 2d6-2         | +0             | + 1 Cualquiera    |
+| 3     | 3d6-3         | +0             |                   |
+| 4     | 4d6-4         | +0             |                   |
+| 5     | 5d6-5         | +1             | +1 Cualquiera     |
+| 6     | 6d6-6         | +1             |                   |
+| 7     | 7d6-7         | +1             | +1 Cualquiera     |
+| 8     | 8d6-8         | +1             |                   |
+| 9     | 9d6-9         | +1             |                   |
+| 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
 #### No Parciales Nigromante Artes y Conjuros
 
-| Level | Max Spell Level | Conjuros Cast | Prepared Conjuros | Artes Gained at This Level |
+| Nivel | Max Spell Nivel | Conjuros Cast | Prepared Conjuros | Artes Gained at This Nivel |
 | ----- | --------------- | ------------- | ----------------- | -------------------------- |
-| 1     | 1               | 1             | 3                 | Any Two                    |
-| 2     | 1               | 1             | 3                 | Any One                    |
+| 1     | 1               | 1             | 3                 | Cualquiera Two             |
+| 2     | 1               | 1             | 3                 | Cualquiera One             |
 | 3     | 2               | 2             | 4                 |                            |
-| 4     | 2               | 2             | 5                 | Any One                    |
+| 4     | 2               | 2             | 5                 | Cualquiera One             |
 | 5     | 3               | 3             | 6                 |                            |
-| 6     | 3               | 3             | 7                 | Any One                    |
+| 6     | 3               | 3             | 7                 | Cualquiera One             |
 | 7     | 4               | 4             | 8                 |                            |
-| 8     | 4               | 4             | 9                 | Any One                    |
+| 8     | 4               | 4             | 9                 | Cualquiera One             |
 | 9     | 5               | 5             | 10                |                            |
-| 10    | 5               | 6             | 12                | Any One                    |
+| 10    | 5               | 6             | 12                | Cualquiera One             |
 
 #### Parciales Experto / Parciales Nigromante
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +0           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +1           | + 1 Any             |
-| 3     | 3d6      | +1           |                     |
-| 4     | 4d6      | +2           |                     |
-| 5     | 5d6      | +2           | +1 Any              |
-| 6     | 6d6      | +3           |                     |
-| 7     | 7d6      | +3           | +1 Any              |
-| 8     | 8d6      | +4           |                     |
-| 9     | 9d6      | +4           |                     |
-| 10    | 10d6     | +5           | +1 Any              |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +0             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +1             | + 1 Cualquiera             |
+| 3     | 3d6           | +1             |                            |
+| 4     | 4d6           | +2             |                            |
+| 5     | 5d6           | +2             | +1 Cualquiera              |
+| 6     | 6d6           | +3             |                            |
+| 7     | 7d6           | +3             | +1 Cualquiera              |
+| 8     | 8d6           | +4             |                            |
+| 9     | 9d6           | +4             |                            |
+| 10    | 10d6          | +5             | +1 Cualquiera              |
 
 #### Parciales Mago / Parciales Nigromante
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6-1    | +0           | + 1 Any    |
-| 2     | 2d6-2    | +0           | + 1 Any    |
-| 3     | 3d6-3    | +0           |            |
-| 4     | 4d6-4    | +0           |            |
-| 5     | 5d6-5    | +1           | +1 Any     |
-| 6     | 6d6-6    | +1           |            |
-| 7     | 7d6-7    | +1           | +1 Any     |
-| 8     | 8d6-8    | +1           |            |
-| 9     | 9d6-9    | +1           |            |
-| 10    | 10d6-10  | +2           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6-1         | +0             | + 1 Cualquiera    |
+| 2     | 2d6-2         | +0             | + 1 Cualquiera    |
+| 3     | 3d6-3         | +0             |                   |
+| 4     | 4d6-4         | +0             |                   |
+| 5     | 5d6-5         | +1             | +1 Cualquiera     |
+| 6     | 6d6-6         | +1             |                   |
+| 7     | 7d6-7         | +1             | +1 Cualquiera     |
+| 8     | 8d6-8         | +1             |                   |
+| 9     | 9d6-9         | +1             |                   |
+| 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
 #### Parciales Guerrero / Parciales Nigromante
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +2           |                      |
-| 4     | 4d6+8    | +3           |                      |
-| 5     | 5d6+10   | +4           | +1 Any               |
-| 6     | 6d6+12   | +5           |                      |
-| 7     | 7d6+14   | +5           | +1 Any               |
-| 8     | 8d6+16   | +6           |                      |
-| 9     | 9d6+18   | +6           |                      |
-| 10    | 10d6+20  | +7           | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +2             |                             |
+| 4     | 4d6+8         | +3             |                             |
+| 5     | 5d6+10        | +4             | +1 Cualquiera               |
+| 6     | 6d6+12        | +5             |                             |
+| 7     | 7d6+14        | +5             | +1 Cualquiera               |
+| 8     | 8d6+16        | +6             |                             |
+| 9     | 9d6+18        | +6             |                             |
+| 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
 #### Parciales Nigromante Artes y Conjuros
 
-| Level | Max Spell Level | Conjuros Cast | Prepared Conjuros | Artes Gained at This Level |
+| Nivel | Max Spell Nivel | Conjuros Cast | Prepared Conjuros | Artes Gained at This Nivel |
 | ----- | --------------- | ------------- | ----------------- | -------------------------- |
-| 1     | 1               | 1             | 2                 | Any One                    |
+| 1     | 1               | 1             | 2                 | Cualquiera One             |
 | 2     | 1               | 1             | 3                 |                            |
-| 3     | 1               | 1             | 3                 | Any One                    |
+| 3     | 1               | 1             | 3                 | Cualquiera One             |
 | 4     | 1               | 2             | 4                 |                            |
 | 5     | 2               | 2             | 5                 |                            |
-| 6     | 2               | 3             | 6                 | Any One                    |
+| 6     | 2               | 3             | 6                 | Cualquiera One             |
 | 7     | 2               | 3             | 7                 |                            |
 | 8     | 2               | 3             | 7                 |                            |
-| 9     | 3               | 4             | 8                 | Any One                    |
+| 9     | 3               | 4             | 8                 | Cualquiera One             |
 | 10    | 3               | 4             | 9                 |                            |
 
-### The Skinshifter [PENDIENTE]
+### The Cambiapieles [PENDIENTE]
 
-The Skinshifter is a partial Mago class that grants the user shapeshifting talentos, whether to adopt the form of beasts or configurations of their own devising.
+The Cambiapieles is a partial Mago class that grants the user shapeshifting talentos, whether to adopt the form of beasts or configurations of their own devising.
 
-#### Skinshifter Benefits
+#### Cambiapieles Benefits
 
-Skinshifter is a partial Mago class, meant to be taken by an Aventurero in conjunction with another partial class.
-A Parciales Guerrero/Skinshifter might be a shapeshifting assassin or feral savage warrior, while a Parciales Experto/Skinshifter could be an undetectable impostor or con artist.
+Cambiapieles is a partial Mago class, meant to be taken by an Aventurero in conjunction with another partial class.
+A Parciales Guerrero/Cambiapieles might be a shapeshifting assassin or feral savage warrior, while a Parciales Experto/Cambiapieles could be an undetectable impostor or con artist.
 
 All Skinshifters gain Supervivencia-0 as a bonus habilidad, or Supervivencia-1 if they already have Supervivencia-0 as a habilidad.
 
-#### Skinshifter Forms
+#### Cambiapieles Forms
 
-The artes of a Skinshifter revolve around improving or adjusting their alternate forms.
+The artes of a Cambiapieles revolve around improving or adjusting their alternate forms.
 These alternate forms have a few basic rules that apply to all their permutations.
 
-A Skinshifter can master one alternate form per personaje level.
+A Cambiapieles can master one alternate form per personaje level.
 
-A Skinshifter who wants to change a form selection can do so with a día of careful practice y adjustment.
-Skinshifter PJs should note down the special poderes or traits of their alternate forms y keep in mind which of them they have available at any one time.
+A Cambiapieles who wants to change a form selection can do so with a día of careful practice y adjustment.
+Cambiapieles PJs should note down the special poderes or traits of their alternate forms y keep in mind which of them they have available at any one time.
 
-A Skinshifter's alternate forms use the same hit points, personaje attributes, y movement speed as their normal form, unless modified by particular artes.
-Thus, a Skinshifter shifted into a wolf's shape would do no more damage with its bite than the human's unarmed attack would do without some augmenting art.
+A Cambiapieles's alternate forms use the same hit points, personaje attributes, y movement speed as their normal form, unless modified by particular artes.
+Thus, a Cambiapieles shifted into a wolf's shape would do no more damage with its bite than the human's unarmed attack would do without some augmenting art.
 Alternate forms do grant a minimum level of combate competence, however, y so the "Form Bonus" hit bonus is used in place of the PC's basic class hit bonus when in a non-humanoid shape, assuming they don't already have a better basic bonus from their other partial class.
 
 Artes that improve the alternate forms can apply their benefits even if the creature's natural shape wouldn't normally grant it.
-Thus, a Skinshifter with the Manifest Wings art could have a wolf-form that had wings y a flying speed if they wished.
+Thus, a Cambiapieles with the Manifest Wings art could have a wolf-form that had wings y a flying speed if they wished.
 A given form can have no more than three artes applied to it.
 
-A Skinshifter's alternate forms can be any size between a horse y a kitten, barring modification by some art.
-They do not need to emulate a specific type of creature; a Skinshifter could have a clawed y winged humanoid form as an alternate shape, or a dog with the head of a man, or a cat with razor-sharp mandibles.
+A Cambiapieles's alternate forms can be any size between a horse y a kitten, barring modification by some art.
+They do not need to emulate a specific type of creature; a Cambiapieles could have a clawed y winged humanoid form as an alternate shape, or a dog with the head of a man, or a cat with razor-sharp mandibles.
 
-The belongings carried by a Skinshifter meld into any new form unless the PC decides otherwise, granting any benefit to Clase de Armadura or other worn advantage they may normally give.
+The belongings carried by a Cambiapieles meld into any new form unless the PC decides otherwise, granting any benefit to Clase de Armadura or other worn advantage they may normally give.
 Melded objects can be manifested y dropped as an Rápida action, but cannot be re-melded again unless the PC changes form with them again.
 
-Skinshifter forms cannot perfectly duplicate another individual creature without an appropriate art.
+Cambiapieles forms cannot perfectly duplicate another individual creature without an appropriate art.
 
-#### Skinshifter Artes
+#### Cambiapieles Artes
 
-Skinshifter Effort is based on Supervivencia, y is equal to the PC's Supervivencia habilidad level plus the highest of their Constitución or Carisma modifiers, to a minimum of one point.
+Cambiapieles Effort is based on Supervivencia, y is equal to the PC's Supervivencia habilidad level plus the highest of their Constitución or Carisma modifiers, to a minimum of one point.
 All Skinshifters begin play with the Change Form art y one more of their choice.
 Additional artes are learned as the PC advances in experience.
 
@@ -2092,7 +2094,7 @@ This shift persists until you die, shift to a new form, or end the transformatio
 Your hit points, Estrés Corporal, y other scores remain the same in any new form, but in a non-humanoid form your class' base attack bonus can be no worse than the one listed on the table.
 If your shape is quadrupedal, its Move is 10' faster than your base.
 
-#### Other Skinshifter Artes
+#### Other Cambiapieles Artes
 
 Eyes of the Hawk: This shape has remarkably acute senses.
 You can scent trails y objects like a dog, hear very faint noises, see objects clearly enough to identify faces at a thousand feet of distance, y see clearly in anything short of complete darkness.
@@ -2154,95 +2156,95 @@ This shape is blatantly martial in appearance, however, y cannot pass as anythin
 Sabiduría of Fin y Scale: This shape can breathe water, swim at double your usual Move rate, y is impervious to any normal climatic extreme of cold or undersea pressure.
 It can see up to sixty feet while underwater even in the absence of normal light.
 
-#### Parciales Experto / Parciales Skinshifter
+#### Parciales Experto / Parciales Cambiapieles
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +0           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +1           | + 1 Any             |
-| 3     | 3d6      | +1           |                     |
-| 4     | 4d6      | +2           |                     |
-| 5     | 5d6      | +2           | +1 Any              |
-| 6     | 6d6      | +3           |                     |
-| 7     | 7d6      | +3           | +1 Any              |
-| 8     | 8d6      | +4           |                     |
-| 9     | 9d6      | +4           |                     |
-| 10    | 10d6     | +5           | +1 Any              |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +0             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +1             | + 1 Cualquiera             |
+| 3     | 3d6           | +1             |                            |
+| 4     | 4d6           | +2             |                            |
+| 5     | 5d6           | +2             | +1 Cualquiera              |
+| 6     | 6d6           | +3             |                            |
+| 7     | 7d6           | +3             | +1 Cualquiera              |
+| 8     | 8d6           | +4             |                            |
+| 9     | 9d6           | +4             |                            |
+| 10    | 10d6          | +5             | +1 Cualquiera              |
 
-#### Parciales Other Mago / Parciales Skinshifter
+#### Parciales Other Mago / Parciales Cambiapieles
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6-1    | +0           | + 1 Any    |
-| 2     | 2d6-2    | +0           | + 1 Any    |
-| 3     | 3d6-3    | +0           |            |
-| 4     | 4d6-4    | +0           |            |
-| 5     | 5d6-5    | +1           | +1 Any     |
-| 6     | 6d6-6    | +1           |            |
-| 7     | 7d6-7    | +1           | +1 Any     |
-| 8     | 8d6-8    | +1           |            |
-| 9     | 9d6-9    | +1           |            |
-| 10    | 10d6-10  | +2           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6-1         | +0             | + 1 Cualquiera    |
+| 2     | 2d6-2         | +0             | + 1 Cualquiera    |
+| 3     | 3d6-3         | +0             |                   |
+| 4     | 4d6-4         | +0             |                   |
+| 5     | 5d6-5         | +1             | +1 Cualquiera     |
+| 6     | 6d6-6         | +1             |                   |
+| 7     | 7d6-7         | +1             | +1 Cualquiera     |
+| 8     | 8d6-8         | +1             |                   |
+| 9     | 9d6-9         | +1             |                   |
+| 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
-#### Parciales Guerrero / Parciales Skinshifter
+#### Parciales Guerrero / Parciales Cambiapieles
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +2           |                      |
-| 4     | 4d6+8    | +3           |                      |
-| 5     | 5d6+10   | +4           | +1 Any               |
-| 6     | 6d6+12   | +5           |                      |
-| 7     | 7d6+14   | +5           | +1 Any               |
-| 8     | 8d6+16   | +6           |                      |
-| 9     | 9d6+18   | +6           |                      |
-| 10    | 10d6+20  | +7           | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +2             |                             |
+| 4     | 4d6+8         | +3             |                             |
+| 5     | 5d6+10        | +4             | +1 Cualquiera               |
+| 6     | 6d6+12        | +5             |                             |
+| 7     | 7d6+14        | +5             | +1 Cualquiera               |
+| 8     | 8d6+16        | +6             |                             |
+| 9     | 9d6+18        | +6             |                             |
+| 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
-#### Skinshifter Artes y Form Bonus
+#### Cambiapieles Artes y Form Bonus
 
-| Level | Form Bonus | Artes Gained at This Level |
-| ----- | ---------- | -------------------------- |
-| 1     | +1         | Change Form y Any One      |
-| 2     | +1         | Any One                    |
-| 3     | +2         |                            |
-| 4     | +2         | Any One                    |
-| 5     | +3         | Any One                    |
-| 6     | +3         | Any One                    |
-| 7     | +4         |                            |
-| 8     | +4         | Any One                    |
-| 9     | +5         |                            |
-| 10    | +6         | Any One                    |
+| Nivel | Form Bonus | Artes Gained at This Nivel   |
+| ----- | ---------- | ---------------------------- |
+| 1     | +1         | Change Form y Cualquiera One |
+| 2     | +1         | Cualquiera One               |
+| 3     | +2         |                              |
+| 4     | +2         | Cualquiera One               |
+| 5     | +3         | Cualquiera One               |
+| 6     | +3         | Cualquiera One               |
+| 7     | +4         |                              |
+| 8     | +4         | Cualquiera One               |
+| 9     | +5         |                              |
+| 10    | +6         | Cualquiera One               |
 
-### The Thought Noble [PENDIENTE]
+### The Noble [PENDIENTE]
 
 This partial Mago class allows a PC to subtly manipulate the thoughts of others y control their own mind y body's operation.
 
-#### Thought Noble Benefits
+#### Noble Benefits
 
-A Thought Noble exists only as a partial Mago class, to be taken by an Aventurero alongside another partial class.
-A Parciales Guerrero/Thought Noble might be a cunning duelist who chooses his enemies with uncanny foreknowledge, while a Parciales Alto Mago/
-Thought Noble might be an arcanist who has managed to unearth the secrets of these psychic artes in the course of their own studies.
+A Noble exists only as a partial Mago class, to be taken by an Aventurero alongside another partial class.
+A Parciales Guerrero/Noble might be a cunning duelist who chooses his enemies with uncanny foreknowledge, while a Parciales Alto Mago/
+Noble might be an arcanist who has managed to unearth the secrets of these psychic artes in the course of their own studies.
 
 All Thought Nobles gain Descubrir as a bonus habilidad, acquiring it at level-0, or level-1 if they already have it at level-0.
-An ability to clearly sense perceptual inputs is fundamental to a Thought Noble's training, y it is all but impossible to make sense of foreign mental inputs without a disciplined y trained sensorium.
+An ability to clearly sense perceptual inputs is fundamental to a Noble's training, y it is all but impossible to make sense of foreign mental inputs without a disciplined y trained sensorium.
 
 Thought Nobles do not cast spells.
 Instead, they develop various cognitive y telepathic talentos based on the focus of their studies.
 
-#### Thought Noble Artes
+#### Noble Artes
 
-Thought Noble Effort is calculated with Descubrir rather than Magia, with each PC's maximum being equal to their Descubrir habilidad level plus the better of their Inteligencia or Sabiduría modifiers, to a minimum of one point.
+Noble Effort is calculated with Descubrir rather than Magia, with each PC's maximum being equal to their Descubrir habilidad level plus the better of their Inteligencia or Sabiduría modifiers, to a minimum of one point.
 
 All Thought Nobles are trained in the Open Mind art, but may develop other techniques with time.
 If an art allows a tirada de salvación to resist it, success renders the target immune to that art for the rest of the escena.
-Thought Noble artes are all entirely invisible to any but magical senses y provide no hint as to who is using them, even on a successful Mental tirada de salvación.
+Noble artes are all entirely invisible to any but magical senses y provide no hint as to who is using them, even on a successful Mental tirada de salvación.
 
 Open Mind: Commit Effort as an Rápida action.
 While Effort remains Committed, you may detect the current emotional state of a visible living creature as a Acción Principal.
 This discernment isn't fine enough to identify the object of their emotions unless it's obvious from the context.
 
-#### Other Thought Noble Artes
+#### Other Noble Artes
 
 Block Memory: Target a visible living creature y Commit Effort for the día as a Acción Principal while specifying a particular event or situation that didn't extend longer than a escena.
 The target gets a Mental tirada de salvación; on a failure, they simply cannot remember the event y will construct a plausible false memory to paper over the gap.
@@ -2250,13 +2252,13 @@ The memory can be restored by use of this power once more or a magical dispellin
 any power that detects enchantments on a target does so with a +2 difficulty penalty to any prueba de habilidad made to discern the ban.
 
 Elicitation of Truth: This art can only be taken by those who have mastered Surface Apprehension.
-It can only be used on a helpless or cooperative target; the Thought Noble may Commit Effort for the día y ask the target a question that takes no more than two sentences to ask.
+It can only be used on a helpless or cooperative target; the Noble may Commit Effort for the día y ask the target a question that takes no more than two sentences to ask.
 If the target fails a Mental tirada de salvación, they must fully y completely answer the question.
 They need not exercise any personal judgment or speculation, but they must answer directly y without conscious deception.
 
 Facile Speech: An improvement to the Far Speech art, you may now nominate up to a half-dozen companions to be favored targets for Far Speech.
 You may link with a favored target as an Rápida action without Committing Effort.
-The range to contact a favored target is one mile per Thought Noble level.
+The range to contact a favored target is one mile per Noble level.
 You can change your nominated companions with an hour's meditation in the new companion's presence.
 
 Far Speech: Commit Effort for the escena as an Rápida action y target an intelligent creature known to you that is within two hundred feet per level.
@@ -2309,9 +2311,9 @@ If it fails a Mental tirada de salvación, you become aware of its immediate sur
 If you ask specific questions of the creature during this ronda it will instinctively think of the answers, though the detail of these surface thoughts is generally limited to one or two sentences of information.
 
 Thoughts Like Razors: As a Acción Principal, Commit Effort for the día to launch a psychic assault on any visible living creature within sixty feet.
-The target gets a Mental tirada de salvación to resist; on a failure, it takes 1d8 damage per level of the Thought Noble.
+The target gets a Mental tirada de salvación to resist; on a failure, it takes 1d8 damage per level of the Noble.
 The damage can knock it unconscious but cannot kill.
-On a successful save, the Thought Noble is stunned by the backlash, taking one quarter of the damage, rounded down, y losing their next turn's acciones.
+On a successful save, the Noble is stunned by the backlash, taking one quarter of the damage, rounded down, y losing their next turn's acciones.
 This ability can be used only once per escena.
 
 Unthinkable Thought: Target a visible living creature y Commit Effort for the día as a Acción Principal while specifying a particular person, object, or situation that is currently ongoing in their presence.
@@ -2319,65 +2321,65 @@ Unthinkable Thought: Target a visible living creature y Commit Effort for the d�
 The target may make a Mental save to resist; on a failure, they simply cannot consciously acknowledge the existence of the subject or its acciones unless ignoring it would obviously put their life at risk.
 This forced ignorance lasts for up to a escena; at its end, the target will have no memory of the subject.
 
-#### Parciales Experto / Parciales Thought Noble
+#### Parciales Experto / Parciales Noble
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +0           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +1           | + 1 Any             |
-| 3     | 3d6      | +1           |                     |
-| 4     | 4d6      | +2           |                     |
-| 5     | 5d6      | +2           | +1 Any              |
-| 6     | 6d6      | +3           |                     |
-| 7     | 7d6      | +3           | +1 Any              |
-| 8     | 8d6      | +4           |                     |
-| 9     | 9d6      | +4           |                     |
-| 10    | 10d6     | +5           | +1 Any              |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +0             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +1             | + 1 Cualquiera             |
+| 3     | 3d6           | +1             |                            |
+| 4     | 4d6           | +2             |                            |
+| 5     | 5d6           | +2             | +1 Cualquiera              |
+| 6     | 6d6           | +3             |                            |
+| 7     | 7d6           | +3             | +1 Cualquiera              |
+| 8     | 8d6           | +4             |                            |
+| 9     | 9d6           | +4             |                            |
+| 10    | 10d6          | +5             | +1 Cualquiera              |
 
-#### Parciales Mago / Parciales Thought Noble
+#### Parciales Mago / Parciales Noble
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6-1    | +0           | + 1 Any    |
-| 2     | 2d6-2    | +0           | + 1 Any    |
-| 3     | 3d6-3    | +0           |            |
-| 4     | 4d6-4    | +0           |            |
-| 5     | 5d6-5    | +1           | +1 Any     |
-| 6     | 6d6-6    | +1           |            |
-| 7     | 7d6-7    | +1           | +1 Any     |
-| 8     | 8d6-8    | +1           |            |
-| 9     | 9d6-9    | +1           |            |
-| 10    | 10d6-10  | +2           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6-1         | +0             | + 1 Cualquiera    |
+| 2     | 2d6-2         | +0             | + 1 Cualquiera    |
+| 3     | 3d6-3         | +0             |                   |
+| 4     | 4d6-4         | +0             |                   |
+| 5     | 5d6-5         | +1             | +1 Cualquiera     |
+| 6     | 6d6-6         | +1             |                   |
+| 7     | 7d6-7         | +1             | +1 Cualquiera     |
+| 8     | 8d6-8         | +1             |                   |
+| 9     | 9d6-9         | +1             |                   |
+| 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
-#### Parciales Guerrero / Parciales Thought Noble
+#### Parciales Guerrero / Parciales Noble
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +2           |                      |
-| 4     | 4d6+8    | +3           |                      |
-| 5     | 5d6+10   | +4           | +1 Any               |
-| 6     | 6d6+12   | +5           |                      |
-| 7     | 7d6+14   | +5           | +1 Any               |
-| 8     | 8d6+16   | +6           |                      |
-| 9     | 9d6+18   | +6           |                      |
-| 10    | 10d6+20  | +7           | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +2             |                             |
+| 4     | 4d6+8         | +3             |                             |
+| 5     | 5d6+10        | +4             | +1 Cualquiera               |
+| 6     | 6d6+12        | +5             |                             |
+| 7     | 7d6+14        | +5             | +1 Cualquiera               |
+| 8     | 8d6+16        | +6             |                             |
+| 9     | 9d6+18        | +6             |                             |
+| 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
-#### Thought Noble Artes
+#### Noble Artes
 
-| Level | Artes Gained at This Level |
+| Nivel | Artes Gained at This Nivel |
 | ----- | -------------------------- |
-| 1     | Open Mind y Any One        |
-| 2     | Any One                    |
-| 3     | Any One                    |
-| 4     | Any One                    |
-| 5     | Any One                    |
-| 6     | Any One                    |
-| 7     | Any One                    |
-| 8     | Any One                    |
-| 9     | Any One                    |
-| 10    | Any One                    |
+| 1     | Open Mind y Cualquiera One |
+| 2     | Cualquiera One             |
+| 3     | Cualquiera One             |
+| 4     | Cualquiera One             |
+| 5     | Cualquiera One             |
+| 6     | Cualquiera One             |
+| 7     | Cualquiera One             |
+| 8     | Cualquiera One             |
+| 9     | Cualquiera One             |
+| 10    | Cualquiera One             |
 
 ### The Juramentado [PENDIENTE]
 
@@ -2471,63 +2473,63 @@ Once per escena, you may Commit Effort for the día as an Instantánea action to
 
 #### Parciales Experto / Parciales Juramentado
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +0           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +1           | + 1 Any             |
-| 3     | 3d6      | +1           |                     |
-| 4     | 4d6      | +2           |                     |
-| 5     | 5d6      | +2           | +1 Any              |
-| 6     | 6d6      | +3           |                     |
-| 7     | 7d6      | +3           | +1 Any              |
-| 8     | 8d6      | +4           |                     |
-| 9     | 9d6      | +4           |                     |
-| 10    | 10d6     | +5           | +1 Any              |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +0             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +1             | + 1 Cualquiera             |
+| 3     | 3d6           | +1             |                            |
+| 4     | 4d6           | +2             |                            |
+| 5     | 5d6           | +2             | +1 Cualquiera              |
+| 6     | 6d6           | +3             |                            |
+| 7     | 7d6           | +3             | +1 Cualquiera              |
+| 8     | 8d6           | +4             |                            |
+| 9     | 9d6           | +4             |                            |
+| 10    | 10d6          | +5             | +1 Cualquiera              |
 
 #### Parciales Mago / Parciales Juramentado
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6-1    | +0           | + 1 Any    |
-| 2     | 2d6-2    | +0           | + 1 Any    |
-| 3     | 3d6-3    | +0           |            |
-| 4     | 4d6-4    | +0           |            |
-| 5     | 5d6-5    | +1           | +1 Any     |
-| 6     | 6d6-6    | +1           |            |
-| 7     | 7d6-7    | +1           | +1 Any     |
-| 8     | 8d6-8    | +1           |            |
-| 9     | 9d6-9    | +1           |            |
-| 10    | 10d6-10  | +2           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6-1         | +0             | + 1 Cualquiera    |
+| 2     | 2d6-2         | +0             | + 1 Cualquiera    |
+| 3     | 3d6-3         | +0             |                   |
+| 4     | 4d6-4         | +0             |                   |
+| 5     | 5d6-5         | +1             | +1 Cualquiera     |
+| 6     | 6d6-6         | +1             |                   |
+| 7     | 7d6-7         | +1             | +1 Cualquiera     |
+| 8     | 8d6-8         | +1             |                   |
+| 9     | 9d6-9         | +1             |                   |
+| 10    | 10d6-10       | +2             | +1 Cualquiera     |
 
 #### Parciales Guerrero / Parciales Juramentado
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +2           |                      |
-| 4     | 4d6+8    | +3           |                      |
-| 5     | 5d6+10   | +4           | +1 Any               |
-| 6     | 6d6+12   | +5           |                      |
-| 7     | 7d6+14   | +5           | +1 Any               |
-| 8     | 8d6+16   | +6           |                      |
-| 9     | 9d6+18   | +6           |                      |
-| 10    | 10d6+20  | +7           | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +2             |                             |
+| 4     | 4d6+8         | +3             |                             |
+| 5     | 5d6+10        | +4             | +1 Cualquiera               |
+| 6     | 6d6+12        | +5             |                             |
+| 7     | 7d6+14        | +5             | +1 Cualquiera               |
+| 8     | 8d6+16        | +6             |                             |
+| 9     | 9d6+18        | +6             |                             |
+| 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
 #### Juramentado Artes y Unarmed Abilities
 
-| Level | Golpear Hit Bonus | Golpear Damage | Golpear Shock | Artes Gained at This Level                              |
-| ----- | ----------------- | -------------- | ------------- | ------------------------------------------------------- |
-| 1     | +0                | 1d6            | 1/15          | Martial Style, Unarmed Might, Unarmed Defense y Any One |
-| 2     | +1                | 1d6            | 2/15          | Any One                                                 |
-| 3     | +1                | 1d8            | 2/15          |                                                         |
-| 4     | +2                | 1d8            | 2/15          | Any One                                                 |
-| 5     | +2                | 1d10           | 2/15          | Any One                                                 |
-| 6     | +3                | 1d10           | 3/15          | Any One                                                 |
-| 7     | +3                | 1d10+1         | 3/15          |                                                         |
-| 8     | +4                | 1d10+1         | 3/15          | Any One                                                 |
-| 9     | +4                | 1d10+2         | 4/15          |                                                         |
-| 10    | +5                | 1d10+3         | 4/15          | Any One                                                 |
+| Nivel | Golpear Hit Bonus | Golpear Damage | Golpear Shock | Artes Gained at This Nivel                                     |
+| ----- | ----------------- | -------------- | ------------- | -------------------------------------------------------------- |
+| 1     | +0                | 1d6            | 1/15          | Martial Style, Unarmed Might, Unarmed Defense y Cualquiera One |
+| 2     | +1                | 1d6            | 2/15          | Cualquiera One                                                 |
+| 3     | +1                | 1d8            | 2/15          |                                                                |
+| 4     | +2                | 1d8            | 2/15          | Cualquiera One                                                 |
+| 5     | +2                | 1d10           | 2/15          | Cualquiera One                                                 |
+| 6     | +3                | 1d10           | 3/15          | Cualquiera One                                                 |
+| 7     | +3                | 1d10+1         | 3/15          |                                                                |
+| 8     | +4                | 1d10+1         | 3/15          | Cualquiera One                                                 |
+| 9     | +4                | 1d10+2         | 4/15          |                                                                |
+| 10    | +5                | 1d10+3         | 4/15          | Cualquiera One                                                 |
 
 ### The Guerrero
 
@@ -2535,14 +2537,14 @@ The Guerrero is a hero born to the blade, a man or woman gifted with a superb ca
 Savage barbarians, hardened mercenaries, courageous young farm boys, y ordinary laborers who just happen to have an undiscovered capacity for massive bloodshed all might qualify as Warriors.
 
 Warriors aren't all formal soldiers or recognized veterans of the blade.
-Any adventurer who excels in dealing with their problems through violence might qualify as a Guerrero, however peaceful their background.
+Cualquiera adventurer who excels in dealing with their problems through violence might qualify as a Guerrero, however peaceful their background.
 It's possible that their very talent for killing was what forced them out of their old life after some terrible event or awful encounter compelled them to recognize their gifts.
 
 Warriors have more hit points than heroes of other class, y are capable of surviving wounds y hardships that would kill an ordinary man.
 They're also gifted with a superior attack bonus, y a native ability to inflict more damage than other PJs.
 No Parciales Warriors even have the ability to ensure a hit or force a miss by an enemy once per escena, making them lethal foes to common combatants.
 
-#### Class Ability: Golpe Mortal
+#### Habilidad de Clase: Golpe Mortal
 
 Whenever a Guerrero inflicts damage with any attack, spell, or special ability they may add half their personaje level, rounded up, to the damage done.
 This damage is also added to any Shock they may inflict.
@@ -2551,7 +2553,7 @@ Combined with Focos meant to improve Shock attacks such as Armsmaster, Close Com
 
 Parciales Warriors do not get this ability.
 
-#### Class Ability: Suerte del Veterano
+#### Habilidad de Clase: Suerte del Veterano
 
 Once per escena, as an Instantánea action, the Guerrero may turn a missed attack they have made into a hit.
 Alternately, they may turn a successful attack against them into a miss, also as an Instantánea action.
@@ -2567,79 +2569,79 @@ Parciales Warriors do not get this ability.
 
 #### No Parciales Guerrero
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +3           |                      |
-| 4     | 4d6+8    | +4           |                      |
-| 5     | 5d6+10   | +5           | +1 Any               |
-| 6     | 6d6+12   | +6           |                      |
-| 7     | 7d6+14   | +7           | +1 Any               |
-| 8     | 8d6+16   | +8           |                      |
-| 9     | 9d6+18   | +9           |                      |
-| 10    | 10d6+20  | +10          | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +3             |                             |
+| 4     | 4d6+8         | +4             |                             |
+| 5     | 5d6+10        | +5             | +1 Cualquiera               |
+| 6     | 6d6+12        | +6             |                             |
+| 7     | 7d6+14        | +7             | +1 Cualquiera               |
+| 8     | 8d6+16        | +8             |                             |
+| 9     | 9d6+18        | +9             |                             |
+| 10    | 10d6+20       | +10            | +1 Cualquiera               |
 
 #### Parciales Mago / Parciales Guerrero
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Any + 1 Guerrero |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +2           |                      |
-| 4     | 4d6+8    | +3           |                      |
-| 5     | 5d6+10   | +4           | +1 Any               |
-| 6     | 6d6+12   | +5           |                      |
-| 7     | 7d6+14   | +5           | +1 Any               |
-| 8     | 8d6+16   | +6           |                      |
-| 9     | 9d6+18   | +6           |                      |
-| 10    | 10d6+20  | +7           | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Cualquiera + 1 Guerrero |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +2             |                             |
+| 4     | 4d6+8         | +3             |                             |
+| 5     | 5d6+10        | +4             | +1 Cualquiera               |
+| 6     | 6d6+12        | +5             |                             |
+| 7     | 7d6+14        | +5             | +1 Cualquiera               |
+| 8     | 8d6+16        | +6             |                             |
+| 9     | 9d6+18        | +6             |                             |
+| 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
 #### Parciales Guerrero / Parciales Experto
 
-| Level | Hit Dice | Attack Bonus | Foco Picks                       |
-| ----- | -------- | ------------ | -------------------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any + 1 Experto |
-| 2     | 2d6+4    | +2           | + 1 Any                          |
-| 3     | 3d6+6    | +2           |                                  |
-| 4     | 4d6+8    | +3           |                                  |
-| 5     | 5d6+10   | +4           | +1 Any                           |
-| 6     | 6d6+12   | +5           |                                  |
-| 7     | 7d6+14   | +5           | +1 Any                           |
-| 8     | 8d6+16   | +6           |                                  |
-| 9     | 9d6+18   | +6           |                                  |
-| 10    | 10d6+20  | +7           | +1 Any                           |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos                       |
+| ----- | ------------- | -------------- | --------------------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera + 1 Experto |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera                          |
+| 3     | 3d6+6         | +2             |                                         |
+| 4     | 4d6+8         | +3             |                                         |
+| 5     | 5d6+10        | +4             | +1 Cualquiera                           |
+| 6     | 6d6+12        | +5             |                                         |
+| 7     | 7d6+14        | +5             | +1 Cualquiera                           |
+| 8     | 8d6+16        | +6             |                                         |
+| 9     | 9d6+18        | +6             |                                         |
+| 10    | 10d6+20       | +7             | +1 Cualquiera                           |
 
-### The Wise [PENDIENTE]
+### The Sabio [PENDIENTE]
 
 Some low-magic settings have a particular place for concepts that aren't exactly magical, but have some special place in society.
 
-Whether a mundane priest of the dominant faith, a feared forest warlock, or a sacred oracle of the gods, these Wise have a special role to fill.
+Whether a mundane priest of the dominant faith, a feared forest warlock, or a sacred oracle of the gods, these Sabio have a special role to fill.
 
-Some of these Wise may have very minor or subtle magical poderes suitable to a low-magic campaign setting.
+Some of these Sabio may have very minor or subtle magical poderes suitable to a low-magic campaign setting.
 
-In general, the Wise class is usually only viable in a low- or no-magic setting where their limited poderes are still more than almost anyone else has access to.
-If standard magic exists in your campaign the Wise may not offer enough to appeal to players.
+In general, the Sabio class is usually only viable in a low- or no-magic setting where their limited poderes are still more than almost anyone else has access to.
+If standard magic exists in your campaign the Sabio may not offer enough to appeal to players.
 
-Benefits of the Wise The Wise is a partial Experto class that must be taken by an Aventurero with another partial class.
+Benefits of the Sabio The Sabio is a partial Experto class that must be taken by an Aventurero with another partial class.
 It's generally suited for low-magic campaigns, but strictly mundane versions of it may pass muster for a no-magic setting.
 
-While the Wise count as a partial Experto class for other purposes, they do not gain the advantage of the partial Experto's Aprendiz Rápido rasgo de clase or the bonus non-combate Foco that a partial Experto normally gets at first level.
-An Aventurero who is a standard partial Experto/partial Wise does get these perks, however.
+While the Sabio count as a partial Experto class for other purposes, they do not gain the advantage of the partial Experto's Aprendiz Rápido rasgo de clase or the bonus non-combate Foco that a partial Experto normally gets at first level.
+An Aventurero who is a standard partial Experto/partial Sabio does get these perks, however.
 
-All Wise gain level-0 in a bonus habilidad appropriate to their concept, be it Rezar, Saber, Magia, Supervivencia, or some other habilidad that makes sense to the GM.
+All Sabio gain level-0 in a bonus habilidad appropriate to their concept, be it Rezar, Saber, Magia, Supervivencia, or some other habilidad that makes sense to the GM.
 
-The Wise do not use Effort.
+The Sabio do not use Effort.
 All of their artes are either constantly in effect or can be used under particular circumstances or a particular number of times each día.
 
-The artes the Wise learn are generally fixed by their concept y role.
+The artes the Sabio learn are generally fixed by their concept y role.
 A mundane priest will learn certain artes as they advance in level, while a witch or an oracular seer will learn others.
-At some levels, the Wise might have a choice; they can pick whichever art they wish, but most artes can be taken only once.
+At some levels, the Sabio might have a choice; they can pick whichever art they wish, but most artes can be taken only once.
 
 The example tables here provide progression patterns for a non-magical priest of a faith, a witch with minor magical poderes of cursing y foresight, y an oracle with limited poderes of divination.
 For GMs that wish to allow player-made concepts, the Esoteric column can be used, or a specific progression can be worked up in cooperation with the player.
 
-#### Wise Artes
+#### Sabio Artes
 
 ##### General Artes
 
@@ -2658,7 +2660,7 @@ Once per día, reroll a failed prueba de habilidad related to intellectual pursu
 Folk-Friend: Commoners y other lower-class natives consider you a useful healer y helper.
 Once per día, get a modest favor from a commoner who doesn't hate you in exchange for a blessing or bit of advice.
 
-Healer: You are a trained y capable healer.
+Curandero: You are a trained y capable healer.
 Gain a +1 on all Curar pruebas de habilidad; once per día, as an Rápida action, automatically succeed at a prueba de habilidad to stabilize a Herido Mortalmente subject.
 
 Holy Sanctity: You are honored y respected by most in this region.
@@ -2733,74 +2735,74 @@ Only one luck blessing can be in place for a creature at a time.
 
 War Curse: As a Acción Principal, curse a visible enemy.
 They suffer a -2 penalty to hit rolls, damage rolls, y Shock damage for the rest of the escena.
-If they miss an attack with a raw to-hit die roll less than the Wise's Magia habilidad, they accidentally hurt themselves for normal damage.
+If they miss an attack with a raw to-hit die roll less than the Sabio's Magia habilidad, they accidentally hurt themselves for normal damage.
 Only one war curse can be applied at a time.
 
-#### Parciales Experto / Parciales Wise
+#### Parciales Experto / Parciales Sabio
 
-| Level | Hit Dice | Attack Bonus | Foco Picks          |
-| ----- | -------- | ------------ | ------------------- |
-| 1     | 1d6      | +0           | + 1 Experto + 1 Any |
-| 2     | 2d6      | +1           | + 1 Any             |
-| 3     | 3d6      | +1           |                     |
-| 4     | 4d6      | +2           |                     |
-| 5     | 5d6      | +2           | +1 Any              |
-| 6     | 6d6      | +3           |                     |
-| 7     | 7d6      | +3           | +1 Any              |
-| 8     | 8d6      | +4           |                     |
-| 9     | 9d6      | +4           |                     |
-| 10    | 10d6     | +5           | +1 Any              |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos          |
+| ----- | ------------- | -------------- | -------------------------- |
+| 1     | 1d6           | +0             | + 1 Experto + 1 Cualquiera |
+| 2     | 2d6           | +1             | + 1 Cualquiera             |
+| 3     | 3d6           | +1             |                            |
+| 4     | 4d6           | +2             |                            |
+| 5     | 5d6           | +2             | +1 Cualquiera              |
+| 6     | 6d6           | +3             |                            |
+| 7     | 7d6           | +3             | +1 Cualquiera              |
+| 8     | 8d6           | +4             |                            |
+| 9     | 9d6           | +4             |                            |
+| 10    | 10d6          | +5             | +1 Cualquiera              |
 
-#### Parciales Mago / Parciales Wise
+#### Parciales Mago / Parciales Sabio
 
-| Level | Hit Dice | Attack Bonus | Foco Picks |
-| ----- | -------- | ------------ | ---------- |
-| 1     | 1d6      | +0           | + 1 Any    |
-| 2     | 2d6      | +0           | + 1 Any    |
-| 3     | 3d6      | +0           |            |
-| 4     | 4d6      | +0           |            |
-| 5     | 5d6      | +1           | +1 Any     |
-| 6     | 6d6      | +1           |            |
-| 7     | 7d6      | +1           | +1 Any     |
-| 8     | 8d6      | +1           |            |
-| 9     | 9d6      | +1           |            |
-| 10    | 10d6     | +2           | +1 Any     |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos |
+| ----- | ------------- | -------------- | ----------------- |
+| 1     | 1d6           | +0             | + 1 Cualquiera    |
+| 2     | 2d6           | +0             | + 1 Cualquiera    |
+| 3     | 3d6           | +0             |                   |
+| 4     | 4d6           | +0             |                   |
+| 5     | 5d6           | +1             | +1 Cualquiera     |
+| 6     | 6d6           | +1             |                   |
+| 7     | 7d6           | +1             | +1 Cualquiera     |
+| 8     | 8d6           | +1             |                   |
+| 9     | 9d6           | +1             |                   |
+| 10    | 10d6          | +2             | +1 Cualquiera     |
 
-#### Parciales Guerrero / Parciales Wise
+#### Parciales Guerrero / Parciales Sabio
 
-| Level | Hit Dice | Attack Bonus | Foco Picks           |
-| ----- | -------- | ------------ | -------------------- |
-| 1     | 1d6+2    | +1           | + 1 Guerrero + 1 Any |
-| 2     | 2d6+4    | +2           | + 1 Any              |
-| 3     | 3d6+6    | +2           |                      |
-| 4     | 4d6+8    | +3           |                      |
-| 5     | 5d6+10   | +4           | +1 Any               |
-| 6     | 6d6+12   | +5           |                      |
-| 7     | 7d6+14   | +5           | +1 Any               |
-| 8     | 8d6+16   | +6           |                      |
-| 9     | 9d6+18   | +6           |                      |
-| 10    | 10d6+20  | +7           | +1 Any               |
+| Nivel | Dado de Golpe | Bono de Ataque | Elección de Focos           |
+| ----- | ------------- | -------------- | --------------------------- |
+| 1     | 1d6+2         | +1             | + 1 Guerrero + 1 Cualquiera |
+| 2     | 2d6+4         | +2             | + 1 Cualquiera              |
+| 3     | 3d6+6         | +2             |                             |
+| 4     | 4d6+8         | +3             |                             |
+| 5     | 5d6+10        | +4             | +1 Cualquiera               |
+| 6     | 6d6+12        | +5             |                             |
+| 7     | 7d6+14        | +5             | +1 Cualquiera               |
+| 8     | 8d6+16        | +6             |                             |
+| 9     | 9d6+18        | +6             |                             |
+| 10    | 10d6+20       | +7             | +1 Cualquiera               |
 
-#### Example Art Progressions For Different Types of Wise
+#### Example Art Progressions For Different Types of Sabio
 
-| Level | Mundane Priest            | Witch                               | Seer                   | Esoteric |
-| ----- | ------------------------- | ----------------------------------- | ---------------------- | -------- |
-| 1     | Holy Sanctity             | Dread Awe                           | Erudite or Folk-Friend | Any Art  |
-| 2     | Dread Awe or Folk-Friend  | Any Curse or Blessing               | Any Divination         |          |
-| 3     |                           |                                     |                        | Any Art  |
-| 4     | Skilled or Erudite        | Healer or Any Curse or Blessing     | Any Divination         |          |
-| 5     | Personal Impunity         | Any Divination                      | Any Divination         | Any Art  |
-| 6     | Elite Ties or Folk-Friend | Skilled                             | Skilled or Elite Ties  |          |
-| 7     |                           |                                     |                        | Any Art  |
-| 8     | Any General Art           | Any Divination or Curse or Blessing | Skilled or Elite Ties  |          |
-| 9     |                           |                                     |                        | Any Art  |
-| 10    | Any General Art           | Any Curse or Blessing               | Any Divination         |          |
+| Nivel | Mundane Priest            | Witch                                      | Seer                   | Esoteric       |
+| ----- | ------------------------- | ------------------------------------------ | ---------------------- | -------------- |
+| 1     | Holy Sanctity             | Dread Awe                                  | Erudite or Folk-Friend | Cualquiera Art |
+| 2     | Dread Awe or Folk-Friend  | Cualquiera Curse or Blessing               | Cualquiera Divination  |                |
+| 3     |                           |                                            |                        | Cualquiera Art |
+| 4     | Skilled or Erudite        | Curandero or Cualquiera Curse or Blessing  | Cualquiera Divination  |                |
+| 5     | Personal Impunity         | Cualquiera Divination                      | Cualquiera Divination  | Cualquiera Art |
+| 6     | Elite Ties or Folk-Friend | Skilled                                    | Skilled or Elite Ties  |                |
+| 7     |                           |                                            |                        | Cualquiera Art |
+| 8     | Cualquiera General Art    | Cualquiera Divination or Curse or Blessing | Skilled or Elite Ties  |                |
+| 9     |                           |                                            |                        | Cualquiera Art |
+| 10    | Cualquiera General Art    | Cualquiera Curse or Blessing               | Cualquiera Divination  |                |
 
 ## Focos
 
 Focos are special talents that a PC can possess.
 They aren't as powerful as Edges, but a PC will develop more of them over time.
-Any PC can select any Foco, barring a few with specific requirements; they do not need to fit the class they selected.
+Cualquiera PC can select any Foco, barring a few with specific requirements; they do not need to fit the class they selected.
 So long as the player can explain how or why they acquired the talent they can have it.
 
 Focos usually come in two levels, though some have only one.
@@ -2820,21 +2822,21 @@ Others might be added to support particular campaigns.
 
 You are keenly aware of your surroundings y virtually impossible to take unaware.
 
-Level 1: Gain Descubrir as a bonus habilidad.
+Nivel 1: Gain Descubrir as a bonus habilidad.
 You cannot be surprised, nor can others use the Ataque de Ejecución option on you.
 If the GM rolls iniciativa by sides, you can add a +1 bonus to your side's iniciativa roll, though multiple Alert PJs don't stack this bonus.
 If you roll iniciativa individually, you can roll it twice y take the better result.
 
-Level 2: You always act first in a combate ronda unless someone else involved is also this Alert.
+Nivel 2: You always act first in a combate ronda unless someone else involved is also this Alert.
 
 #### Magia Con Armadura
 
 Usable only by Mago heroes who would otherwise be prevented from casting spells or using artes while armored, this Foco reflects special training in channeling magic through the hindering materials of conventional armor.
 
-Level 1: You can cast spells or use artes while wearing armor that has an Impedimenta value of no more than two.
+Nivel 1: You can cast spells or use artes while wearing armor that has an Impedimenta value of no more than two.
 You can use a shield while casting, provided your other hand is empty for gesturing.
 
-Level 2: You can cast spells while wearing armor of any Impedimenta.
+Nivel 2: You can cast spells while wearing armor of any Impedimenta.
 You've also learned to cast spells while both your hands are full, though not bound.
 
 #### Maestro de Armas
@@ -2843,11 +2845,11 @@ You have an unusual competence with thrown weapons y melee attacks.
 This Foco' benefits do not apply to unarmed attacks or nonthrown projectile weapons.
 This Foco' bonuses also don't stack with Deadeye or other Focos that add a habilidad's level to your damage or Shock.
 
-Level 1: Gain Cortar as a bonus habilidad.
+Nivel 1: Gain Cortar as a bonus habilidad.
 You can Ready a Guardado melee or thrown weapon as an Instantánea action.
 You may add your Cortar habilidad level to a melee or thrown weapon's damage roll or Shock damage, assuming it has any to begin with.
 
-Level 2: The Shock from your melee attacks always treats the target as if they have CA 10.
+Nivel 2: The Shock from your melee attacks always treats the target as if they have CA 10.
 Gain a +1 bonus to hit with all thrown or melee attacks.
 
 #### Artesano
@@ -2855,12 +2857,12 @@ Gain a +1 bonus to hit with all thrown or melee attacks.
 You have remarkable gifts as a crafter y can often improvise techniques even in fields unrelated to your usual background.
 You are able to create mods for equipo even if you are not an Experto.
 
-Level 1: Gain Fabricar as a bonus habilidad.
+Nivel 1: Gain Fabricar as a bonus habilidad.
 Your Fabricar habilidad is treated as one level higher, up to a maximum of 5, for purposes of crafting y maintaining mods.
 Mods you build require one fewer unit of arcane salvage, down to a minimum of one.
 Your Fabricar habilidad is applicable to any normal crafting profession's work, allowing you to fashion their wares without penalty.
 
-Level 2: The first mod you add to an item requires no Maintenance y only half the silver piece cost usually required.
+Nivel 2: The first mod you add to an item requires no Maintenance y only half the silver piece cost usually required.
 This benefit is in addition to the benefits of installing a mod in masterwork gear you build.
 You automatically succeed at any attempt to build masterwork gear, y once per month you can reduce a created mod's salvage cost by one further unit, down to a minimum of zero.
 
@@ -2868,11 +2870,11 @@ You automatically succeed at any attempt to build masterwork gear, y once per mo
 
 You are practiced at sudden murder, y have certain advantages in carrying out an Ataque de Ejecución.
 
-Level 1: Gain Sigilo as a bonus habilidad.
+Nivel 1: Gain Sigilo as a bonus habilidad.
 You can conceal an object no larger than a knife from anything less invasive than a strip search.
 You can draw or produce this object as an Rápida action, y your point-blank thrown or melee attacks made during a sorpresa ronda with it cannot miss the target.
 
-Level 2: You can take a Acción de Movimiento on the same ronda as you make an Ataque de Ejecución, closing rapidly with a target before you attack.
+Nivel 2: You can take a Acción de Movimiento on the same ronda as you make an Ataque de Ejecución, closing rapidly with a target before you attack.
 You may split this Acción de Movimiento when making an Ataque de Ejecución, taking part of it before you murder your target y part of it afterwards.
 This movement happens too quickly to alert a victim or to be hindered by bodyguards.
 
@@ -2883,12 +2885,12 @@ At level 1, this is a knack of charm y personal magnetism, while level 2 might s
 Where this Foco refers to followers, it means PNJs who have voluntarily chosen to be in your service.
 PJs never count as followers.
 
-Level 1: Gain Liderar as a bonus habilidad.
+Nivel 1: Gain Liderar as a bonus habilidad.
 Once per día, you can make a request from an PNJ who is not openly hostile to you, rolling a Cha/Liderar prueba de habilidad at a difficulty of the PNJ's Moral score.
 If you succeed, they will comply with the request, provided it is not significantly harmful or extremely uncharacteristic.
 
-Level 2: Those who follow you are fired with confidence.
-Any PNJ being directly led by you gains a Moral y hit roll bonus equal to your Liderar habilidad y a +1 bonus on all pruebas de habilidad.
+Nivel 2: Those who follow you are fired with confidence.
+Cualquiera PNJ being directly led by you gains a Moral y hit roll bonus equal to your Liderar habilidad y a +1 bonus on all pruebas de habilidad.
 Your followers y henchmen will not act against your interests unless under extreme pressure.
 
 #### Combate Cerrado
@@ -2896,11 +2898,11 @@ Your followers y henchmen will not act against your interests unless under extre
 You've had all too much practice at close-in fighting y desperate struggles with drawn blades.
 You're extremely skilled at avoiding injury in melee combate, y at level 2 you can dodge through a melee scrum without fear of being knifed in passing.
 
-Level 1: Gain any combate habilidad as a bonus habilidad.
+Nivel 1: Gain any combate habilidad as a bonus habilidad.
 You can use knifesized thrown weapons in melee without suffering penalties for the proximity of melee attackers.
 You ignore Shock damage from melee assailants, even if you're unarmored at the time, but invoking this benefit disrupts any lanzar conjuros you might do that ronda due to the need for violently active evasion.
 
-Level 2: The Shock damage from your melee attacks treats all targets as if they were CA 10.
+Nivel 2: The Shock damage from your melee attacks treats all targets as if they were CA 10.
 The Retirada de Combate combate action is treated as an Rápida action for you y can be performed freely.
 
 #### Conectado
@@ -2908,11 +2910,11 @@ The Retirada de Combate combate action is treated as an Rápida action for you y
 You're remarkably gifted at making friends y forging ties with the people around you.
 Wherever you go, you always seem to know somebody useful to your ends.
 
-Level 1: Gain Contactos as a bonus habilidad.
+Nivel 1: Gain Contactos as a bonus habilidad.
 If you've spent at least a week in a not-entirely-hostile location, you'll have built a web of contacts willing to do favors for you that are no more than mildly illegal.
 You can call on one favor per game día y the GM decides how far they'll go for you.
 
-Level 2: Once per game session, if it's not entirely implausible, you meet someone you know who is willing to do modest favors for you.
+Nivel 2: Once per game session, if it's not entirely implausible, you meet someone you know who is willing to do modest favors for you.
 You can decide when y where you want to meet this person, but the GM decides who they are y what they can do for you.
 
 #### Culturizado
@@ -2920,23 +2922,23 @@ You can decide when y where you want to meet this person, but the GM decides who
 Through wide travel, careful observation, or extensive study, you've obtained a wide experience of the cultures of your region y an ability to navigate their customs, laws, y languages.
 You know what to do y say to impress others with the reasonableness of your wishes.
 
-Level 1: Gain Contactos as a bonus habilidad.
+Nivel 1: Gain Contactos as a bonus habilidad.
 You can fluently speak all the common languages of your native region y convey at least basic information in the uncommon or esoteric ones.
 You can learn a new language with only a week's practice with a native speaker.
 Once per game día, your polished ways automatically gain a minor favor from an PNJ that would not put them to significant expense or risk, assuming the PNJ isn't hostile to you.
 
-Level 2: Once per game session, reroll a failed social prueba de habilidad as you use your cultural knowledge to push your interlocutor toward the desired result.
+Nivel 2: Once per game session, reroll a failed social prueba de habilidad as you use your cultural knowledge to push your interlocutor toward the desired result.
 
 #### Difícil de Matar
 
 You are surprisingly hard to kill.
 You can survive injuries or bear up under stresses that would incapacitate a less determined hero.
 
-Level 1: You gain an extra 2 maximum hit points per level.
+Nivel 1: You gain an extra 2 maximum hit points per level.
 This bonus applies retroactively if you take this Foco after first level.
 You automatically stabilize if Herido Mortalmente, provided you have not been incinerated, dismembered, or otherwise torn apart.
 
-Level 2: The first time each día that you are reduced to zero hit points by an injury, you instead survive with one hit point remaining.
+Nivel 2: The first time each día that you are reduced to zero hit points by an injury, you instead survive with one hit point remaining.
 This ability can't save you from large-scale, instantly-lethal trauma.
 
 #### Puntería Mortal
@@ -2945,12 +2947,12 @@ You have a gift with ranged weapons.
 While this talent most commonly applies to bows, it is also applicable to thrown weapons or other ranged weapons that can be used with the Disparar habilidad.
 For thrown weapons, you can't use the benefits of the Armsmaster Foco at the same time as Deadeye.
 
-Level 1: Gain Disparar as a bonus habilidad.
+Nivel 1: Gain Disparar as a bonus habilidad.
 You can Ready a Guardado ranged weapon as an Instantánea action.
 You may use a bow or two-handed ranged weapon even when an enemy is within melee range, albeit at a -4 hit penalty.
 You may add your Disparar habilidad level to a ranged weapon's damage roll.
 
-Level 2: You can reload crossbows or other slow-loading weapons as an Rápida action, provided they don't take more than a ronda to reload.
+Nivel 2: You can reload crossbows or other slow-loading weapons as an Rápida action, provided they don't take more than a ronda to reload.
 You can use ranged weapons of any size in melee without penalty.
 Once per escena, as an Rápida action when target shooting at an inanimate, non-creature target, you automatically hit unless you roll a 2 on your Disparar prueba de habilidad or the shot is physically impossible.
 
@@ -2959,11 +2961,11 @@ Once per escena, as an Rápida action when target shooting at an inanimate, non-
 You have an uncanny ability to sniff out traders y find good deals, licit or otherwise.
 Even those who might not normally be disposed to bargain with you can sometimes be persuaded to pause y negotiate, if you have something they want.
 
-Level 1: Gain Comercio as a bonus habilidad.
+Nivel 1: Gain Comercio as a bonus habilidad.
 With a half hour of effort you can find a buyer or seller for any good or service that can be traded in the community, legal or otherwise.
 Finding a marginally possible service, like an assassin willing y able to target a king, or some specific precious ancient artifact, may require an adventure if the GM allows it at all.
 
-Level 2: Once per session, target a sentient who is not just then trying to kill you or your allies y make a request of it that it can comprehend.
+Nivel 2: Once per session, target a sentient who is not just then trying to kill you or your allies y make a request of it that it can comprehend.
 If it's at all plausible for it to make such terms, it will do so for a price or favor it thinks you can grant, though the price for significant favors might be dear.
 
 #### Atributo Desarrollado
@@ -2972,7 +2974,7 @@ Your hero has a remarkable degree of development to one or more of their attribu
 This may be derived from an eldritch bloodline, native brilliance, or sheer, stubborn determination.
 This Foco cannot be taken by heroes with the Mago or Parciales Mago classes.
 
-Level 1: Choose an attribute; its modifier is increased by +1, up to a maximum of +3.
+Nivel 1: Choose an attribute; its modifier is increased by +1, up to a maximum of +3.
 The actual score does not change, but the modifier increases, y may increase again if later advancement improves the attribute enough.
 You can choose this Foco more than once to improve different attributes.
 
@@ -2981,11 +2983,11 @@ You can choose this Foco more than once to improve different attributes.
 Your habilidad at personal negotiations is enormous y uncanny.
 Some might even think it supernatural in nature.
 
-Level 1: Gain Convencer as a bonus habilidad.
+Nivel 1: Gain Convencer as a bonus habilidad.
 You speak all the languages common to your region of the world y can learn new ones to a workable level in a week, becoming fluent in a month.
 Reroll 1s on any prueba de habilidad dice related to negotiation or diplomacy.
 
-Level 2: Once per día, silently consecrate a bargain; the target must make a Mental save to break the deal unless their life or something they love as much is imperiled by it.
+Nivel 2: Once per día, silently consecrate a bargain; the target must make a Mental save to break the deal unless their life or something they love as much is imperiled by it.
 Most PNJs won't even try to break it.
 The deal must be for something specific y time-limited, y not an open-ended bargain.
 
@@ -2993,12 +2995,12 @@ The deal must be for something specific y time-limited, y not an open-ended barg
 
 You have an unusual gift for saving Herido Mortalmente allies y quickening the natural recovery of the wounded in your care.
 
-Level 1: Gain Curar as a bonus habilidad.
+Nivel 1: Gain Curar as a bonus habilidad.
 You may attempt to stabilize one Herido Mortalmente adjacent person per ronda as an Rápida action.
 When rolling Curar pruebas de habilidad, roll 3d6 y drop the lowest die.
 You heal twice as many hit points as usual when applying first aid after a battle.
 
-Level 2: Your curative gifts count as magical healing.
+Nivel 2: Your curative gifts count as magical healing.
 You can heal 1d6+Curar habilidad in damage to an adjacent wounded ally as a Acción Principal, potentially reviving them without any lingering Frailty.
 Each such application of healing adds 1 Estrés Corporal to the target, y the gift cannot be used on targets already at their maximum Estrés Corporal.
 
@@ -3011,14 +3013,14 @@ Henchmen are not "important" people in their society, y are usually marginal sor
 
 You can use more conventional pay or inducements to acquire additional henchmen, but these extra hirelings are no more loyal or competent than your pay y treatment can purchase.
 
-Level 1: Gain Liderar as a bonus habilidad.
+Nivel 1: Gain Liderar as a bonus habilidad.
 You can acquire henchmen within 24 hours of arriving in a community, assuming anyone is suitable hench material.
 These henchmen will not fight except to save their own lives, but will escort you on adventures y risk great danger to help you.
 Most henchmen will have the combate statistics of a normal adult from their culture.
 You can have one henchmen at a time for every three personaje levels you have, rounded up.
 You can release henchmen with no hard feelings at any plausible time y pick them back up later should you be without a current henchman.
 
-Level 2: Your henchmen are remarkably loyal y determined, y will fight for you against anything but clearly overwhelming odds.
+Nivel 2: Your henchmen are remarkably loyal y determined, y will fight for you against anything but clearly overwhelming odds.
 Whether through natural competence or their devotion to you, they're treated as 2 DG combatants from their culture.
 You can make faithful henchmen out of skilled y highly-capable PNJs, but this requires that you actually have done them some favor or help that would reasonably earn such fierce loyalty.
 
@@ -3027,9 +3029,9 @@ You can make faithful henchmen out of skilled y highly-capable PNJs, but this re
 Whether through uncanny reflexes, remarkable luck, supernatural heritage, or magical talent, you have natural defenses equivalent to high-quality armor.
 The benefits of this Foco don't stack with armor, though Destreza or shield modifiers apply.
 
-Level 1: You have an innate Clase de Armadura of 15 plus half your personaje level, rounded up.
+Nivel 1: You have an innate Clase de Armadura of 15 plus half your personaje level, rounded up.
 
-Level 2: Once per día, as an Instantánea action, you can shrug off any single weapon attack or physical trauma inflicted by a foe.
+Nivel 2: Once per día, as an Instantánea action, you can shrug off any single weapon attack or physical trauma inflicted by a foe.
 Environmental damage, falling damage, or other harm that couldn't be forfended by strong armor cannot be resisted this way.
 
 #### Impostor
@@ -3037,12 +3039,12 @@ Environmental damage, falling damage, or other harm that couldn't be forfended b
 You are exceedingly skilled at presenting yourself as something you are not, including disguises, voice mimicry, y lightning-fast wardrobe changes.
 Some impostors rely on the acting habilidades of Interpretación, while others lean more to the nefarious tricks of Sigilo.
 
-Level 1: Gain Interpretación or Sigilo as a bonus habilidad.
+Nivel 1: Gain Interpretación or Sigilo as a bonus habilidad.
 Once per escena, reroll any failed prueba de habilidad or tirada de salvación related to maintaining an imposture or disguise.
 Create one false identity of no great social importance; you can flawlessly pretend to be that person, such that only extremely persuasive proof can connect you with it.
 You can change this identity with a week's worth of effort in building a new one.
 
-Level 2: You can alter your clothing y armor such that a single Acción Principal lets you swap between any of three chosen appearances.
+Nivel 2: You can alter your clothing y armor such that a single Acción Principal lets you swap between any of three chosen appearances.
 In addition to your original false identity, you can establish a new false identity in each city or significant community you spend at least a día in.
 
 #### Suerte
@@ -3050,10 +3052,10 @@ In addition to your original false identity, you can establish a new false ident
 Some fund of remarkable luck has preserved your life at least once in the past, y continues to give you an edge in otherwise hopeless situations.
 This luck does not favor the already-blessed; this Foco can only be taken by a PC with at least one attribute modifier of -1 or less.
 
-Level 1: Once per week, a blow or effect that would otherwise have left you killed, mortally wounded, or rendered helpless somehow fails to connect or affect you.
+Nivel 1: Once per week, a blow or effect that would otherwise have left you killed, mortally wounded, or rendered helpless somehow fails to connect or affect you.
 You make any rolls related to games of chance twice, taking the better roll.
 
-Level 2: Once per session, in a situation of need or peril, you can trust to your luck y roll 1d6.
+Nivel 2: Once per session, in a situation of need or peril, you can trust to your luck y roll 1d6.
 On a 2 or more, something fortunate will happen to further your goal, provide an escape from immediate peril, or otherwise give you an advantage you need, if not immediate victory.
 On a 1, the situation will immediately grow much worse, as the GM sees fit.
 
@@ -3063,11 +3065,11 @@ Something about your hero interferes with easy use of magic on them.
 It may be a strangely powerful birth blessing, a particular supernatural bloodline, or simple occult incompatibility.
 This Foco cannot be taken by Mages or Parciales Mages.
 
-Level 1: You y all allies within twenty feet gain a +2 bonus to all tiradas de salvación against magical effects.
+Nivel 1: You y all allies within twenty feet gain a +2 bonus to all tiradas de salvación against magical effects.
 As an Rápida action, you can feel the presence or use of magic within twenty feet of you, though you can't discern details about it or the specific source.
 The first failed tirada de salvación against a magical effect you suffer in a día is turned into a success.
 
-Level 2: Once per día, as an Instantánea action, you are simply not affected by an unwanted magical effect or supernatural monstrous ability, even if it wouldn't normally allow a tirada de salvación.
+Nivel 2: Once per día, as an Instantánea action, you are simply not affected by an unwanted magical effect or supernatural monstrous ability, even if it wouldn't normally allow a tirada de salvación.
 Immunity to a persistent effect lasts for the rest of the escena.
 
 #### Envenenador
@@ -3078,13 +3080,13 @@ Blade venoms take a Acción Principal to apply y last for ten minutes or until a
 Detecting poisoned food is a Sab/Descubrir prueba de habilidad against 10, or 12 if the diner's not a noble or otherwise normally wary of poison.
 One dose can poison up to a half-dozen diners.
 
-Level 1: Gain Curar as a bonus habilidad.
+Nivel 1: Gain Curar as a bonus habilidad.
 Gain a reroll on any failed tirada de salvación versus poison.
 Your toxins inflict 2d6 damage plus your level on a hit or Shock, with a Física save for half.
 Your incapacitating or hallucinogenic toxins do the same, but those reduced to zero hit points are simply incapacitated for an hour.
 
-Level 2: You are immune to poison y can apply a universal antidote to any poisoned ally as a Acción Principal.
-Any attempt to detect or save against your poisons takes a penalty equal to your Curar habilidad.
+Nivel 2: You are immune to poison y can apply a universal antidote to any poisoned ally as a Acción Principal.
+Cualquiera attempt to detect or save against your poisons takes a penalty equal to your Curar habilidad.
 Your ingested poisons count as an Ataque de Ejecución against unsuspecting targets, with Curar used for the Física tirada de salvación penalty y 1d6 damage per level done on a success.
 Such poisons can be non-lethal at your discretion.
 
@@ -3094,21 +3096,21 @@ You have a passing acquaintance with a vast variety of practical habilidades y p
 Note that the phantom habilidad levels granted by this Foco don't stack with normal habilidad levels or give a habilidad purchase discount.
 Only Expertos or Parciales Expertos can take this Foco.
 
-Level 1: Gain any one bonus habilidad.
+Nivel 1: Gain any one bonus habilidad.
 You treat all non-combate habilidades as if they were at least level-0 for purposes of pruebas de habilidad, even if you lack them entirely.
 
-Level 2: You treat all non-combate habilidades as if they were at least level-1 for purposes of pruebas de habilidad.
+Nivel 2: You treat all non-combate habilidades as if they were at least level-1 for purposes of pruebas de habilidad.
 
 #### Jinete
 
 Anyone with any level of Montar habilidad can fight competently on horseback or keep their mount healthy.
 You have an almost supernatural bond with your steeds, however, y can push them beyond normal limits.
 
-Level 1: Gain Montar as a bonus habilidad.
+Nivel 1: Gain Montar as a bonus habilidad.
 Your steeds all count as Moral 12 in battle, use your CA if it's higher than theirs, y can travel 50% further in a día than normal for their kind.
 You can intuitively communicate with riding beasts, gaining as much information from it as its intellect can convey.
 
-Level 2: Once per escena, negate a successful attack against your steed as an Instantánea action.
+Nivel 2: Once per escena, negate a successful attack against your steed as an Instantánea action.
 Once per escena, reroll any failed Montar prueba de habilidad.
 You can telepathically send y receive simple warnings, thoughts, y commands to y from your steed so long as it's within two hundred feet.
 You can so bond with one steed at a time, taking an hour to do so.
@@ -3118,10 +3120,10 @@ You can so bond with one steed at a time, taking an hour to do so.
 You're extremely dangerous to enemies around you.
 The ferocity of your melee attacks stresses y distracts enemies even when your blows don't draw blood.
 
-Level 1: Gain Golpear or Cortar as a bonus habilidad.
+Nivel 1: Gain Golpear or Cortar as a bonus habilidad.
 The Shock damage of your weapon treats all targets as if they were CA 10, assuming your weapon is capable of harming the target in the first place y the target is not immune to Shock.
 
-Level 2: In addition, you gain a +2 bonus to the Shock damage rating of all melee weapons y unarmed attacks that do Shock.
+Nivel 2: In addition, you gain a +2 bonus to the Shock damage rating of all melee weapons y unarmed attacks that do Shock.
 As usual, regular hits never do less damage than this Shock would do on a miss.
 
 #### Puntería de Francotirador
@@ -3129,10 +3131,10 @@ As usual, regular hits never do less damage than this Shock would do on a miss.
 You are an expert at placing a thrown knife or arrow on an unsuspecting target.
 These special benefits only apply when making an Ataque de Ejecución with a bow, arcabuz, or thrown weapon.
 
-Level 1: Gain Disparar as a bonus habilidad.
+Nivel 1: Gain Disparar as a bonus habilidad.
 When making a prueba de habilidad for a ranged Ataque de Ejecución or target shooting, roll 3d6 y drop the lowest die.
 
-Level 2: You don't miss ranged Execution Attacks.
+Nivel 2: You don't miss ranged Execution Attacks.
 A target hit by one takes a -4 penalty on the Física tirada de salvación to avoid immediate mortal injury.
 Even if the save is successful, the target takes double the normal damage inflicted by the attack.
 
@@ -3153,24 +3155,24 @@ You are remarkably talented at a particular habilidad.
 Whether a marvelous cat burglar, a famed athlete, a brilliant scholar, or some other savant, your expertise is extremely reliable.
 You may take this Foco more than once for different habilidades.
 
-Level 1: Gain any habilidad as a bonus, except for Magia, Cortar, Disparar, or Golpear.
+Nivel 1: Gain any habilidad as a bonus, except for Magia, Cortar, Disparar, or Golpear.
 Roll 3d6 y drop the lowest die for all pruebas de habilidad in this habilidad.
 
-Level 2: Roll 4d6 y drop the two lowest dice for all pruebas de habilidad in this habilidad.
+Nivel 2: Roll 4d6 y drop the two lowest dice for all pruebas de habilidad in this habilidad.
 
 #### Espíritu familiar
 
 You have a minor spirit, devil, construct, magical beast, or other creature as a devoted companion.
 While its talentos are limited, it is absolutely loyal to you.
 
-Level 1: Choose a form for your familiar no smaller than a cat nor larger than a human.
+Nivel 1: Choose a form for your familiar no smaller than a cat nor larger than a human.
 It has the traits y talentos of an entity created by Calculation of the Evoked Servitor but may be summoned or dismissed as a Acción Principal, appearing within melee range of its owner.
 It cannot carry objects with it during its vanishment aside from the clothing natural to its shape.
 It has no need for food, water, or sleep.
 If killed, it vanishes y cannot be re-summoned for 24 hours.
 Once per día, it can refresh one point of Committed Effort for you.
 
-Level 2: Pick two benefits from the list below for your familiar.
+Nivel 2: Pick two benefits from the list below for your familiar.
 This level may be taken more than once, adding two additional options each time.
 
 - It has hit points equal to three times your level - It gains the ability to attack with a hit bonus equal to half your level, rounded up, doing 1d8 damage on a hit with no Shock - It gains a +1 prueba de habilidad bonus y can apply it to a range of situations equivalent to one normal human background - It gains another shape of your choice which it can adopt or discard as an Rápida action - It can hover or fly at its usual rango de movimiento - It can communicate freely with others in any language you know
@@ -3180,14 +3182,14 @@ This level may be taken more than once, adding two additional options each time.
 You have uncommon expertise in handling traps y snares, both mundane ones y the magical perils sometimes found in dungeons or the lairs of sorcerers.
 You know how to improvise traps with materials you easily carry.
 
-Level 1: Gain Descubrir as a bonus habilidad.
+Nivel 1: Gain Descubrir as a bonus habilidad.
 Once per escena, reroll any failed tirada de salvación or prueba de habilidad related to traps or snares.
 Given five minutes of work you can trap a portal, container, passageway, or other relatively narrow space with foot snares, caltrops, toxic needles, or other hazards.
 Non-lethal traps cause the first victim to trigger it to lose a ronda of acciones while dangerous ones inflict 1d6 damage plus twice the personaje's level, with an appropriate tirada de salvación for half.
 Only one such improvised trap can be maintained at a time.
 More fearsome traps may be laid with congenial circumstances y the GM's permission.
 
-Level 2: You know secrets for unraveling even magical traps or arcane hazards that would normally require a wizard to dispel them.
+Nivel 2: You know secrets for unraveling even magical traps or arcane hazards that would normally require a wizard to dispel them.
 Once per escena, your efforts count as an Extirpate Arcana spell against the trap or hazard, cast as if a Mago of twice your level, with any relevant prueba de habilidad being Int/Descubrir or Des/Descubrir.
 This ability can be used against any stationary magical effect that's susceptible to being dispelled by Extirpate Arcana.
 
@@ -3196,14 +3198,14 @@ This ability can be used against any stationary magical effect that's susceptibl
 Your empty hands are more dangerous than swords in the grip of the less gifted.
 Your unarmed attacks are counted as melee weapons when it comes to binding up opponents wielding bows y similar ranged long arms, though you need at least one hand free to do so.
 
-Level 1: Gain Golpear as a bonus habilidad.
+Nivel 1: Gain Golpear as a bonus habilidad.
 Your unarmed attacks become more dangerous as your Golpear habilidad increases.
 At level-0, they do 1d6 damage.
 At level-1, they do 1d8 damage.
 At level-2 they do 1d10, level-3 does 1d12, y level-4 does 1d12+1.
 At Golpear-1 or better, they have the Shock quality equal to your Golpear habilidad against CA 15 or less.
 
-Level 2: Even on a miss with a Golpear attack, you do an unmodified 1d6 damage, plus any Shock that the blow might inflict on the target.
+Nivel 2: Even on a miss with a Golpear attack, you do an unmodified 1d6 damage, plus any Shock that the blow might inflict on the target.
 
 #### Regalo Único
 
@@ -3220,26 +3222,26 @@ As with any power, the group should be willing to reconsider the gift if it turn
 You have a striking ability to charm y pacify people y creatures you've just met.
 Once they get to know you, however, their opinions are more likely to be based on experience; this Foco works only once on a target.
 
-Level 1: Reacción rolls made by those the party meets are given a +1 bonus so long as you are present, whether or not you do the talking.
+Nivel 1: Reacción rolls made by those the party meets are given a +1 bonus so long as you are present, whether or not you do the talking.
 Even hostile encountered beings will usually give the party a ronda to parley before attacking unless they're in ambush or have a clear reason for immediate violence.
 
-Level 2: Once per game session, when a reaction roll is made, cause the subject to be as friendly y helpful to you y your party as it's plausibly possible for them to be.
+Nivel 2: Once per game session, when a reaction roll is made, cause the subject to be as friendly y helpful to you y your party as it's plausibly possible for them to be.
 It's up to the GM to decide why the creature becomes so; it might be mistaken about your nature, or find you hilarious, or perhaps want a favor from you y your allies.
 
 #### Asalto Torbellino
 
 You are a frenzy of bloody havoc in melee combate, y can hack down numerous lesser foes in close combate… assuming you survive being surrounded.
 
-Level 1: Gain Cortar as a bonus habilidad.
+Nivel 1: Gain Cortar as a bonus habilidad.
 Once per escena, as an Rápida action, apply your Shock damage to all foes within melee range, assuming they're susceptible to your Shock.
 
-Level 2: The first time you kill someone in a ronda with a normal attack, either with its rolled damage on a hit or with the Shock damage it inflicts, instantly gain a second attack on any target within range using any Ready weapon you have.
+Nivel 2: The first time you kill someone in a ronda with a normal attack, either with its rolled damage on a hit or with the Shock damage it inflicts, instantly gain a second attack on any target within range using any Ready weapon you have.
 
 #### Sangre Xeno
 
 You have been both blessed y cursed by some exotic supernatural or alien bloodline.
 
-Level 1: Choose one set of benefits from the list below to reflect your alien heritage.
+Nivel 1: Choose one set of benefits from the list below to reflect your alien heritage.
 Other gifts may exist.
 
 - You are immune to heat damage y can breathe y see through smoke without hindrance.
@@ -3254,13 +3256,13 @@ Other gifts may exist.
 You are a bodyguard, shieldbearer, or other gifted defender of others, accustomed to the roil of bloody battle y desperate struggle.
 You have an exceptional ability to shield your allies from the attacks of those who would slay them.
 
-Level 1: Gain Cortar or Golpear as a bonus habilidad.
+Nivel 1: Gain Cortar or Golpear as a bonus habilidad.
 Gain a +2 on all pruebas de habilidad for the Screen Ally combate action.
 You can screen against one more attacker per ronda than your habilidad would normally allow.
 Once per ronda, you can Screen Ally against even intangible spells or magical attacks or bodily shield them from an area-effect explosion or magic.
 Such attempts require the usual successful opposing prueba de habilidad, with the assailant using their Magia habilidad.
 
-Level 2: The first Screen Ally prueba de habilidad you make in a ronda is always successful.
+Nivel 2: The first Screen Ally prueba de habilidad you make in a ronda is always successful.
 Gain +2 CA while screening someone.
 You can screen against foes as large as ogres or oxen.
 

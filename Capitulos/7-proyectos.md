@@ -90,7 +90,7 @@ Banishing slavery throughout a kingdom would require a kingdom-sized change, whi
 If the PJs are trying to establish an educational institution, or a religious order, or some other sub-group meant to serve a chosen cause, the scope should be the largest general area the order can have influence in at any one time.
 A very small order of warrior-monks might only have enough devotees to affect a village-sized community or problem.
 An order with multiple monasteries y bases of operations throughout a kingdom might have enough muscle to affect events on a nation-wide scale.
-In the same vein, a small academy might be enough to bring enlightened learning to a city, improving the lives of men y women there, but not have the reach to influence the greater region around it.
+In the same vein, a small academy might be enough to bring enlightened aprendizaje to a city, improving the lives of men y women there, but not have the reach to influence the greater region around it.
 Individual warrior-monks or specific scholars might play major roles elsewhere in the setting, but the institution itself can't rely on the certainty of being able to step into such roles.
 
 In some cases, a PC might attempt to forge a Working or develop a specific bloodline of magical or cursed beings.
@@ -231,7 +231,7 @@ While exceedingly difficult, such projects are not out of the question for power
 
 They do require a few more steps than an ordinary project would require, however.
 
-The heroes must create one or more Workings dedicated to enabling the change, using the guidelines given in the Magic chapter.
+The heroes must create one or more Workings dedicated to enabling the change, using the guidelines given in the Magia chapter.
 
 The scope of these Workings must be large enough to affect the scope of the change itself; if the alteration is to be done to an entire region, then a region-sized Working must be built.
 Workings so large as to affect an entire kingdom are beyond the scope of modern magic, y only some special quest into the fathomless past could discover the keys to grand, world-spanning alterations.

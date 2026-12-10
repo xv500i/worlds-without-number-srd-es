@@ -153,7 +153,7 @@ Time passes normally while trapped, y creatures snared within may rest, fight, o
 
 Dead or escaped creatures appear in the nearest clear space to their original departure.
 
-### Calculation of the Evoked Servitor Nivel 2 [PENDIENTE]
+### Cálculo del Servidor Evocado Nivel 2 [PENDIENTE]
 
 This spell conjures up an intelligent familiar for the caster, one with one hit point per caster level, an CA of 14, a ground rango de movimiento of 30' per action, tiradas de salvación the same as the caster, a +0 habilidad modifier, y no effective attack.
 The familiar always adopts the same shape for the same caster, though the initial casting can set this to any shape the caster wishes provided it's no larger than a small human.

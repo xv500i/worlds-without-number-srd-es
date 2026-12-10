@@ -538,7 +538,7 @@ Liberating Song: You are immune to mind- or emotion-controlling effects.
 You can Commit Effort for the escena as an Instantánea action to grant any ally in range a Mental tirada de salvación to throw off such effects, assuming they allowed a save to begin with.
 If the second save is failed, this art cannot help them.
 
-Rally: Commit Effort for the día as a Acción Principal to exhort a wounded or fallen ally, removing any Frailty.
+Rally: Commit Effort for the día as a Acción Principal to exhort a wounded or fallen ally, removing any fragilidad.
 The target regains 2d6 plus your level in hit points, but you incur one Estrés Corporal.
 
 Soothe the Savage: Commit Effort for the día as a Acción Principal.
@@ -2807,471 +2807,486 @@ Only one war curse can be applied at a time.
 
 ## Focos
 
-Focos are special talents that a PC can possess.
-They aren't as powerful as Edges, but a PC will develop more of them over time.
-Cualquiera PC can select any Foco, barring a few with specific requirements; they do not need to fit the class they selected.
-So long as the player can explain how or why they acquired the talent they can have it.
+Los Focos son talentos especiales de los PC.
+Los PC pueden seleccionar cualquier Foco, exceptuando algunos que tienen requisitos.
+En cualquier caso, el jugador debe poder explicar como o porqué lo adquirieron.
 
-Focos usually come in two levels, though some have only one.
-The first time a Foco is chosen, the benefits of the first level are gained.
-The second time it's chosen, the benefits of the second level are added to those of the first.
+Los Focos suelen tener 2 niveles.
+La primera vez que elijas un foco, obtienes los beneficios del nivel 1.
+La segunda vez, añade los beneficios del nivel 2.
 
-A new personaje may choose one Foco of any kind.
-Warriors y Parciales Warriors may select another combate-related Foco, y Expertos y Parciales Expertos may select another non-combate-related Foco.
-If a Foco is ambiguous, the GM decides whether or not it falls into a particular category for the PC.
+Un nuevo personaje puede elegir un Foco de cualquier tipo.
+Los Guerreros pueden elegir un Foco extra relacionado con el combate y los Expertos pueden seleccionar otro foco extra no relacionado con el combate.
+Si un Foco no se puede clasificar claramente entre combate o no, el GM dedice.
 
 ### Lista de Focos
 
-The Focos below are common to most fantasy settings.
-Others might be added to support particular campaigns.
+Los Focos siguientes son adecuados para la mayoría de ambientaciones de fantasía.
+Puedes diseñar otros para dar soporte a campañas específicas.
 
 #### Alerta
 
-You are keenly aware of your surroundings y virtually impossible to take unaware.
+Eres consciente de lo que te rodea y dificil de coger desprevenido.
 
-Nivel 1: Gain Descubrir as a bonus habilidad.
-You cannot be surprised, nor can others use the Ataque de Ejecución option on you.
-If the GM rolls iniciativa by sides, you can add a +1 bonus to your side's iniciativa roll, though multiple Alert PJs don't stack this bonus.
-If you roll iniciativa individually, you can roll it twice y take the better result.
+Nivel 1: Obtienes Descubrir como una habilidad bonus.
+No te pueden sorprender ni tampoco usar un Ataque de ejecución sobre ti.
+Si el GM usa iniciativa por bandos, puedes añadir un bono de +1 a tu bando (no se apila con otros PJ con Alerta).
+Si se usa iniciativa individual, tira dos veces y coge el mejor resultado.
 
-Nivel 2: You always act first in a combate ronda unless someone else involved is also this Alert.
+Nivel 2: Siempre actúas primero a menos que se trate de otro PJ con Alerta.
 
 #### Magia Con Armadura
 
-Usable only by Mago heroes who would otherwise be prevented from casting spells or using artes while armored, this Foco reflects special training in channeling magic through the hindering materials of conventional armor.
+Solo para Magos que no podrían usar armadura y lanzar hechizos a la vez.
 
-Nivel 1: You can cast spells or use artes while wearing armor that has an Impedimenta value of no more than two.
-You can use a shield while casting, provided your other hand is empty for gesturing.
+Nivel 1: Puedes lanzar hechizos o usar artes mientras lleves armadura con una Impedimenta menor o igual a 2.
+Puedes usar escudo mientras lanzas hechizos siempre que tengas la otra mano libre para gesticular.
 
-Nivel 2: You can cast spells while wearing armor of any Impedimenta.
-You've also learned to cast spells while both your hands are full, though not bound.
+Nivel 2: Puedes lanzar hechizos o usar artes mientras lleves armadura.
+Puedes lanzar hechizos con las dos manos ocupadas mientras no estén atadas.
 
 #### Maestro de Armas
 
-You have an unusual competence with thrown weapons y melee attacks.
-This Foco' benefits do not apply to unarmed attacks or nonthrown projectile weapons.
-This Foco' bonuses also don't stack with Deadeye or other Focos that add a habilidad's level to your damage or Shock.
+Tienes una competencia sobresaliente con armas arrojadizas y ataques cuerpo a cuerpo.
+Este Foco no aplica para ataques desarmados o armas a distancia que no sean arrojadizas.
+Tampoco se puede combinar con Focos que añadan el nivel de habilidad al daño o al Shock.
 
-Nivel 1: Gain Cortar as a bonus habilidad.
-You can Ready a Guardado melee or thrown weapon as an Instantánea action.
-You may add your Cortar habilidad level to a melee or thrown weapon's damage roll or Shock damage, assuming it has any to begin with.
+Nivel 1: Obtienes Cortar como una habilidad bonus.
+Puedes preparar o guardar una arma cuerpo a cuerpo o arrojadiza como acción Instantánea.
+Puedes añadir el nivel de la habilidad Cortar al daño (y al Shock si tienen) cuando uses armas cuerpo a cuerpo o arrojadizas.
 
-Nivel 2: The Shock from your melee attacks always treats the target as if they have CA 10.
-Gain a +1 bonus to hit with all thrown or melee attacks.
+Nivel 2: Los objetivos de tus ataques con armas cuerpo a cuerpo o arrojadizas se consideran con CA 10 con propósito de aplicar el Shock.
+Gana un +1 a tu tirada de ataque con armas cuerpo a cuerpo y arrojadizas.
 
 #### Artesano
 
-You have remarkable gifts as a crafter y can often improvise techniques even in fields unrelated to your usual background.
-You are able to create mods for equipo even if you are not an Experto.
+Tienes un don para fabricar y improvisar técnicas desconocidas.
+Puedes crear modificaciones para el equipo aunque no seas un Experto.
 
-Nivel 1: Gain Fabricar as a bonus habilidad.
-Your Fabricar habilidad is treated as one level higher, up to a maximum of 5, for purposes of crafting y maintaining mods.
-Mods you build require one fewer unit of arcane salvage, down to a minimum of one.
-Your Fabricar habilidad is applicable to any normal crafting profession's work, allowing you to fashion their wares without penalty.
+Nivel 1: Obtienes Fabricar como una habilidad bonus.
+Tu habilidad Fabricar se considera un nivel superior (máximo 5) cuando la uses para fabricar o mantener modificaciones.
+Las modificaciones que construyas requieren una unidad menos de chatarra arcana hasta un mínimo de 1.
+Puedes usar tu habilidad de Fabricar para cualquier profesión que requiera fabricar cosas básicas.
 
-Nivel 2: The first mod you add to an item requires no Maintenance y only half the silver piece cost usually required.
-This benefit is in addition to the benefits of installing a mod in masterwork gear you build.
-You automatically succeed at any attempt to build masterwork gear, y once per month you can reduce a created mod's salvage cost by one further unit, down to a minimum of zero.
+Nivel 2: El primer modificador que añadas a un objeto no necesita mantenimiento y cuesta la mitad del precio.
+Este beneficio se acumula con la instalación de un modificador en un objeto de calidad superior que hayas construido.
+This benefit is in addition to the benefits of installing a mod in de calidad superior gear you build.
+Tienes éxito automáticamente cuando construyas objetos de calidad superior y una vez por mes, puedes reducir el coste de chatarra de un modificador en 1 hasta un mínimo de 0.
 
 #### Asesino
 
-You are practiced at sudden murder, y have certain advantages in carrying out an Ataque de Ejecución.
+Eres practicante del asesinato y tienes ventajas cuando hagas un Ataque de Ejecución.
 
-Nivel 1: Gain Sigilo as a bonus habilidad.
-You can conceal an object no larger than a knife from anything less invasive than a strip search.
-You can draw or produce this object as an Rápida action, y your point-blank thrown or melee attacks made during a sorpresa ronda with it cannot miss the target.
+Nivel 1: Obtienes Sigilo como una habilidad bonus.
+Puedes esconder un objeto no más grande que un cuchillo ante un cacheo básico.
+Puedes sacar este objeto con una acción rápida.
+Cuando ataques de cerca (rango más corto para armas a distancia) durante una ronda de sorpresa en la que hayas escondido el arma, el ataque acierta automáticamente.
 
-Nivel 2: You can take a Acción de Movimiento on the same ronda as you make an Ataque de Ejecución, closing rapidly with a target before you attack.
-You may split this Acción de Movimiento when making an Ataque de Ejecución, taking part of it before you murder your target y part of it afterwards.
-This movement happens too quickly to alert a victim or to be hindered by bodyguards.
+Nivel 2: Puedes usar una Acción de Movimiento en la misma ronda que hagas un Ataque de Ejecución para acercarte rápidamente a la víctima.
+Puedes repartir el movimiento entre antes y después del Ataque de Ejecución.
+Este movimiento es tan rápido que no da tiempo a los guardias personales a reaccionar.
 
 #### Autoridad
 
-You have an uncanny kind of carisma about you, one that makes others instinctively follow your instructions y further your causes.
-At level 1, this is a knack of charm y personal magnetism, while level 2 might suggest latent magical poderes or an ancient bloodline of sorcerous rule.
-Where this Foco refers to followers, it means PNJs who have voluntarily chosen to be in your service.
-PJs never count as followers.
+Tienes una carisma que hace que los demás te sigan instintivamente.
+El nivel uno se puede considerar un talento carismático o magnetismo personal, pero el nivel 2 sugiere un poder mágico latente o una herencia mágica.
+Cuando este Foco habla sobre seguidores, se refiere a los PNJs que voluntariamente estan a tu servicio.
+Los PJs nunca son seguidores.
 
-Nivel 1: Gain Liderar as a bonus habilidad.
-Once per día, you can make a request from an PNJ who is not openly hostile to you, rolling a Cha/Liderar prueba de habilidad at a difficulty of the PNJ's Moral score.
-If you succeed, they will comply with the request, provided it is not significantly harmful or extremely uncharacteristic.
+Nivel 1: Obtienes Liderar como una habilidad bonus.
+Una vez al día, puedes hacer una petición a un PNJ que no sea hostil, haciendo una prueba de Carisma/Liderar con dificultad igual a la moral del PNJ.
+Si tienes éxito, cumplirán con la orden si no resulta ser algo muy peligroso o incoherente.
 
-Nivel 2: Those who follow you are fired with confidence.
-Cualquiera PNJ being directly led by you gains a Moral y hit roll bonus equal to your Liderar habilidad y a +1 bonus on all pruebas de habilidad.
-Your followers y henchmen will not act against your interests unless under extreme pressure.
+Nivel 2: Los que te siguen lo hacen con confianza ciega.
+Cualquier PNJ que esté bajo tu mando gana un bono a la moral y a su tirada de ataque igual al nivel de tu habilidad Liderar.
+También reciben +1 a sus pruebas de habilidad.
+Los seguidores nunca actuarán en contra de tus intereses a menos que sea una situación extrema.
 
 #### Combate Cerrado
 
-You've had all too much practice at close-in fighting y desperate struggles with drawn blades.
-You're extremely skilled at avoiding injury in melee combate, y at level 2 you can dodge through a melee scrum without fear of being knifed in passing.
+Por desgracia tienes demasiada experiencia en el combate cerrado y los problemas solucionados con hojas.
+Evitas las abrasiones y cortes en el combate cerrado como medida de alargar tu supervivencia.
 
-Nivel 1: Gain any combate habilidad as a bonus habilidad.
-You can use knifesized thrown weapons in melee without suffering penalties for the proximity of melee attackers.
-You ignore Shock damage from melee assailants, even if you're unarmored at the time, but invoking this benefit disrupts any lanzar conjuros you might do that ronda due to the need for violently active evasion.
+Nivel 1: Obtienes cualquier habilidad de combate como una habilidad bonus.
+Puedes usar una arma arrojadiza del tamaño de un cuchillo en un combate cuerpo a cuerpo sin penalizador.
+Ignora el daño de Shock del combate cuerpo a cuerpo, incluso si estás desarmado.
+Hacer esto impide lanzar hechizos debido a la violencia de tus maniobras evasivas.
 
-Nivel 2: The Shock damage from your melee attacks treats all targets as if they were CA 10.
-The Retirada de Combate combate action is treated as an Rápida action for you y can be performed freely.
+Nivel 2: Los objetivos de tus ataques cuerpo a cuerpo se consideran con CA 10 con propósito de aplicar el Shock.
+Considera la retirada de combate como una acción rápida.
 
 #### Conectado
 
-You're remarkably gifted at making friends y forging ties with the people around you.
-Wherever you go, you always seem to know somebody useful to your ends.
+Tienes un don para hacer amigos y forjar alianzas.
+Allí donde vayas, siempre conoces a alguien útil para tus planes.
 
-Nivel 1: Gain Contactos as a bonus habilidad.
-If you've spent at least a week in a not-entirely-hostile location, you'll have built a web of contacts willing to do favors for you that are no more than mildly illegal.
-You can call on one favor per game día y the GM decides how far they'll go for you.
+Nivel 1: Obtienes Contactos como una habilidad bonus.
+Si pasas una semana en un sitio no completamente hostil, construyes una red de contactos que te haran favores que no sean muy ilegales.
+Puedes pedir un favor por día dentro del juego y el GM decide si alguien llega tan lejos para cumplirlo.
 
-Nivel 2: Once per game session, if it's not entirely implausible, you meet someone you know who is willing to do modest favors for you.
-You can decide when y where you want to meet this person, but the GM decides who they are y what they can do for you.
+Nivel 2: Una vez por sesión, a menos que sea implausible, te reunes con alguien que quiere hacerte un favor modesto.
+Tu decides cuando y donde reunirte con la persona, pero el GM dedice quién es y qué pueden hacer por ti.
 
 #### Culturizado
 
-Through wide travel, careful observation, or extensive study, you've obtained a wide experience of the cultures of your region y an ability to navigate their customs, laws, y languages.
-You know what to do y say to impress others with the reasonableness of your wishes.
+A través de tus viajes, la observación o un estudio extensivo, tienes un gran conocimiento de las culturas de tu región y como funcionan las costumbres, leyes y idiomas.
+Sabes qué hacer para impresionar los demás.
 
-Nivel 1: Gain Contactos as a bonus habilidad.
-You can fluently speak all the common languages of your native region y convey at least basic information in the uncommon or esoteric ones.
-You can learn a new language with only a week's practice with a native speaker.
-Once per game día, your polished ways automatically gain a minor favor from an PNJ that would not put them to significant expense or risk, assuming the PNJ isn't hostile to you.
+Nivel 1: Obtienes Contactos como una habilidad bonus.
+Puedes hablar fluentemente todos los idiomas de tu región y a nivel básico los más raros o esotéricos.
+Puedes aprender un nuevo idioma durante una semana practicando con un hablante nativo.
+Una vez por día, con tu habladuría puedes obtener un pequeño favor de un PNJ que no sea hostil y que no se ponga en riesgo por el favor.
 
-Nivel 2: Once per game session, reroll a failed social prueba de habilidad as you use your cultural knowledge to push your interlocutor toward the desired result.
+Nivel 2: Una vez por sesión, vuelve a tirar una prueba social fallada.
 
 #### Difícil de Matar
 
-You are surprisingly hard to kill.
-You can survive injuries or bear up under stresses that would incapacitate a less determined hero.
+Eres sorprendentemente difícil de matar.
+Puedes sobrevivir heridas o aguantar el estrés que dejarían fuera de combate al héroe común.
 
-Nivel 1: You gain an extra 2 maximum hit points per level.
-This bonus applies retroactively if you take this Foco after first level.
-You automatically stabilize if Herido Mortalmente, provided you have not been incinerated, dismembered, or otherwise torn apart.
+Nivel 1: Ganas 2 puntos de golpe máximos extra por nivel de personaje.
+Este bono aplica retroactivamente.
+Te estabilizas automáticamente si eres herido mortalmente, a menos que hayas sido incinerado, desmembrado o destruído de alguna forma.
 
-Nivel 2: The first time each día that you are reduced to zero hit points by an injury, you instead survive with one hit point remaining.
-This ability can't save you from large-scale, instantly-lethal trauma.
+Nivel 2: La primera vez cada día que una herida te reduzca a 0 puntos de golpe, en vez de eso quedas a 1 punto de golpe.
+Este talento no te puede salvar de un traumatismo extremadamente letal o originado por algo muy grande.
 
 #### Puntería Mortal
 
-You have a gift with ranged weapons.
-While this talent most commonly applies to bows, it is also applicable to thrown weapons or other ranged weapons that can be used with the Disparar habilidad.
-For thrown weapons, you can't use the benefits of the Armsmaster Foco at the same time as Deadeye.
+Tienes un don para las armas a distancia.
+Aunque este talento habla de los arcos, se puede aplicar también a las armas arrojadizas o a distancia que usen la habilidad de Disparar.
+Para las armas arrojadizas, no se puede aplicar con el Foco [maestro de armas](#maestro-de-armas).
 
-Nivel 1: Gain Disparar as a bonus habilidad.
-You can Ready a Guardado ranged weapon as an Instantánea action.
-You may use a bow or two-handed ranged weapon even when an enemy is within melee range, albeit at a -4 hit penalty.
-You may add your Disparar habilidad level to a ranged weapon's damage roll.
+Nivel 1: Obtienes Disparar como una habilidad bonus.
+Puedes preparar una arma a distancia guardada como una acción Instantánea.
+Puedes usar una arma a distancia de dos manos aunque haya un enemigo cuerpo a cuerpo con una penalización de -4 a impactar.
+Puedes añadir el nivel de la habilida Disparar al daño de las armas a distancia.
 
-Nivel 2: You can reload crossbows or other slow-loading weapons as an Rápida action, provided they don't take more than a ronda to reload.
-You can use ranged weapons of any size in melee without penalty.
-Once per escena, as an Rápida action when target shooting at an inanimate, non-creature target, you automatically hit unless you roll a 2 on your Disparar prueba de habilidad or the shot is physically impossible.
+Nivel 2: Puedes recargar ballestas o armas similares con una acción Rápida (si la recarga tomaría máximo una ronda).
+Puedes usar cualquier arma a distancia cuando estés cuerpo a cuerpo sin penalización.
+Una vez por escena, usa una acción rápida para disparar y acertar un objeto inanimado (con trayectoria posible) a menos que saques un 2 en una prueba de habilidad Disparar.
 
 #### Negociador
 
-You have an uncanny ability to sniff out traders y find good deals, licit or otherwise.
-Even those who might not normally be disposed to bargain with you can sometimes be persuaded to pause y negotiate, if you have something they want.
+Tienes la habilidad de encontrar buenos intercambios, lícitos o no.
+Puedes negociar y persuadir incluso aquellos que no quieren comerciar contigo cuando tienes algo que quieren.
 
-Nivel 1: Gain Comercio as a bonus habilidad.
-With a half hour of effort you can find a buyer or seller for any good or service that can be traded in the community, legal or otherwise.
-Finding a marginally possible service, like an assassin willing y able to target a king, or some specific precious ancient artifact, may require an adventure if the GM allows it at all.
+Nivel 1: Obtienes Comercio como una habilidad bonus.
+Invirtiendo media hora, puedes encontrar un comprador o vendedor de un bien o servicio que esté disponible, de forma legal o no.
+Encontrar un servicio raro, como un asesino dispuesto a matar un rey o un antiguo artefacto, puede requerir una aventura si el GM lo aprueba.
 
-Nivel 2: Once per session, target a sentient who is not just then trying to kill you or your allies y make a request of it that it can comprehend.
-If it's at all plausible for it to make such terms, it will do so for a price or favor it thinks you can grant, though the price for significant favors might be dear.
+Nivel 2: Una vez por sesión, pide un favor a alguien que no esté intentando matarte a tu o tus aliados.
+Si lo puede comprender y es plausible, lo hará por un precio u otro favor que le puedas hacer.
 
 #### Atributo Desarrollado
 
-Your hero has a remarkable degree of development to one or more of their attributes.
-This may be derived from an eldritch bloodline, native brilliance, or sheer, stubborn determination.
-This Foco cannot be taken by heroes with the Mago or Parciales Mago classes.
+Tu héroe ha desarrollado uno de sus atributos de forma remarcable.
+Esto se puede deber a misteriosos linajes de sangre, genética o determinación.
+Los Magos no pueden obtener este Foco.
 
-Nivel 1: Choose an attribute; its modifier is increased by +1, up to a maximum of +3.
-The actual score does not change, but the modifier increases, y may increase again if later advancement improves the attribute enough.
-You can choose this Foco more than once to improve different attributes.
+Nivel 1: Elige un atributo para incrementar su modificador en +1 hasta un máximo de +3.
+La puntuación del atributo no cambia, pero el modificador incrementa en 1.
+Puedes elegir este foco para incrementar otro atributo o el mismo.
 
 #### Gracia Diplomática
 
-Your habilidad at personal negotiations is enormous y uncanny.
-Some might even think it supernatural in nature.
+Tienes una habilidad intrínseca con las negociaciones personales.
+Algunos creen que su orígen es sobrenatural.
 
-Nivel 1: Gain Convencer as a bonus habilidad.
-You speak all the languages common to your region of the world y can learn new ones to a workable level in a week, becoming fluent in a month.
-Reroll 1s on any prueba de habilidad dice related to negotiation or diplomacy.
+Nivel 1: Obtienes Convencer como una habilidad bonus.
+Hablas todos los idiomas comunes de tu región y puedes aprender nuevos a nivel básico en 1 semana (fluente en 1 mes).
+Puedes volver a lanzar los resultados de 1 en dados relacionados con pruebas de habilidad en negociaciones o diplomacia.
 
-Nivel 2: Once per día, silently consecrate a bargain; the target must make a Mental save to break the deal unless their life or something they love as much is imperiled by it.
-Most PNJs won't even try to break it.
-The deal must be for something specific y time-limited, y not an open-ended bargain.
+Nivel 2: Una vez por día, haz una petición a un objetivo que debe superar una salvación Mental para romperla a menos que su vida o algo que ama esté en peligro.
+Muchos PNJs no intentarán ni salvar.
+La petición debe ser algo específico y limitado en el tiempo.
 
 #### Cirujano
 
-You have an unusual gift for saving Herido Mortalmente allies y quickening the natural recovery of the wounded in your care.
+Eres capaz de salvar a gente herida mortalmente y acelerar la recuperación natural de las personas que cuidas.
 
-Nivel 1: Gain Curar as a bonus habilidad.
-You may attempt to stabilize one Herido Mortalmente adjacent person per ronda as an Rápida action.
-When rolling Curar pruebas de habilidad, roll 3d6 y drop the lowest die.
-You heal twice as many hit points as usual when applying first aid after a battle.
+Nivel 1: Obtienes Curar como una habilidad bonus.
+Puedes estabilizar a una persona herida mortalmente adyacente por ronda como una acción rápida.
+Cuando hagas pruebas de la habilidad Curar, tira 3d6 y descarta el peor dado.
+Curas el doble de puntos de golpe cuando aplicas primeros auxilios tras un combate.
 
-Nivel 2: Your curative gifts count as magical healing.
-You can heal 1d6+Curar habilidad in damage to an adjacent wounded ally as a Acción Principal, potentially reviving them without any lingering Frailty.
-Each such application of healing adds 1 Estrés Corporal to the target, y the gift cannot be used on targets already at their maximum Estrés Corporal.
+Nivel 2: Tus cuidados cuentan como curación mágica.
+Puedes curar "1d6 + Nivel de Curar" puntos de golpe a un aliado adyacente como Acción Principal, potencialmente reviviendolo sin obtener fragilidad.
+Cada una de estas curas añade 1 Estrés Corporal al objetivo (con lo que los objetivos que están al máximo de Estrés Corporal no lo pueden recibir).
 
-#### Contratista de Secuaces
+#### Contratista de seguidores
 
-You have a distinct knack for picking up lost souls who willingly do your bidding.
-You might induce them with promises of money, power, excitement, sex, or some other prize that you may or may not eventually grant.
-A henchman obtained with this Foco will serve in loyal fashion until clearly betrayed or placed in unacceptable danger.
-Henchmen are not "important" people in their society, y are usually marginal sorts, outcasts, the desperate, or other persons with few options.
+Eres capaz de elegir las almas perdidas que quieren hacer tu propósito.
+Puede que las induzcas con promesas de diner, poder u otras motivaciones que puedes o no conceder.
+Un seguidor obtenido con este Foco te servirá lealmente hasta que lo traiciones o lo pongas en peligro inaceptable.
+Estos seguidores suelen ser gente poco importante en la sociedad, potencialmente marginados, exiliados o desesperados que tienen pocas opciones.
 
-You can use more conventional pay or inducements to acquire additional henchmen, but these extra hirelings are no more loyal or competent than your pay y treatment can purchase.
+Puedes usar un pago o remuneración si quieres seguidores adicionales, pero su lealtad se basa en el pago y el trato que les des.
 
-Nivel 1: Gain Liderar as a bonus habilidad.
-You can acquire henchmen within 24 hours of arriving in a community, assuming anyone is suitable hench material.
-These henchmen will not fight except to save their own lives, but will escort you on adventures y risk great danger to help you.
-Most henchmen will have the combate statistics of a normal adult from their culture.
-You can have one henchmen at a time for every three personaje levels you have, rounded up.
-You can release henchmen with no hard feelings at any plausible time y pick them back up later should you be without a current henchman.
+Nivel 1: Obtienes Liderar como una habilidad bonus.
+Puedes obtener un seguidor en 24 horas cuando llegas a una comunidad, suponiendo que haya disponibles.
+Estos seguidores no lucharán excepto para salvar sus propias vidas, pero te acompañarán en tus aventuras y tomarán riesgos para ayudarte.
+En combate tienen las estadísticas de un adulto de su raza.
+Puedes tener tantos seguidores como niveles de personaje entre 3 (redondeando hacia arriba).
+Puedes despedir a los seguidores sin miramientos en cualquier momento y volverlos a reclutar más tarde.
 
-Nivel 2: Your henchmen are remarkably loyal y determined, y will fight for you against anything but clearly overwhelming odds.
-Whether through natural competence or their devotion to you, they're treated as 2 DG combatants from their culture.
-You can make faithful henchmen out of skilled y highly-capable PNJs, but this requires that you actually have done them some favor or help that would reasonably earn such fierce loyalty.
+Nivel 2: Tus seguidores son realmente leales y determinados, luchando por ti a menos que sea con pocas probabilidades de vivir.
+Ya sea por su competencia o por su devoción, se consideran combatientes de 2 dados de golpe adultos de su raza.
+Puedes reclutar seguidores que sean PNJs capaces y habilidosos pero esto require que les hayas hecho un favor o hayas ganado su lealtad.
 
 #### Defensa Impenetrable
 
-Whether through uncanny reflexes, remarkable luck, supernatural heritage, or magical talent, you have natural defenses equivalent to high-quality armor.
-The benefits of this Foco don't stack with armor, though Destreza or shield modifiers apply.
+Ya sea por tus increíbles reflejos, suerte, herencia sobrenatural o talento mágico, tu defensa natural es equivalente a una armadura de calidad.
+Los beneficios de este Foco no se apilan con los de una armadura, aunque la Destreza y los escudos aplican normalmente.
 
-Nivel 1: You have an innate Clase de Armadura of 15 plus half your personaje level, rounded up.
+Nivel 1: Tu CA básica es 15 más la mitad de tu nivel de personaje (redondeado hacia arriba).
 
-Nivel 2: Once per día, as an Instantánea action, you can shrug off any single weapon attack or physical trauma inflicted by a foe.
-Environmental damage, falling damage, or other harm that couldn't be forfended by strong armor cannot be resisted this way.
+Nivel 2: Una vez por día, como acción Instantánea, puedes ignorar el daño de una única arma o trauma físico que te haya realizado un enemigo.
+No puedes evitar daño ambiental, daño de caída u otro daño que no pueda ser evitado con una armadura.
 
 #### Impostor
 
-You are exceedingly skilled at presenting yourself as something you are not, including disguises, voice mimicry, y lightning-fast wardrobe changes.
-Some impostors rely on the acting habilidades of Interpretación, while others lean more to the nefarious tricks of Sigilo.
+Tienes un don para presentarte como algo que no eres, incluyendo disfraces, cambios de voz o vestimenta.
+Algunos impostores se basan en la habilidad de Interpretación, mientras que otros usan trucos de Sigilo.
 
-Nivel 1: Gain Interpretación or Sigilo as a bonus habilidad.
-Once per escena, reroll any failed prueba de habilidad or tirada de salvación related to maintaining an imposture or disguise.
-Create one false identity of no great social importance; you can flawlessly pretend to be that person, such that only extremely persuasive proof can connect you with it.
-You can change this identity with a week's worth of effort in building a new one.
+Nivel 1: Obtienes Interpretación o Sigilo como una habilidad bonus.
+Una vez por escena, vuelve a tirar una prueba de habilidad o salvación relacionada con mantener un disfraz o suplantación.
+Puedes crear una identidad falsa que no tenga una gran importancia social.
+Sólo una prueba extremamente persuasiva podría relacionar tu identidad real con la falsa.
+Puedes cambiar esta identidad en el transcurso de 1 semana.
 
-Nivel 2: You can alter your clothing y armor such that a single Acción Principal lets you swap between any of three chosen appearances.
-In addition to your original false identity, you can establish a new false identity in each city or significant community you spend at least a día in.
+Nivel 2: Alteras tu vestimenta y armadura mediante una acción Principal para cambiar entre 3 apariencias predefinidas.
+A parte de tu identidad falsa, puedes establecer otra identidad adicional en cada ciudad o comunidad en la que pases al menos 1 día.
 
 #### Suerte
 
-Some fund of remarkable luck has preserved your life at least once in the past, y continues to give you an edge in otherwise hopeless situations.
-This luck does not favor the already-blessed; this Foco can only be taken by a PC with at least one attribute modifier of -1 or less.
+La suerte ha preservado tu vida al menos una vez en el pasado y continúa dándote ventaja en las situaciones más desesperanzadas.
+Este Foco solo se puede coger si al menos tienes un atributo con modificador de -1 o peor.
 
-Nivel 1: Once per week, a blow or effect that would otherwise have left you killed, mortally wounded, or rendered helpless somehow fails to connect or affect you.
-You make any rolls related to games of chance twice, taking the better roll.
+Nivel 1: Una vez por semana, un golpe o efecto que te tendría que haber matado, herido mortalmente o dejado inconsciente falla o no te afecta.
+Puedes tirar 2 veces en cualquier tirada relacionada con juegos de azar y coger el mejor resultado.
 
-Nivel 2: Once per session, in a situation of need or peril, you can trust to your luck y roll 1d6.
-On a 2 or more, something fortunate will happen to further your goal, provide an escape from immediate peril, or otherwise give you an advantage you need, if not immediate victory.
-On a 1, the situation will immediately grow much worse, as the GM sees fit.
+Nivel 2: Una vez por sesión, en una situación de necesidad o peligro puedes creer en tu suerte y tirar 1d6.
+Si sale 2+, algo afortunado sucederá para conseguir tu meta.
+Si sale un 1, la situación se vuelve peor a discreción del GM.
 
 #### Anulador Mágico
 
-Something about your hero interferes with easy use of magic on them.
-It may be a strangely powerful birth blessing, a particular supernatural bloodline, or simple occult incompatibility.
-This Foco cannot be taken by Mages or Parciales Mages.
+Tienes algo que interfiere con el uso normal de la magia.
+Puede ser un poder de nacimiento, una herencia de sangre o una incompatibilidad con el tejido mágico.
+Este Foco no se puede elegir por los Magos.
 
-Nivel 1: You y all allies within twenty feet gain a +2 bonus to all tiradas de salvación against magical effects.
-As an Rápida action, you can feel the presence or use of magic within twenty feet of you, though you can't discern details about it or the specific source.
-The first failed tirada de salvación against a magical effect you suffer in a día is turned into a success.
+Nivel 1: Tu y tus aliados hasta 20 pies ganáis un bono de +2 a las tiradas de salvación contra efectos mágicos.
+Mediante una acción rápida, puedes notar la presencia o el uso de magia hasta 20 pies, aunque no puedes discernir los detalles o su orígen.
+La primera tirada de salvación contra un efecto mágico fallida del día se considera un éxito.
 
-Nivel 2: Once per día, as an Instantánea action, you are simply not affected by an unwanted magical effect or supernatural monstrous ability, even if it wouldn't normally allow a tirada de salvación.
-Immunity to a persistent effect lasts for the rest of the escena.
+Nivel 2: Una vez por día, mediante una acción instantánea, evitas un efecto mágico o un poder de un monstruo, incluso si normalmente no admitiría tirada de salvación.
+Eres inmune a efectos mágicos persistentes hasta el final de la escena.
 
 #### Envenenador
 
-You are a skilled poisoner, capable of compounding toxins out of readily-available flora y minerals.
-It takes an hour to brew a poison, y you can keep as many doses fresh as you have levels.
-Blade venoms take a Acción Principal to apply y last for ten minutes or until a hit or Shock is inflicted, whichever comes first.
-Detecting poisoned food is a Sab/Descubrir prueba de habilidad against 10, or 12 if the diner's not a noble or otherwise normally wary of poison.
-One dose can poison up to a half-dozen diners.
+Eres un envenenador profesional, capaz de crear toxinas a partir de minerales y plantas comunes.
+Invierte 1 hora en fabrirar un veneno y obtienes tantas dosis como tu nivel de personaje.
+Los venenos para armas necesitan una Acción Principal para aplicarse y duran hasta el primer golpe exitoso o 10 minutos.
+Para detectar comida envenenada se requiere una prueba de Sabiduría/Descubrir con dificultad 10 (o 12 si no es alguien que tendría que vigilar normalmente con venenos).
+Una dosis puede envenenar a media docena de comensales.
 
-Nivel 1: Gain Curar as a bonus habilidad.
-Gain a reroll on any failed tirada de salvación versus poison.
-Your toxins inflict 2d6 damage plus your level on a hit or Shock, with a Física save for half.
-Your incapacitating or hallucinogenic toxins do the same, but those reduced to zero hit points are simply incapacitated for an hour.
+Nivel 1: Obtienes Curar como una habilidad bonus.
+Puedes repetir las pruebas de salvación contra venenos fallidas.
+Tus toxinas inflijen 2d6 de daño más tu nivel de personaje cuando aciertas un golpe o aplicas Shock, con una salvación física para reducir el daño a la mitad.
+Las toxinas incapacitadoras o alucinógenas hacen lo mismo pero las víctimas reducidas a 0 puntos de golpe son simplemente incapacitadas durante 1 hora.
 
-Nivel 2: You are immune to poison y can apply a universal antidote to any poisoned ally as a Acción Principal.
-Cualquiera attempt to detect or save against your poisons takes a penalty equal to your Curar habilidad.
-Your ingested poisons count as an Ataque de Ejecución against unsuspecting targets, with Curar used for the Física tirada de salvación penalty y 1d6 damage per level done on a success.
-Such poisons can be non-lethal at your discretion.
+Nivel 2: Eres inmune al veneno y puedes aplicar un antídoto universal mediante una Acción Principal.
+Cualquier prueba para detectar o salvar de tus venenos tiene una penalización igual a tu nivel de Curar.
+Tus venenos ingeribles cuentan como un Ataque de Ejecución si la víctima no sospecha. Usa el nivel de Curar como penalizador a la salvación del Ataque de ejecución y provoca 1d6 de daño por nivel en caso de éxito.
+Puedes hacer que el veneno sea no letal, según decidas.
 
 #### Erudito
 
-You have a passing acquaintance with a vast variety of practical habilidades y pastimes, y can make a modest attempt at almost any exercise of habilidad or artisanry.
-Note that the phantom habilidad levels granted by this Foco don't stack with normal habilidad levels or give a habilidad purchase discount.
-Only Expertos or Parciales Expertos can take this Foco.
+Tienes un gran abanico de experiencia práctica con muchas areas de conocimiento y puedes hacer intentos modestos a casi cualquier habilidad o artesanía.
+Este Foco solo lo pueden elegir los Expertos.
 
-Nivel 1: Gain any one bonus habilidad.
-You treat all non-combate habilidades as if they were at least level-0 for purposes of pruebas de habilidad, even if you lack them entirely.
+Nivel 1: Obtienes cualquier habilidad como una habilidad bonus.
+Trata todas las habilidades que no son de combate como si tubieran al menos nivel-0 para las pruebas de habilidad.
 
-Nivel 2: You treat all non-combate habilidades as if they were at least level-1 for purposes of pruebas de habilidad.
+Nivel 2: Trata todas las habilidades que no son de combate como si tubieran al menos nivel-1 para las pruebas de habilidad.
 
 #### Jinete
 
-Anyone with any level of Montar habilidad can fight competently on horseback or keep their mount healthy.
-You have an almost supernatural bond with your steeds, however, y can push them beyond normal limits.
+Cualquiera con la habilidad de Montar puede pelear competentemente encima de un caballo o mantenerla en buena forma.
+Tienes un vínculo sobrenatural con tu montura y la puedes hacer llegar fuera de sus límites.
 
-Nivel 1: Gain Montar as a bonus habilidad.
-Your steeds all count as Moral 12 in battle, use your CA if it's higher than theirs, y can travel 50% further in a día than normal for their kind.
-You can intuitively communicate with riding beasts, gaining as much information from it as its intellect can convey.
+Nivel 1: Obtienes Montar como una habilidad bonus.
+Tus monturas tienen moral 12 en combate, usan tu CA si es mejor que la suya y viajan un 50% más lejos que los de su especie.
+Puedes comunicarte intuitivamente con bestias que se pueden montar, obteniendo toda la información que su limitado intelecto ofrezca.
 
-Nivel 2: Once per escena, negate a successful attack against your steed as an Instantánea action.
-Once per escena, reroll any failed Montar prueba de habilidad.
-You can telepathically send y receive simple warnings, thoughts, y commands to y from your steed so long as it's within two hundred feet.
-You can so bond with one steed at a time, taking an hour to do so.
+Nivel 2: Una vez por escena, mediante una acción instantánea, evita un ataque exitoso contra tu montura.
+Una vez por escena, repite una prueba de Montar fallada.
+Puedes mandar avisos, pensamientos y órdenes de forma telepática a tu montura siempre que esté a 200 pies.
+Solo puedes vincularte así con una montura y te toma 1 hora.
 
 #### Asalto Chocante
 
-You're extremely dangerous to enemies around you.
-The ferocity of your melee attacks stresses y distracts enemies even when your blows don't draw blood.
+Eres terriblemente peligroso para los enemigos que te rodean.
+La ferocidad de tus golpes cuerpo a cuerpo distrae los enemigos aunque no les impacten.
 
-Nivel 1: Gain Golpear or Cortar as a bonus habilidad.
-The Shock damage of your weapon treats all targets as if they were CA 10, assuming your weapon is capable of harming the target in the first place y the target is not immune to Shock.
+Nivel 1: Obtienes Golpear o Cortar como una habilidad bonus.
+Trata los objetivos de tus ataques cuerpo a cuerpo como si tubieran CA 10 (asumiento puedas herir al objetivo y que no sea inmune al Shock).
 
-Nivel 2: In addition, you gain a +2 bonus to the Shock damage rating of all melee weapons y unarmed attacks that do Shock.
-As usual, regular hits never do less damage than this Shock would do on a miss.
+Nivel 2: Ganas +2 de daño de Shock en todas las armas cuerpo a cuerpo y golpes desarmados.
 
 #### Puntería de Francotirador
 
-You are an expert at placing a thrown knife or arrow on an unsuspecting target.
-These special benefits only apply when making an Ataque de Ejecución with a bow, arcabuz, or thrown weapon.
+Eres un experto en lanzar un cuchillo o una flecha a objetivos desprevenidos.
+Estos beneficios solo aplican cuando haces un ataque de ejecución con una arma a distancia o una arma arrojadiza.
 
-Nivel 1: Gain Disparar as a bonus habilidad.
-When making a prueba de habilidad for a ranged Ataque de Ejecución or target shooting, roll 3d6 y drop the lowest die.
+Nivel 1: Obtienes Disparar como una habilidad bonus.
+Cuando haces una prueba de habilidad para un ataque de ejecución a distancia o para acertar un objeto, tira 3d6 y descarta el peor dado.
 
-Nivel 2: You don't miss ranged Execution Attacks.
-A target hit by one takes a -4 penalty on the Física tirada de salvación to avoid immediate mortal injury.
-Even if the save is successful, the target takes double the normal damage inflicted by the attack.
+Nivel 2: Nunca fallas tus ataques de ejecución a distancia.
+El objetivo de este ataque tiene un penalizador de -1 a la salvación física para evitar una herida mortal.
+En el caso de que salve, el objetivo recible el doble del daño normal que haga el ataque.
 
 #### Origen Especial
 
-Heroes in this game are assumed to be human, or close enough as to make no real difference.
-PJs who want to belong to some more exotic species or demihuman kind can pick the origin Foco appropriate to their chosen species, such as those given in the bestiary chapter for different types of creatures.
+Los héroes del juego se asumen humanos o tan cercanos a la raza humana como para no tener diferencias reales.
+Los PJs que quieran pertenecer a especies más exóticas o semihumanas, pueden elegir este Foco.
 
-The availability of these special origins will depend on the campaign y the GM's permission.
-Even if elves y dwarves do exist in the campaign world, the GM is not obliged to let players use them as PJs if that choice doesn't fit the tone or location being used.
+La disponibilidad de estos orígenes especiales depende de la campaña y el GM.
+Aunque los elfos y enanos existan en el mundo, el GM no está obligado a permitir que los jugadores usen esas razas.
 
-Note also that a PC who just wants to be different without asking for any special mechanical benefits does not need to buy any special Foco.
-If their particular demihuman or alien has no real advantages over a human, then they can just proclaim their nature as such, assuming the GM allows such beings in their campaign.
+Ten en cuenta que un PC que simplemente quiere ser diferente sin ningún tipo de beneficio mecánico, no necesita este Foco.
 
 #### Especialista
 
-You are remarkably talented at a particular habilidad.
-Whether a marvelous cat burglar, a famed athlete, a brilliant scholar, or some other savant, your expertise is extremely reliable.
-You may take this Foco more than once for different habilidades.
+Te especializas en una habilidad en particular.
+Ya seas un ladrón ágil como un gato, un atleta famoso o un brillante estudiante, tu desempeño es estable.
+Puedes elegir este Foco más de una vez para diferentes habilidades.
 
-Nivel 1: Gain any habilidad as a bonus, except for Magia, Cortar, Disparar, or Golpear.
-Roll 3d6 y drop the lowest die for all pruebas de habilidad in this habilidad.
+Nivel 1: Obtienes una habilidad (excepto Magia, Cortar, Disparar o Golpear) como una habilidad bonus.
+Tira 3d6 y descarta el peor dado en las tiradas de la habilidad elegida.
 
-Nivel 2: Roll 4d6 y drop the two lowest dice for all pruebas de habilidad in this habilidad.
+Nivel 2: Tira 4d6 y descarta los 2 peores dados en las tiradas de la habilidad elegida.
 
 #### Espíritu familiar
 
-You have a minor spirit, devil, construct, magical beast, or other creature as a devoted companion.
-While its talentos are limited, it is absolutely loyal to you.
+Tienes un pequeño espíritu, constructo o bestia mágica como devoto compañero.
+Aunque sus talentos son limitados, es completamente leal a ti.
 
-Nivel 1: Choose a form for your familiar no smaller than a cat nor larger than a human.
-It has the traits y talentos of an entity created by Calculation of the Evoked Servitor but may be summoned or dismissed as a Acción Principal, appearing within melee range of its owner.
-It cannot carry objects with it during its vanishment aside from the clothing natural to its shape.
-It has no need for food, water, or sleep.
-If killed, it vanishes y cannot be re-summoned for 24 hours.
-Once per día, it can refresh one point of Committed Effort for you.
+Nivel 1: Elige una forma para tu familiar de tamaño entre un gato y un humano.
+El familiar tiene los talentos y características como si hubiera sido creado por el hechizo Cálculo del Servidor Evocado pero puede ser invocado o desinvocado como acción principal, apareciendo al lado de su propietario.
+No puede llevar objetos (excepto ropa).
+No necesita comida, agua o dormir.
+Si muere, se desvanece y no se puede invocar durante 24 horas.
+Una vez por día, puede devolverte un punto de esfuerzo que hayas gastado.
 
-Nivel 2: Pick two benefits from the list below for your familiar.
-This level may be taken more than once, adding two additional options each time.
+Nivel 2: Elige 2 beneficios para tu familiar.
+Este nivel se puede elegir más de una vez, añadiendo 2 beneficios adicionales cada vez.
 
-- It has hit points equal to three times your level - It gains the ability to attack with a hit bonus equal to half your level, rounded up, doing 1d8 damage on a hit with no Shock - It gains a +1 prueba de habilidad bonus y can apply it to a range of situations equivalent to one normal human background - It gains another shape of your choice which it can adopt or discard as an Rápida action - It can hover or fly at its usual rango de movimiento - It can communicate freely with others in any language you know
+- Sus puntos de golpe son 3 x tu nivel de personaje.
+- Puede hacer un ataque con un bono de ataque igual a la mitad de tu nivel de personaje (redondeado hacia arriba) que hace 1d8 de daño sin Shock.
+- Gana +1 a una prueba de habilidad y la puede usar en situaciones equivalentes a un humano normal.
+- Gana una forma física de tu elección a la que puede cambiar con una acción rápida.
+- Puede flotar o volar usando su rango normal de movimiento.
+- Puede comunicarse libremente con otros usando cualquier idioma que conozcas.
 
 #### Trampero
 
-You have uncommon expertise in handling traps y snares, both mundane ones y the magical perils sometimes found in dungeons or the lairs of sorcerers.
-You know how to improvise traps with materials you easily carry.
+Te manejas con trampas y señuelos, incluídos los mundanos y los mágicos que se encuentran en mazmorras o guaridas de hechiceros.
+Sabes como improvisar trampas con materiles que llevas encima.
 
-Nivel 1: Gain Descubrir as a bonus habilidad.
-Once per escena, reroll any failed tirada de salvación or prueba de habilidad related to traps or snares.
-Given five minutes of work you can trap a portal, container, passageway, or other relatively narrow space with foot snares, caltrops, toxic needles, or other hazards.
-Non-lethal traps cause the first victim to trigger it to lose a ronda of acciones while dangerous ones inflict 1d6 damage plus twice the personaje's level, with an appropriate tirada de salvación for half.
-Only one such improvised trap can be maintained at a time.
-More fearsome traps may be laid with congenial circumstances y the GM's permission.
+Nivel 1: Obtienes Descubrir como una habilidad bonus.
+Una vez por escena, repite una tirada de salvación fallida relacionada con trampas o señuelos.
+Si tienes 5 minutos para trabajar, puedes poner una trampa en una puerta, pasillo, contenedor o similar.
+Las trampas no letales provocan la pérdida del turno de quien las active, mientras que las letales provocan 1d6 de daño más el doble del nivel del personaje que las prepara (con una salvación para la mitad de daño).
+Solo puedes mantener una trampa improvisada a la vez.
+Si quieres poner más trampas para otras situaciones, el GM debe aprobarlo.
 
-Nivel 2: You know secrets for unraveling even magical traps or arcane hazards that would normally require a wizard to dispel them.
-Once per escena, your efforts count as an Extirpar Arcanos spell against the trap or hazard, cast as if a Mago of twice your level, with any relevant prueba de habilidad being Int/Descubrir or Des/Descubrir.
-This ability can be used against any stationary magical effect that's susceptible to being dispelled by Extirpar Arcanos.
+Nivel 2: Descubres los secretos para desmontar trampas mágicas que requerirían un hechicero para evitar.
+Una vez por escena, puedes aplicar los efectos del hechizo Extirpar Arcanos contra una trampa o peligro, como si lo hubiera lanzado un Mago con el doble de tu nivel, usando cualquier prueba de habilidad con Inteligencia/Descubrir o Destreza/Descubrir.
+Esta habilidad también se puede usar sobre un efecto mágico estacionario que sea suceptible al hechizo.
 
 #### Combate sin Armas
 
-Your empty hands are more dangerous than swords in the grip of the less gifted.
-Your unarmed attacks are counted as melee weapons when it comes to binding up opponents wielding bows y similar ranged long arms, though you need at least one hand free to do so.
+Tus manos desnudas son más peligrosas que una espada en manos de un bandido.
+Si tienes al menos una mano libre, cuenta como que vas armado para evitar que tu oponente use armas a distancia o similares.
 
-Nivel 1: Gain Golpear as a bonus habilidad.
-Your unarmed attacks become more dangerous as your Golpear habilidad increases.
-At level-0, they do 1d6 damage.
-At level-1, they do 1d8 damage.
-At level-2 they do 1d10, level-3 does 1d12, y level-4 does 1d12+1.
-At Golpear-1 or better, they have the Shock quality equal to your Golpear habilidad against CA 15 or less.
+Nivel 1: Obtienes Golpear como una habilidad bonus.
+Tus ataques desarmados se vuelven más peligroso a medida que tu habilidad Golpear crece.
 
-Nivel 2: Even on a miss with a Golpear attack, you do an unmodified 1d6 damage, plus any Shock that the blow might inflict on the target.
+| Nivel de Golpear | Daño   |
+| ---------------- | ------ |
+| 0                | 1d6    |
+| 1                | 1d8    |
+| 2                | 1d10   |
+| 3                | 1d12   |
+| 4                | 1d20+1 |
+
+Cuando tengas Golpear-1 o mejor, tus ataques desarmados tienen un valor de Shock igual a tu nivel de Golpear contra CA 15.
+
+Nivel 2: Si fallas un ataque desarmado, haces 1d6 de daño a parte del daño de Shock.
 
 #### Regalo Único
 
-Your hero has some unusual ability or magical knack that can't be adequately described by an existing Foco.
-This choice is a catchall meant to represent a special power that's in some way worth a Foco pick.
+Tu héroe tiene un don que no se describe con ningún Foco.
+Esta opción representa un poder especial que requiere invertir la elección de un Foco.
 
-The exact effect of the ability should be defined by the player y the GM together, working out some result that seems fair y reasonable.
-This will vary from table to table y from campaign to campaign; an innate ability to breathe water is little more than a novelty in a desert setting, while a campaign based on piracy in an endless archipelago might make it far more significant.
+Los efectos exactos deben ser pactados entre el jugador y el GM, de forma que sea un Foco justo y razonable.
+Esto variará dependiendo de la mesa y la campaña.
+Por ejemplo la habilidad de respirar bajo agua es potente en una campaña de piratas pero inútil en un desierto.
 
-As with any power, the group should be willing to reconsider the gift if it turns out to be exceptionally weak in play or a stronger power than was anticipated.
+Como con cada poder, el grupo puede retocar el Foco si resulta ser demasiado flojo o abusable de lo anticipado.
 
 #### Bien Hallado
 
-You have a striking ability to charm y pacify people y creatures you've just met.
-Once they get to know you, however, their opinions are more likely to be based on experience; this Foco works only once on a target.
+Encandilas y pacificas las criaturas que acabas de conocer.
+Cuando os conocéis mejor, sus opiniones se basan más en lo que han visto de ti.
+Este Foco solo afecta a un objetivo.
 
-Nivel 1: Reacción rolls made by those the party meets are given a +1 bonus so long as you are present, whether or not you do the talking.
-Even hostile encountered beings will usually give the party a ronda to parley before attacking unless they're in ambush or have a clear reason for immediate violence.
+Nivel 1: Las tiradas de reacción obtienen un bono de +1 siempre que estés presente, aunque no seas tu quien habla.
+Aun el enemigo más hostil dará una ronda de parlamento antes de atacar a menos que estén emboscando el grupo por alguna razón clara.
 
-Nivel 2: Once per game session, when a reaction roll is made, cause the subject to be as friendly y helpful to you y your party as it's plausibly possible for them to be.
-It's up to the GM to decide why the creature becomes so; it might be mistaken about your nature, or find you hilarious, or perhaps want a favor from you y your allies.
+Nivel 2: Una vez por sesión de juego, cuando hace una tirada de reacción, haces que el sujeto sea amistoso y dispuesto a ayudar (según sea razonable para el).
+El GM decidirá porqué: quizás os ha confundido con otro, os encuentra divertidos o quiere un favor vuestro.
 
 #### Asalto Torbellino
 
-You are a frenzy of bloody havoc in melee combate, y can hack down numerous lesser foes in close combate… assuming you survive being surrounded.
+Eres un frenético torbellino de sangre en combate cuerpo a cuerpo y puedes despachar a múltiples enemigos inferiores a la vez.
 
-Nivel 1: Gain Cortar as a bonus habilidad.
-Once per escena, as an Rápida action, apply your Shock damage to all foes within melee range, assuming they're susceptible to your Shock.
+Nivel 1: Obtienes Cortar como una habilidad bonus.
+Una vez por escena, mediante una acción rápida, aplica tu daño de Shock a todos los enemigos a distancia cuerpo a cuerpo (asumiendo que pudieran recibir tu daño de Shock).
 
-Nivel 2: The first time you kill someone in a ronda with a normal attack, either with its rolled damage on a hit or with the Shock damage it inflicts, instantly gain a second attack on any target within range using any Ready weapon you have.
+Nivel 2: La primera vez que mates a alguien en una ronda con un ataque normal, ya sea con daño normal o Shock, ganas un segundo ataque que puedes hacer a un objetivo al alcance con la misma arma.
 
 #### Sangre Xeno
 
-You have been both blessed y cursed by some exotic supernatural or alien bloodline.
+Has sido bendecido y maldecido por algún linaje exótico o alienígena.
 
-Nivel 1: Choose one set of benefits from the list below to reflect your alien heritage.
-Other gifts may exist.
+Nivel 1: Elige 1 opción de la lista para representar tu linaje.
+Podrían existir otras bendiciones.
 
-- You are immune to heat damage y can breathe y see through smoke without hindrance.
-- You are water-adapted y can breathe water y see through it up to 120' regardless of light.
-  You swim at double your normal Move rate.
-- You were built to heavier or lighter gravity conditions; gain a +1 to either your Fuerza or Destreza modifiers, to a maximum of +3, y a -1 penalty to the modifier of the other attribute.
-- You are nourished by invisible radiations y need neither eat, sleep, nor breathe.
-  You can see clearly even in the absence of any light.
+- Eres inmune al daño de calor y puedes respirar y ver a través del humo.
+- Estás adaptado al agua, puedes respirar y ver sin necesidad de luz hasta 120 pies debajo del agua.
+  Nadas al doble de tu movimiento normal.
+- Tu cuerpo está adaptado a una gravedad superior o inferior.
+  Gana +1 a tus modificadores de Fuerza o Destreza (máximo +3) y un penalizador de -1 al otro atributo.
+- Te alimentas de radiación invisible y no necesitas comer, dormir o respirar.
+  Puedes ver claramente sin luz.
 
 #### Defensor Valiente
 
-You are a bodyguard, shieldbearer, or other gifted defender of others, accustomed to the roil of bloody battle y desperate struggle.
-You have an exceptional ability to shield your allies from the attacks of those who would slay them.
+Eres un guardaespaldas, un portador de escudos o cualquier defensor acostumbrado al rugir de la batalla y los conflictos desesperados.
+Tienes una habilidad excepcional para escudar a tus aliados de los ataques que podrían matarles.
 
-Nivel 1: Gain Cortar or Golpear as a bonus habilidad.
-Gain a +2 on all pruebas de habilidad for the Screen Ally combate action.
-You can screen against one more attacker per ronda than your habilidad would normally allow.
-Once per ronda, you can Screen Ally against even intangible spells or magical attacks or bodily shield them from an area-effect explosion or magic.
-Such attempts require the usual successful opposing prueba de habilidad, with the assailant using their Magia habilidad.
+Nivel 1: Obtienes Cortar o Golpear como una habilidad bonus.
+Ganas +2 a todas las pruebas de habilidad cuando usas la acción proteger un aliado.
+Puedes proteger de un atacante adicional por ronda de lo que tu habilidad normalmente permitiría.
+Una vez por ronda, puedes proteger a un aliado hasta de hechizos intangibles, ataques mágicos o interponer tu cuerpo frente a una explosión o magia.
+Estos intentos requieren una tirada opuesta de habilidad contra la Magia del atacante.
 
-Nivel 2: The first Screen Ally prueba de habilidad you make in a ronda is always successful.
-Gain +2 CA while screening someone.
-You can screen against foes as large as ogres or oxen.
+Nivel 2: El primer intento en la ronda de proteger a un aliado siempre es exitoso.
+Ganas +2 a la CA mientras estés protegiendo a alguien.
+Puedes proteger a tus aliados de enemigos tan grandes como ogros.
 
 ## Finalización de la Creación de Personaje
 

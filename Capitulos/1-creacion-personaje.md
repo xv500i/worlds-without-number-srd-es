@@ -503,7 +503,7 @@ Every Bardo gains A Thousand Tongues as a starting art, plus one more of their c
 As they advance in levels, they can pick additional artes.
 
 A Thousand Tongues: Your artes that require communication are intuitively understood by all intelligent creatures, whether or not you speak their language.
-You can learn a new language with no more than a week of study with a native speaker.
+You can learn a new language with no more than a semana of study with a native speaker.
 
 Battle Cry: Commit Effort for the día as an Rápida action to bolster your allies.
 They gain +1 to hit, tiradas de salvación, y damage, including Shock, for one ronda per level.
@@ -685,7 +685,7 @@ This CA can be modified by shields or Destreza modifiers, but not by armor.
 Howl of Distant Summons: You can call former animal companions to your side by Committing Effort for the día as a Acción Principal.
 The howl extends through time as well as space, y the subject will have received the message in time to reach your side within five minutes after you call for it.
 Once summoned, you may bind it again if you have no current companion.
-If the journey is exceptionally dangerous, difficult, or long, you'll need to make a Cha/Supervivencia prueba de habilidad against a difficulty of 10 or more; on a failure, the beast could not make the journey y cannot be called by this power for another week.
+If the journey is exceptionally dangerous, difficult, or long, you'll need to make a Cha/Supervivencia prueba de habilidad against a difficulty of 10 or more; on a failure, the beast could not make the journey y cannot be called by this power for another semana.
 
 Saber the Weak Spot: Whenever inflicting damage on a beast with a weapon or physical attack, roll the damage twice y take the higher score.
 Optionally, Commit Effort for the escena as an Instantánea action when an ally within earshot hits a beast; your shouted advice or distracting help allows them to roll damage twice y take the better result as well.
@@ -1060,28 +1060,28 @@ This CA can be modified by small shields y your Destreza modifier, but not by ar
 
 ### The Elementalista [PENDIENTE]
 
-Elementalists are lanzar conjuros Mages who focus on the manipulation of the material world around them.
+Elementalistas are lanzar conjuros Mages who focus on the manipulation of the material world around them.
 While they are capable of using Alta Magia, their specialist spells focus chiefly on wielding the classical elements of fire, air, water, y earth.
 
 #### Elementalista Beneficios
 
-All Elementalists gain Magia as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
+All Elementalistas gain Magia as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
 
-Elementalists can prepare y cast Alta Magia spells in addition to the spells specific to Elementalists.
-As usual for spellcasters, Elementalists can't cast spells or use artes while armored or holding a shield.
+Elementalistas can prepare y cast Alta Magia spells in addition to the spells specific to Elementalistas.
+As usual for spellcasters, Elementalistas can't cast spells or use artes while armored or holding a shield.
 
-Elementalists are not as talented at general Alta Magia research as Altos Magos are, but their studies still bear fruit in time.
+Elementalistas are not as talented at general Alta Magia research as Altos Magos are, but their studies still bear fruit in time.
 Each time they advance a level, they can pick a new Alta Magia spell or an Elementalista spell to add to their spellbook.
 They must be able to cast the spell to add it to their selection.
 
-Elementalists gain the Elemental Resilience y Elemental Sparks artes as part of their basic training, y may pick one additional art from the list below.
+Elementalistas gain the Elemental Resilience y Elemental Sparks artes as part of their basic training, y may pick one additional art from the list below.
 Further artes are learned as they advance in personaje level, as given in the tables below.
 Once chosen, an art cannot be changed.
 
 #### Elementalista Artes
 
 Elementalista Effort is calculated as usual, with each PC's maximum being equal to one plus their Magia habilidad level plus the better of their Inteligencia or Carisma modifiers.
-Parciales Elementalists have a score one point lower than this, albeit not less than one.
+Parciales Elementalistas have a score one point lower than this, albeit not less than one.
 
 Elemental Resilience: You are unharmed by mundane extremes of cold or by heat less than that of a furnace.
 You suffer only half damage from magical or extremely intense flame or frost attacks.
@@ -1885,29 +1885,29 @@ For the rest of the escena, you gain the benefits of the Apprehend the Arcane Fo
 
 ### The Nigromante [PENDIENTE]
 
-Necromancers are those lanzar conjuros Mages who deal with the energies of life y death.
+Nigromantes are those lanzar conjuros Mages who deal with the energies of life y death.
 
 #### Nigromante Beneficios
 
-All Necromancers gain Magia as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
+All Nigromantes gain Magia as a bonus habilidad, acquiring it at level-0, or level-1 if was already level-0.
 
-Necromancers can prepare y cast Alta Magia spells in addition to the spells specific to Necromancers.
+Nigromantes can prepare y cast Alta Magia spells in addition to the spells specific to Nigromantes.
 Some of the latter are given on the following pages, but others doubtless exist.
-As usual for spellcasters, Necromancers can't cast spells or use artes while armored or holding a shield.
+As usual for spellcasters, Nigromantes can't cast spells or use artes while armored or holding a shield.
 
-Necromancers are not as talented at general Alta Magia research as Altos Magos are, but their studies still bear fruit in time.
+Nigromantes are not as talented at general Alta Magia research as Altos Magos are, but their studies still bear fruit in time.
 
 Each time they advance a level, they can pick a new Alta Magia spell or a Nigromante spell to add to their spellbook.
 They must be able to cast the spell to add it to their selection.
 
-Necromancers can pick an art specific to their tradition from the adjacent list.
+Nigromantes can pick an art specific to their tradition from the adjacent list.
 Further artes are learned as they advance in personaje level, as given in the tables below.
 Once chosen, an art cannot be changed.
 
 #### Nigromante Artes
 
 Nigromante Effort is calculated as usual, with each PC's maximum being equal to one plus their Magia habilidad level plus the better of their Inteligencia or Carisma modifiers.
-Parciales Necromancers have a score one point lower than this, albeit not less than one.
+Parciales Nigromantes have a score one point lower than this, albeit not less than one.
 
 Bonetalker: You can see y communicate with any undead creature, regardless of a shared language or the creature's natural state of invisibility.
 By Committing Effort for the escena you can sense the surface thoughts of any visible undead, including an impression of any commands or behavior it has been ordered to carry out.
@@ -2714,7 +2714,7 @@ On a success, the PC gets an impression of whether the course of action will lea
 On a failure, the GM gives a random result.
 
 Multiplying the ritual costs by 10 adds +1 to the prueba de habilidad, thus, a sacrifice of 1,000 pp worth of livestock gets a +2 on the check.
-The same course of action cannot be divined more than once a month.
+The same course of action cannot be divined more than once a mes.
 
 ##### Curses y Blessings
 

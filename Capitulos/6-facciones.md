@@ -34,7 +34,7 @@ A kingdom may have more military than the Infantry unit they have, but that Infa
 
 ## The Faction Turn
 
-Every month or so, the GM should run a faction turn.
+Every mes or so, the GM should run a faction turn.
 This turn may take place more often during times of intense activity, or less often if the campaign world is quiet.
 In general, a faction turn after every adventure is a good average, assuming the PJs don't have back-to-back adventures.
 
@@ -67,7 +67,7 @@ A location is simply wherever the GM thinks it should be.
 Assets can move locations, either with the Move Asset faction action or with a special ability possessed by the Asset itself or an allied unit.
 Generally, whenever an Asset moves, it can move one turn's worth of distance.
 
-As a rule of thumb, for a one-month turn, this is about one hundred miles.
+As a rule of thumb, for a one-mes turn, this is about one hundred miles.
 This is as far as an organization can shift itself in thirty days while still maintaining some degree of control y cohesion.
 The GM may adjust this distance based on the situation; if the campaign is taking place in an island archipelago with fast sea travel it's going to be easier to move long distances than if the Asset has to march through mountains to get there.
 

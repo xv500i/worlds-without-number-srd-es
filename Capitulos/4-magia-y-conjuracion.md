@@ -1,121 +1,120 @@
-# Magia y Spellcasting
+# Magia y lanzamiento de hechizos
 
-Altos Magos, Necromancers, Elementalists, y Invocadores are all capable of casting spells.
-In addition, PNJ wizards may also have access to lanzar conjuros, though PNJs seldom have classes as PJs do.
+Los Altos Magos, Nigromantes, Elementalistas y Invocadores son capaces de lanzar hechizos.
+Adicionalmente, los PNJ magos pueden tener acceso a lanzar hechizos pero raramente tienen una clase como los PJ.
 
-This section of the rules describes such sorcerous matters.
+## Conjuros y artes
 
-## Conjuros y Artes
+Los encantamientos mágicos se conocen usualmente como hechizos.
+Cada uno tiene un poder que se mide en niveles, siendo el 1 (relativamente débil) hasta nivel 5 (lo más potente).
 
-Magical invocations are known conventionally as spells, each one ranked in power from level one, the relatively weakest, to level five, the most potent.
+La invocación de hechizos antiguos se conocen como la Alta Magia.
+Estos hechizos son la herencia común de todos los lanzadores de hechizos.
+Los landadores de hechizos los puede aprender y usar.
+Dependiendo de la tradición arcana, puedes tener disponibles sólo algunos de los hechizos.
 
-The common corpus of ancient spells is known as Alta Magia.
+Además de los hechizos, los magos tienen acceso a las artes, unas técnicas mágicas que les permiten producir efectos de manera fácil y rápida.
+La mayoría de magos aprenden 1 o 2 artes durante su aprendizaje y pueden aprender más según avancen en su carrera.
 
-These spells are the common heritage of all lanzar conjuros mages, y any lanzar conjuros mage can learn y use them.
+Cada tradición tiene sus artes y sólamente los miembros de la tradición los pueden aprender.
+Los aventureros que tengan dos clases de mago pueden aprender artes de ambas, pero cada clase debe elegir las artes individualmente.
 
-Specific arcane traditions such as Elementalists or Necromancers also have bodies of spells specific to their tradition.
-Only they can learn or cast these enchantments.
+## Preparar y lanzar hechizos
 
-In addition to spells, mages commonly have access to artes, magical techniques that allow them to produce certain effects quickly y easily.
-Most mages learn one or two artes as an apprentice y gradually master more as they advance in habilidad.
+Los lanzadores de hechizos deben aprender los hechizos antes de lanzarlos.
+Esto puede suceder porque otro mago se lo enseñó o porque encontraron el hechizo en un grimorio.
+Los hechizos específicos de una tradición no se pueden aprender si no formas parte de la tradición.
 
-Every tradition has its own body of artes, y only members of that tradition can ever learn them.
-Adventurers who take dual Mago classes can learn artes from both, but each class must choose its artes individually; a Parciales Alto Mago/Parciales Curandero couldn't use his Alto Mago art picks to choose Curandero artes, or vice-versa.
+### Aprendizaje de hechizos
 
-## Preparing y Casting Conjuros
+El aprendizaje de un hechizo requiere 1 semana por nivel del hechizo menos una semana por cada nivel de la habilidad Magia del aprendiz (mínimo 1 día).
+Al final de este periodo, el aprendiz tendrá una copia escrita del hechizo.
+Debes tener acceso a esta copia para preparar el hechizo cada vez.
+Sin las fórmulas, tablas y diagramas, el mago no será capaz de sintonizarse con las energías taumatúrgicas necesarias.
+La colección de todos los artefactos escritos que tiene un mago se suele llamar grimorio o libro de hechizos, aunque pueden adoptar cualquier forma.
 
-Each spellcaster must first learn a spell before they can cast it.
-They may be taught by a mage who already knows the spell, even if they're from a different tradition, or they must find a grimoire laying out the fine details of the incantation.
-Specialist spells specific to a tradition cannot be learned by mages outside that tradition.
+Si el grimorio se pierde, el mago puede construir uno nuevo invirtiendo el mismo tiempo que tardaría en volver a aprender todos los hechizos.
+No consideres el coste de materiales o dinero para esto.
 
-### Aprendizaje a Spell
+Un mago debe poder lanzar un hechizo para aprenderlo.
 
-Aprendizaje a spell requires one week per spell level, less one week per level of the learner's Magia habilidad, down to a minimum of one día.
-At the end of this time the student will either have mastered the contents of a written copy of the spell or created such a copy from their master's tutelage.
-They must continue to retain access to this written document if they are to prepare the spell later, as it is an actual thaumaturgically- attuned artifact in itself.
-Without its formulas, attunement tables, y enchanted diagrams the mage will be unable to prepare the spell for later use.
-The full collection of these documents is generally known as the mage's "grimoire" or "spellbook", though some texts actually take the form of teaching artifacts or physical models.
+Un mago novato solo puede lanzar hechizos de nivel 1, así que solo pueden aprender hechizos de nivel 1 aunque podrían tener un grimorio con hechizos más potentes.
+Simplemente deben esperar a progresar de nivel para lanzarlos.
 
-If this spellbook is lost, the mage can re-create it, but it takes as much time to re-scribe each spell as it would to learn it in the first place.
-No special costs are required in silver or materials.
+### Preparar un hechizo
 
-A mage must be able to actually cast the spell in order to learn it.
+Cuando el grimorio esté listo, el mago necesita un tiempo de concentración para preparar los hechizos.
 
-A novice mage can cast only first level spells, so they can learn only first level spells as well, even if they somehow come into possession of a grimoire with a more potent incantation.
-They'll need to wait until their own enlightenment is sufficient to cast the spell before they can finally master it.
+El número de hechizos que puede preparar un mago varía según su nivel.
+Desde 2 o 3 para un mago de nivel 1 hasta 12 para un mago de nivel 10.
+El mago puede preparar cualquier hechizo que tenga en su grimorio.
+Puede distribuir la preparación con los hechizos del nivel que quiera, enfocándose en hechizos poderosos o útiles según convenga.
 
-### Preparing a Spell
+La preparación de los hechizos dura 1 hora y solo se puede realizar después de una noche de descando adecuado, cuando la mente del mago está fresca y maleable.
+Una vez un hechizo se prepara, éste sigue preparado hasta que se reemplace por otro.
 
-Once the spellbook is prepared, the mage must perform the necessary attunements y propitiations to prepare the spell for casting.
+### Lanzar conjuros preparados
 
-The number of spells a mage can prepare at once varies with their experience level, from as few as two or three at first level to as many as twelve when at tenth level.
-The mage may prepare any spell they have in their spellbook; there's no obligation to prepare a certain number of low-level spells should the mage wish to fill all their available "slots" with their most powerful magics y run the risk of lacking some lesser, yet more useful spell.
+Cuando el mago haya preparado los hechizos, los podrá lanzar.
+Lanzar el hechizo suele requerir una Acción Principal, tener una mano libre y poder hablar.
+Las gesticulaciones y recitamientos arcanos son muy difíciles de ocultar, aunque es imposible discernir qué hechizo se está lanzando solo con los sentidos.
 
-Preparing a new set of spells takes an hour, y can only be done after a good night's rest, when the mage's mind is most fresh y malleable.
-Once spells have been prepared they remain so indefinitely until replaced with a different set of magics.
+Lanzar un hechizo necesita concentración.
+Si un mago ha recibido daño o ha sido vapuleado durante una ronda, no pueden lanzar hechizos esa ronda.
+Un mago que actúe tarde en una ronda corre el riesgo de ser herido y romper su concentración.
 
-### Casting Conjuros Preparados
+Los hechizos no se pueden lanzar si llevas armadura o cualquier ropa restrictiva.
+Materiales profanos, vestimenta ajustada y otras condiciones ocultistas pueden romper el flujo de las energías (como un escudo o algo muy pesado).
+Estas mismas restricciones se aplican al uso de artes.
 
-Once a set of spells is prepared, the mage may then cast them at their leisure.
-Casting a spell usually requires a Acción Principal y at least one free hand, along with vocalizations at least as loud as clear normal conversation.
-The arcane gesticulations y vocal incantations are quite obviously occult to any onlookers, but it's usually impossible to tell which spell a mage is casting merely by looking at them.
+Un mago puede lanzar un número limitado de hechizos durante un día antes de tener que descansar.
+Los magos novicios pueden lanzar 1 hechizo, mientras que los maestros pueden lanzar 6.
+El hechizo que lance debe ser uno de los que el mago haya preparado.
+En consecuencia, un lanzamiento de nivel 1 o de nivel 5 cuentan lo mismo para el límite de hechizos diarios.
 
-Casting a spell requires focus y undisturbed concentration.
-If a mage has taken hit point damage or has been severely jostled in a ronda, they cannot cast magic that ronda.
-Thus, a mage who acts late in a ronda runs the risk of being hurt y having their concentration spoiled, thus forcing them to do something other than cast a spell when their turn comes around.
+Los hechizos se pueden lanzar múltiples veces mientras el mago tenga lanzamientos disponibles.
 
-Conjuros cannot normally be cast while wearing armor or restrictive clothing.
-The profane materials, restrictive fit, y unsalutary occult configurations of armor spoil the necessary flow of energy, as does the bulk y clumsiness of a shield.
-The same hindrances usually also spoil the use of any artes the tradition may teach, y not just lanzar conjuros itself.
+Los aventureros que son magos parciales tienen límites en contraste con los magos especializados.
+Los magos parciales pueden lanzar menos hechizos al día, el nivel máximo de hechizo es inferior y la cantidad de hechizos que prepara es ligeramente inferior.
+Sin embargo, los magos parciales cuentan su nivel completo para efectos de hechizos.
+Por ejemplo, un nigromante parcial de nivel 3 que lance Ataúd Centellante provocará 3d8 puntos de golpe, tal y como lo haría un nigromante no parcial.
 
-A mage can cast only so many spells each día before needing a full night's rest to recover.
-Novices can cast only one spell, while masters can manage six.
-The spell to be cast may be selected from any prepared by the mage; the same power can be used to invoke a mighty fifth-level spell or a relatively modest first-level incantation.
+### Criaturas, objetivos y visibilidad
 
-The same spell may be cast more than once, if the mage has multiple castings left for the día.
+Algunos hechizos o poderes afectan a objetivos o criaturas, otros requieren que los objetivos sean visibles.
+Cuando un hechizo menciona "criatura" se refiere a una entidad animada, esté viva, muerta o sea artificial.
+Las plantas no son criaturas a menos que sea un monstruo.
 
-Adventurers who take the Parciales Mago class are more limited than more focused specialists.
-They are able to cast fewer spells each día y the maximum level of spell they can cast is also significantly lower as compared to an equivalent full Mago.
-The total spells they can prepare for the día are also often somewhat fewer than that of a full Mago.
-When they cast the spells, however, any level-based effects also use their full level, so a third-level Parciales Nigromante's invocation of The Coruscating Coffin does 3d8 damage, just as a full Nigromante would.
+Un hechizo que se pueda usar con varios objetivos puede incluir el lanzador o no, a menos que el hechizo diga lo contrario.
+Si el hechizo especifíca que afecta solo a los objetivos elegidos, entonces los objetivos no elegidos no son afectados.e affected indiscriminately.
 
-### Creatures, Targets, y Visibility
+Un objetivo visible es un objetivo que el mago podría ver o cuya posición se pueda distinguir.
+Si no se especifica un rango máximo para el hechizo, asume que no podría ir más lejos que un disparo de arco.
 
-Many spells or poderes specify particular targets or creatures, or require that a target be visible.
-For purposes of these spells, "creature"
-means any animate entity, whether living, undead, or synthetic.
-Plants do not qualify as creatures unless they're some sort of plant monster.
+## Lanzadores de hechizos parciales duales
 
-A spell that can be aimed or used on one or more targets can include the caster as one such potential target, unless the spell indicates otherwise.
-If a spell specifies that it applies only to "chosen targets", the mage can pick y choose; otherwise all in the area are affected indiscriminately.
-
-A "visible" target is a target the mage can see or whose exact location is obvious to the caster.
-If a maximum range isn't given, assume it's can be no more than a bowshot away from the wizard.
-
-## Dual Parciales Spellcasters
-
-Adventurers who take two different Parciales Mago spellcaster classes use the table below to determine how many spells they can prepare y cast each día.
-A dual Parciales Mago can prepare y cast spells from either of their traditions.
-PJs who pick one spellcaster partial y one non-spellcaster, like a Nigromante/Curandero, do not use this table, but instead use the usual partial spellcaster table for their class.
+Los aventureros que tengan dos clases parciales de mago usan la siguiente tabla para determinar los hechizos que pueden preparar y lanzar.
+Los magos duales pueden preparar y lanzar hechizos de las dos tradiciones.
+Los PJ que eligen una clase lanzadora de hechizos parcial y otra no lanzadora (como Nigromante y Curandero) no usan esta tabla, sino que usan la de los magos parciales de la clase que elijan.
 
 ### PJs with Dual Spellcasting Traditions
 
-| Nivel | Max Nivel | Lanzamientos de Conjuro | Conjuros Prepared | Artes Gained                                                          |
-| ----- | --------- | ----------------------- | ----------------- | --------------------------------------------------------------------- |
-| 1     | 1         | 1                       | 3                 | As per both partial classes, gaining each level's art picks as usual. |
-| 2     | 1         | 1                       | 4                 |                                                                       |
-| 3     | 1         | 2                       | 5                 |                                                                       |
-| 4     | 2         | 2                       | 6                 |                                                                       |
-| 5     | 2         | 2                       | 8                 |                                                                       |
-| 6     | 2         | 3                       | 9                 |                                                                       |
-| 7     | 3         | 3                       | 10                |                                                                       |
-| 8     | 3         | 4                       | 12                |                                                                       |
-| 9     | 3         | 4                       | 13                |                                                                       |
-| 10    | 4         | 5                       | 15                |                                                                       |
+| Nivel del personaje | Nivel máximo de hechizo | Lanzamientos de hechizos | Hechizos preparados | Artes                                                      |
+| ------------------- | ----------------------- | ------------------------ | ------------------- | ---------------------------------------------------------- |
+| 1                   | 1                       | 1                        | 3                   | Usa ambas clases parciales, ganando los artes de cada una. |
+| 2                   | 1                       | 1                        | 4                   |                                                            |
+| 3                   | 1                       | 2                        | 5                   |                                                            |
+| 4                   | 2                       | 2                        | 6                   |                                                            |
+| 5                   | 2                       | 2                        | 8                   |                                                            |
+| 6                   | 2                       | 3                        | 9                   |                                                            |
+| 7                   | 3                       | 3                        | 10                  |                                                            |
+| 8                   | 3                       | 4                        | 12                  |                                                            |
+| 9                   | 3                       | 4                        | 13                  |                                                            |
+| 10                  | 4                       | 5                        | 15                  |                                                            |
 
-## Alta Magia Conjuros
+## Conjuros de Alta Magia
 
-Any spellcaster can learn y cast Alta Magia spells, albeit Altos Magos tend to have the artes best suited for enhancing y manipulating these sorceries.
+Cualquier lanzador de hechizos puede aprender y lanzar Alta Magia, aunque los Altos Magos tienen artes que los hacen especialmente diestros en la manipulación de los hechizos.
 
 ### Abdication of Temporal Presence Nivel 5 [PENDIENTE]
 
@@ -131,14 +130,15 @@ No special talentos are granted by this transformation, but the target will perf
 Their non-magical clothing will transform to whatever clothing is appropriate to the target, y they will gain an intuitive ability to speak y understand the target's native tongue.
 The spell lasts until dawn of the día after casting it, whereupon the targets y any transformed clothing revert back to their original seeming.
 
-### Apprehending the Arcane Form Nivel 1
+### Comprensión de la forma arcana Nivel 1
 
-The mage opens up their mind to the presence of occult energies.
+El mago abre su mente a la presencia de energías ocultas.
 
-For fifteen minutes per personaje level, they are capable of seeing active magical effects, curses, enchantments, or other dweomers as colored auras or patterns of light.
-They may identify magical items y get a one-sentence description of their purpose or most significant poderes, y may get more sophisticated answers with successful Sab/Magia pruebas de habilidad at difficulties of 8 or more depending on the subtlety of the enchantment.
-Mages with prepared spells are visible to the caster, though which spells the subject might have prepared is not knowable.
-As a side effect of this spell, the ambient thaumic currents cast enough quasi-light to allow the caster to see normally even in perfect darkness.
+Durante 15 minutos por nivel de personaje, el mago puede ver efectos mágicos activos, maldiciones o encantamientos como auras de colores o patrones de luz.
+Puedes identificar objetos mágicos obteniendo una frase escueta de su propósito o sus poderes.
+Puedes obtener más información con una prueba de Sabiduría/Magia con dificultad 8 o superior para efectos esotéricos.
+Los magos que tengan hechizos preparados son visibles a este efecto, aunque no se puede distinguir los hechizos específicos.
+Como efecto secundario, el hechizo captura las corrientes taumatúrgicas del ambiente y permite al lanzador ver en la oscuridad.
 
 ### Banishment to the Black Glass Labyrinth Nivel 5 [PENDIENTE]
 
@@ -179,17 +179,18 @@ A pool of water, mirror, open flame, polished crystal, or other luminous or refl
 The location must either be within one hundred feet per caster level or be a location the caster has physically occupied before.
 The caster perceives the location as if he were standing at the targeted point within it, seeing y hearing events there as if he were present.
 This spell cannot scry locations that have been magically warded, y scrying the same location repeatedly is hindered by the resonance created by the spell.
-The spell cannot perceive the same area twice within the same week, or position its target point so as to overlap a prior area with its perceptions within that time.
+The spell cannot perceive the same area twice within the same semana, or position its target point so as to overlap a prior area with its perceptions within that time.
 If a target present in the area has more hit dice than the caster has levels, they get a Mental tirada de salvación to get an uncanny sense of being watched, something that will alert those cognizant of this spell.
 This spell lasts until the caster performs some action other than focusing on the scrying.
 
-### Cognitive Supersession of the Inferior Orders Nivel 1
+### Sustitución cognitiva de órdenes inferiores Nivel 1
 
-The mage targets a visible, normal, non-magical animal or insect, obtaining temporary control of the beast y the ability to share its senses.
-The animal gains a telepathic bond with the caster, obeying any non-suicidal command y allowing the mage to perceive everything it perceives.
-The beast will not fight for the caster, but can perform complex acciones entirely out of personaje for it while under the mage's control.
-The mage must focus to share the beast's senses, requiring a Acción Principal y leaving the mage unable to act physically while so focused.
-The spell lasts until the mage releases the beast, it is dispelled, or it is cast again.
+El mago elige un objetivo visible que sea un animal o insecto no mágico.
+El mago obtiene el control de la bestia y comparte sus sentidos.
+El objetivo obtiene un vínculo telepático con el lanzador y obedece cualquier orden no suicida.
+El objetivo no luchará para el lanzador pero puede realizar acciones complejas incluso fuera de su comportamiento habitual.
+El mago debe concentrarse para conectarse con los sentidos de la bestia, usando su acción principal y quedándose quieto.
+El hechizo dura hasta que el mago libere la bestia, se lance otra vez o se disipe.
 
 ### Conjunct the Vital Viscera Nivel 3 [PENDIENTE]
 
@@ -215,22 +216,24 @@ The caster sets up a triggered resonance of dispelling magic which may later be 
 Until the next dawn, the mage may negate magic as if with an Extirpar Arcanos spell as an Instantánea action.
 Once this negation is triggered, the spell ends.
 
-### The Coruscating Coffin Nivel 1 [PENDIENTE]
+### Ataúd Centellante Nivel 1 [PENDIENTE]
 
 A thaumic discharge is focused on a single visible creature within one hundred feet per caster level, wreathing them in a lethal mantle of crackling energy.
 The target suffers 1d8 damage per caster level, with a Física save for half.
 PNJ targets with only 1 hit die will inevitably be slain regardless of the damage done.
 The spell cannot be blocked by non-magical intervening barriers, provided the caster can see the target with their unaided vision.
 
-### Damnation of the Sense Nivel 1
+### Condenación de la percepción Nivel 1
 
-The caster targets a visible creature within two hundred feet.
-The target gets a Mental tirada de salvación to resist; on a failure, one sense of the caster's choice is entirely under the caster's control for the rest of the escena, while a success leaves them bound only for the next ronda.
+El lanzador elige a una criatura visible a 200 pies.
+El objetivo realiza una salvación mental para resistirse.
+Si falla, el lanzador obtiene el control de un sentido que elija del objetivo hasta el final de la escena.
+Si tiene éxito, solo lo obtiene para la siguiente ronda.
 
-Any false impression may be given, or any true one concealed, y a creature may be left effectively blinded or deafened.
-Distracting tactile sensations can force the victim to make a Física tirada de salvación in order to act each ronda.
-Blinded creatures can't make ranged attacks y roll all melee hit rolls twice, taking the worst result.
-If a creature thinks itself in mortal peril its excitement allows it to make a Mental save to throw off the spell at the end of each ronda.
+El lanzador puede enviar cualquier información sensorial (sea real o no), incluso cegando o dejando sorda la víctima.
+Si afecta al tacto, la víctima debe realizar una salvación física antes de actuar cada ronda.
+Las criaturas cegadas no pueden hacer ataques a distancia y usan el peor de 2 dados en las tiradas cuerpo a cuerpo.
+En el caso de que una criatura detecte que está en peligro mortal, puede realizar una tirada de salvación mental para liberarse cada ronda.
 
 ### The Dazzling Prismatic Hemicycle Nivel 5 [PENDIENTE]
 
@@ -238,13 +241,12 @@ A blinding fan of impossible colors cascades over all targets in front of the ca
 Each creature within that area must make a Física tirada de salvación; those who fail roll 1d6.
 On a 1, they are unharmed, on a 2 they collapse into a handful of dust, on a 3 they fall unconscious for an hour, on a 4 they go violently insane for the next hour y attack all around them, on a 5 they turn to stone, y on a 6 they become utterly enthralled to the caster's commands for the next hour, as if under the effect of an Ineluctable Shackles of Volition spell.
 
-### Decree of Ligneous Dissolution Nivel 1
+### Decreto de disolución vegetal Nivel 1
 
-Wood, linen, cotton, rope, y other plant- or fungus-derived matter is annihilated by a wave of entropic force that washes through an area near the caster.
-The mage targets a point within one hundred feet per caster level y designates a number of contiguous 10-foot cubes within that area equal to or less than their caster level.
-All non-magical plant matter within that area immediately erodes away to dust.
-Enchanted objects of plant matter cannot be affected, but ordinary plant-based clothing, bows, or wooden-hafted weapons will be destroyed.
-If used against plant-based monsters, the spell does 1d10 damage per caster level, with a Física save for half.
+Madera, algodón, lino, cuerda u otro objeto hecho de planta/hongo es destruído por una onda de fuerza entrópica.
+El mago elige un punto a 100 pies por nivel de lanzador y designa un número de cubos de 10 contiguos pies igual a su nivel de lanzador.
+Todos los objetos hechos de planta que no sean mágicos de convierten en polvo.
+Usado contra monstruos hechos de planta, el hechizo provoca 1d10 de daño por nivel del lanzador, con una salvación física para la mitad.
 
 ### Decree of Lithic Dissolution Nivel 2 [PENDIENTE]
 
@@ -284,13 +286,14 @@ If used on a cabinet, backpack, pocket, or other such container it can be no lar
 If used on a creature, it attempts to tear out the subject's innards; if the subject has equal or fewer hit dice than the caster, it must make a Física save or die instantly.
 Whether or not it perishes, it suffers 1d10 damage per caster level, with a Física save for half.
 
-### The Excellent Transpicuous Transformation Nivel 1
+### Transformación Invisible Nivel 1
 
-The mage chooses up to one visible willing target per caster level provided they are within 100 feet, though afterwards the targets can separate freely.
-The targets y all they wear or carry become perfectly transparent.
-Missile attacks against invisible foes are largely impossible, y melee attacks against them usually suffer a -4 penalty to hit rolls.
-The spell lasts for up to an hour per caster level, but it breaks if a subject performs some violent motion, such as running, attacking, or casting a spell.
-Once broken for one subject, it breaks for all.
+El mago elige hasta 1 criatura visible voluntaria por nivel de lanzador.
+Las criaturas deben estar dentro de 100 pies, aunque luego se pueden separar.
+Los objetivos y su equipo se hacen transparentes.
+Los ataques a distancia con misíles son casi imposibles, mientras que los ataques cuerpo a cuerpo sufren un -4 a las tiradas de impactar.
+El hechizo dura hasta 1 hora por nivel de lanzador pero se disipa si un objetivo realiza un movimiento violento como correr, atacar o lanzar un hechizo.
+Una vez se disipa, todos los objetivos dejan de ser afectados.
 
 ### Exhalation of Congelating Cold Nivel 3 [PENDIENTE]
 
@@ -315,7 +318,7 @@ If cast on a very large enchantment, only the portion within the spell's zone of
 
 The caster probes the near currents of fate to discern the likely immediate outcome of an action.
 The caster describes a particular action they or a comrade intend to presently undertake, whereupon the GM tells them what is most likely to happen in consequence within the first five minutes after the action, as the GM thinks it most probable.
-This spell cannot be used more than once a week on the same general topic.
+This spell cannot be used more than once a semana on the same general topic.
 
 ### The Glass Chimes of the Bamboo Terrace Nivel 3 [PENDIENTE]
 
@@ -332,7 +335,7 @@ The maximum range of the chimes is ten miles per caster level, y they persist un
 A single visible living creature is struck with a grim geas, forcing it to comply with a particular command or else suffer a progressively- worse affliction.
 The caster may lay one single-sentence command on the target that is neither suicidal, indefinitely imprecise, nor likely physically impossible for them to comply with.
 Thus, the caster could geas a man to kill his son or never seek to harm his lord, but he could not reasonably command a peasant to become king or bind someone to forever after comply with a master's arbitrary commands.
-If the target then defies that geas or unreasonably delays its execution, they suffer an agonizing progressive wasting disease that will inevitably kill them in 1d6 weeks, applying -2 to their hit rolls y -1 to pruebas de habilidad for each week that passes y halving their maximum hit points.
+If the target then defies that geas or unreasonably delays its execution, they suffer an agonizing progressive wasting disease that will inevitably kill them in 1d6 weeks, applying -2 to their hit rolls y -1 to pruebas de habilidad for each semana that passes y halving their maximum hit points.
 If they again begin complying with the geas afterwards or if the curse is lifted, the disease halts y reverses itself at the same rate it progressed.
 An active target can make a Mental save to resist this spell, but they cannot if they are restrained, unconscious, or otherwise subdued.
 The curse lasts until dispelled or the caster lifts it.
@@ -343,25 +346,28 @@ A flattened disc of tremendous heat, sound, y shock is triggered at a visible po
 Everything within the area suffers 1d8 damage from flame, concussion, y sonic shock per caster level, with an Evasion save for half.
 If used in a space less than 40 feet in width, the explosion is channeled through adjacent spaces y passages for an additional 1d6 x 10 feet.
 
-### Imperceptible Cerebral Divulgence Nivel 1
+### Divulgación cerebral imperceptible Nivel 1
 
-The mage focuses on a visible living creature within 100 feet per caster level.
-For the rest of the escena, they immediately receive an impression of the target's surface thoughts y interests, understanding them regardless of any lack of a shared language.
-The caster may ask one question of the target's memories per caster level, but doing so risks breaking the spell; the target can make a Mental save before answering each question y the spell ends if the save is successful.
+El mago se concentra en una criatura viva visible hasta 100 pies por nivel de lanzador.
+Hasta el resto de la escena, reciben inmediatamente una impresión de los pensamientos e intereses superficiales del objetivo, salvando posibles barreras de idioma.
 
-These questions can only query memories, not compel any exercise of judgment or extrapolation.
-This spell is very subtle in its casting, y can be invoked without any visible gestures or audible incantations.
+El lanzador puede hacer una pregunta por nivel de lanzador a las memorias del objetivo, pero hacerlo arriesga que se rompa el hechizo.
+Después de cada pregunta, el objetivo recibe una salvación mental para disipar el hechizo.
+Las preguntas solo pueden acceder a la memoria, no juzgar o extrapolar conocimiento.
+Este hechizo no necesita gestos ni encantamientos auditivos.
 
-### Ineluctable Shackles of Volition Nivel 1
+### Cadenas ineluctables de la voluntad Nivel 1
 
-The mage targets a visible living creature within 100 feet.
-The subject must immediately make a Mental tirada de salvación at a penalty equal to the caster's Magia habilidad or become enthralled to the caster's will.
-Such victims will obey any physical commands issued by the caster, barring ones that seem suicidal or patently meant to result in their murder.
-The caster cannot order the creature to answer questions or perform acts that require independent judgment, nor to use non-physical talentos or spells, but it will fight for the caster or to defend its own life.
-Enchanted victims appear torpid y dazed, y will act only to defend themselves or satisfy their needs.
-The spell lasts until dispelled, or until the caster dies or releases them.
-Every time this spell is cast, however, all prior subjects get an immediate unmodified Mental tirada de salvación to throw it off.
-If the creature has more hit dice than the caster, it gets an unmodified tirada de salvación to end the effect the first time each día it's ordered to do something it finds strongly objectionable.
+El mago elige una criatura viva visible a 100 pies.
+El objetivo debe realizar una salvación mental con un penalizador igual a la habilidad de Magia del lanzador.
+Si falla, se convierte en el siervo del lanzador.
+
+La víctima obedecerá las órdenes físicas del lanzador excepto los intentos suicidas o que le lleven a su asesinato.
+El lanzador no puede obligar a contestar preguntas, usar su juicio, talentos o hechizos, pero puede obligarlo a luchar por el.
+Las víctimas se ven torpes y mareadas, actuando solo para defenderse o satisfacer sus necesidades.
+El hechizo dura hasta que se disipe, el lanzador muera o decida liberarlo.
+Cada vez que le lanza este hechizo, los objetivos anteriores reciben una salvación sin penalizador para salir del embrujo.
+Si la criatura tiene más dados de golpe que el lanzador, recibe una salvación sin penalizador al final de cada día que se le ordene algo que va en su contra.
 
 ### The Inexorable Imputation Nivel 2 [PENDIENTE]
 
@@ -391,15 +397,15 @@ It does not move of its own, but may be pulled along by even one human-sized bea
 The total burden on the palanquin cannot exceed more than two thousand pounds, or it sinks to the ground.
 It lasts until dusk, dawn, or until the statue of the god is struck or insulted, whichever comes first.
 
-### The Long Amber Moment Nivel 1
+### Elusión temporal del ámbar Nivel 1
 
-This spell may be cast as an Rápida spell, provided no other has been cast this ronda, y targets a single willing or helpless creature the caster is touching.
-The subject is shifted out of the flow of conventional time, freezing y being limned in a pale sepia light.
+Este hechizo se puede lanzar mediante una acción rápida si no lanzas ningún otro hechizo durante la ronda y eliges a 1 único objetivo voluntario o indefenso que debes tocar.
+El objetivo sale del flujo habitual del tiempo, congelándose y cambiando a color sepia pálido.
 
-They y all their carried possessions are rendered impervious to all non-magical harm y are frozen in temporal stasis until the spell ends or is dispelled.
-Enchanted creatures are quite light, counting as only four items of Impedimenta due to their unwieldiness.
-The spell ends when the mage releases it, or up to a maximum of one día per caster level.
-If cast on himself, the mage cannot end it before the full duration expires.
+El objetivo y sus posesiones son inmunes a todo daño no mágico y se quedan congelados en un estásis temporal hasta que el hechizo termine o se disipe.
+Las criaturas afectadas son muy ligeras, contando como 4 objetos de impedimenta.
+El hechizo termina cuando el mago lo libera o hasta 1 día por nivel de lanzador.
+Si se lanza sobre uno mismo, el mago no puede disiparlo prematuramente.
 
 ### Mantle of Disjecting Dissection Nivel 2 [PENDIENTE]
 
@@ -438,18 +444,20 @@ The gate is one-way only, from caster to target.
 Only living creatures y the vehicles they drive y objects they carry may pass through; atmosphere y other environments remain on the far side of the gate.
 Only one target point may be prepared for this spell at a time, y there is a 1-in-10 chance for every casting that the real destination is 1d100 miles in a random direction, discovered only after the portal is used.
 
-### Phantasmal Mimesis Nivel 1
+### Mimética fantasmal Nivel 1
 
-The mage creates a phantasmal seeming at a visible location within 100 feet per caster level.
-The illusion can occupy a number of 10-foot cubes equal to the caster's level y can include visual, audible, olfactory, y even tactile elements.
-If onlookers have no reason to believe the illusion is false, they will unconsciously move y perceive so as to conform to its apparent physical qualities, halting before walls, reeling from imagined blows, y seeing their clothing burnt by phantasmal flames.
-The illusion will behave y act on its own in accordance with the caster's intentions for it, but it cannot go more than a hundred feet from where it was conjured.
-Phantasmal monsters fight with the caster's hit bonus, do 1d8 damage, have CA 10, y vanish if struck.
-There can be no more than one active illusionary attacker per two caster levels.
-Adversarios brought to zero hit points fall unconscious y wake up ten minutes later with 1 hit point.
+El mago crea un fantasma en una localización visible a 100 pies por nivel de lanzador.
+La ilusión puede ocupar cubos de 10 pies igual al nivel del lanzador y puede incuir elementos visuales, audibles, olfactivos y táctiles.
+Si los observadores no tienen razones para pensar que es falsa, se moverán inconscientemente y percibirán sus cualidades físicas como si lo fuera.
+Los observadores de detendrán antes de atravesarla o verán su ropa prendida de fuego fantasmal.
+La ilusión de comportará como haya designado el lanzador, pero no puede moverse más de 100 pies una vez conjurada.
+Los monstruos fantasmales luchan con el bono de ataque del lanzador, hacen 1d8 de daño y desaparecen si algo les hace daño.
+Puedes tener 1 ilusión extra a partir de nivel de lanzador 3 (sumando otra extra cada 2 niveles de lanzador).
+Los adversarios que sean reducidos a 0 puntos de golpe por la ilusión, caen inconscientes y se despiertan 10 minutos más tarde con 1 punto de golpe.
 
-Creatures convinced the illusion is false can make a Mental tirada de salvación each ronda to reject its psychic influences, becoming immune to its effects.
-The illusion lasts until dispelled, the caster drops it, or this spell is cast again.
+Las criaturas convencidas de que la ilusión es falsa, tienen una salvación mental cada ronda para evitar sus influencias físicas y ser inmune a sus efectos.
+
+La ilusión dura hasta que se disipe, el lanzador la retire o el hechizo se lance otra vez.
 
 ### Prudentially Transient Abnegation of Life Nivel 2 [PENDIENTE]
 
@@ -534,12 +542,15 @@ The barrier extends a hundred feet upward y ten feet downward y blocks any attac
 If the excluded creatures are attacked or targeted by poderes from the other side of the barrier, however, the entire field shatters.
 The barrier lasts until dispelled, the caster drops it, or until one hour has passed per caster level.
 
-### Velocitous Imbuement Nivel 1
+### Impregnación veloz Nivel 1
 
-Unlike most spells, this one may be cast as a simple Rápida action, targeting up to one visible willing creature per caster level within one hundred feet.
-Enchanted creatures become incredibly fleet of foot, doubling their usual ground rango de movimiento y becoming capable of running up walls y across ceilings without falling, provided they end their ronda upright on a navigable surface.
-They may also move away from melee opponents without needing to make a Retirada de Combate to avoid a parting attack, y may pass through y around armed foes who do not completely physically block their path.
-The spell lasts for the remainder of the escena y adds 1 Estrés Corporal to those who take advantage of it.
+Puedes lanzar este hechizo con una acción rápida eligiendo 1 criatura por nivel de lanzador a 100 pies de distancia.
+
+El objetivo se mueve increíblemente rápido, doblando su rango de movimiento e incluso pudiendo correr por las paredes y techos sin caerse siempre que terminen el turno en una superfície estable de pie.
+También pueden retirarse del combate cuerpo a cuerpo sin necesidad de usar una Retirada de Combate.
+Finalmente, el objetivo puede pasar entre oponentes si el paso no está físicamente bloqueado.
+
+El hechizo dura hasta el final de la escena y añade 1 Estrés Corporal a los objetivos.
 
 ### The Verdant Vallation Nivel 2 [PENDIENTE]
 
@@ -557,26 +568,31 @@ The caster y up to three visible allies per caster level are shielded from the e
 Against magical harm of this nature, they automatically take only half the damage they normally would, or none if they make a successful Física tirada de salvación.
 This spell lasts for one hour per caster level.
 
-### Wardpact Invocation Nivel 1
+### Invocación protectora Nivel 1
 
-This spell may be cast in two different forms.
-If it targets a creature within 200 feet, the target becomes partially immune to physical weapons; any weapon hit on them requires the attacker make a successful Física save or the hit is negated.
-This effect lasts for one ronda per two caster levels, rounded up, y can't target the caster.
+El hechizo se puede lanzar de dos maneras.
 
-If it targets a visible weapon within two hundred feet, that weapon is rendered entirely harmless y unable to inflict damage for the rest of the escena, with no tirada de salvación.
-The spell may only affect a given target or weapon once per escena y natural body weapons aren't affected.
+- Elije un objetivo a 200 pies que no sea el lanzador.
+  El objetivo obtiene una salvación física para negar el daño de cualquier arma que le dañe.
+  El efecto dura 1 ronda por cada dos niveles de lanzador (redondeado arriba).
 
-### The Wind of the Final Repose Nivel 1
+- Elije una arma que no sea natural a 200 pies.
+  El arma se convierte en un objeto inofensivo y no puede hacer daño hasta el final de la escena.
 
-The mage designates a visible point within two hundred feet.
-A silent, invisible burst of soporific influence erupts from that point, targeting all living creatures within a twenty-foot radius.
-All such targets with 4 or fewer hit dice within that area fall unconscious instantly, y can be roused only by damage or by a Acción Principal used to kick them awake.
-If not roused, they revive at the end of the escena.
-Entities that do not sleep are immune to this spell.
+Este hechizo solo puede afectar una arma u objetivo por escena.
 
-## Elementalista Conjuros
+### El suspiro del reposo Nivel 1
 
-Only No Parciales or Parciales Elementalists can learn or cast these spells.
+El mago elige un punto visible a 200 pies.
+Una emanación silenciosa e invisible sale del punto elegido afectando a todas las criaturas vivas en un radio de 20 pies.
+Los objetivos con 4 o menos dados de golpe caen inconscientes inmediatamente, aunque se les puede levantar con daño o usando una acción principal.
+
+El hechizo dura hasta el final de la escena.
+Las entidades que no duermen son inmunes a este hechizo.
+
+## Conjuros de Elementalista [PENDIENTE]
+
+Solo los Elementalistas (parciales o no) pueden aprender y lanzar estos hechizos.
 
 ### Aqueous Harmony Nivel 1
 
@@ -698,9 +714,9 @@ The elementalist calls up a deep, rolling tremor from within the earth, centerin
 This spell's effects build slowly, requiring five minutes to fully manifest, but they can successfully topple or destroy any structures, tunnels, or caves within the affected area unless such structures are magically reinforced.
 The effects are negated if the spell is dispelled within a minute after it was cast; after that, it's too late to stop the effect.
 
-## Nigromante Conjuros
+## Nigromante Conjuros [PENDIENTE]
 
-Only No Parciales y Parciales Necromancers have the necessary background to learn or cast these spells.
+Solo los Nigromantes (parciales o no) pueden aprender y lanzar estos hechizos.
 
 ### Command the Dead Nivel 1
 
@@ -819,7 +835,7 @@ The result is much like that of the Raise Corpse spell, but this undead servitor
 It is fully intelligent y self-willed, albeit utterly devoted to its creator, y it remembers a significant amount about its prior life.
 A grave knight regains all lost hit points at dusk each día, assuming it's not destroyed.
 A caster may have only one grave knight active at a time.
-One that has been reduced to zero hit points is destroyed y can only be rebuilt with a month of painstaking repair y re-enchantment.
+One that has been reduced to zero hit points is destroyed y can only be rebuilt with a mes of painstaking repair y re-enchantment.
 
 ### Call of the Tomb Nivel 5 [PENDIENTE]
 
@@ -837,7 +853,7 @@ For the next five rondas, no affected ally can be reduced below 1 hit point, reg
 At the end of the spell's effect, the caster's own life energy is exhausted, leaving them with only 1 hit point.
 A creature can benefit from this spell no more than once per día.
 
-## Developing New Conjuros
+## Developing New Conjuros [PENDIENTE]
 
 To research a new spell, the wizard's player first writes up the spell they want to develop.
 The GM then judges its appropriateness for the campaign.
@@ -859,16 +875,16 @@ The time required for researching a spell varies with its complexity, as given o
 A wizard can halve this time by spending twice as much on raw materials, y adventuring for certain lost grimoires or special ingredients might further decrease the time required.
 
 A wizard can adventure y perform other tasks during their research time, including the development of Workings or the construction of magical items, but they can't simultaneously research two spells at once.
-Wizards kept entirely away from their labs for weeks or months at a time might suffer a halt to the work until they can get back to it.
+Wizards kept entirely away from their labs for weeks or meses at a time might suffer a halt to the work until they can get back to it.
 
 #### Spell Research
 
 | Spell Nivel | Lab Coste    | Materials Coste | Time Needed |
 | ----------- | ------------ | --------------- | ----------- |
-| 1           | 50,000 pp    | 25,000 pp       | 1 month     |
-| 2           | 125,000 pp   | 50,000 pp       | 2 months    |
-| 3           | 250,000 pp   | 100,000 pp      | 4 months    |
-| 4           | 500,000 pp   | 200,000 pp      | 8 months    |
+| 1           | 50,000 pp    | 25,000 pp       | 1 mes       |
+| 2           | 125,000 pp   | 50,000 pp       | 2 meses     |
+| 3           | 250,000 pp   | 100,000 pp      | 4 meses     |
+| 4           | 500,000 pp   | 200,000 pp      | 8 meses     |
 | 5           | 1,000,000 pp | 400,000 pp      | 2 years     |
 
 ### The Development prueba de habilidad
@@ -893,7 +909,7 @@ If the caster decides to live with the flaw y continue research, they can spend 
 A determined y unlucky mage may repeat this process several times, accruing new flaws each time y increasing their bonus until they eventually come up with a functioning spell.
 It may be so gnarled by flaws as to be scarcely recognizable as their original intent, but they can add it to their grimoire all the same.
 
-| d10 | Spell Formula Flaws                                                                                                                                                                                                                      |
+| d10 | Spell Formula Imperfecciones                                                                                                                                                                                                             |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1   | The spell can only target the caster.                                                                                                                                                                                                    |
 | 2   | The spell only works on willing targets.                                                                                                                                                                                                 |
@@ -906,7 +922,7 @@ It may be so gnarled by flaws as to be scarcely recognizable as their original i
 | 9   | The spell is simply unreliable in its effects; whenever it's cast, roll 1d6. On a 1, the spell fizzles uselessly y the casting slot is wasted.                                                                                           |
 | 10  | The whole effort was a tragic mistake. All progress y research materials are lost y everything must be done over from the start.                                                                                                         |
 
-## Building Magical Workings
+## Building Magical Workings [PENDIENTE]
 
 In the jargon of wizards, a Working is any stationary, persistent magical effect or structure, such a magical ever-flowering spring, an array of heatless eternal lamps, or a persistent curse that blights all within its reach.
 Unlike a conventional magical item, a Working cannot be moved from its set location, y unlike a spell it will normally persist until damage or thaumic decay finally disperses it.
@@ -950,7 +966,7 @@ If it's less than half the difficulty, the whole enterprise is too difficult for
 
 ### Building the Working
 
-If the Working is designed properly y enough help is had, it can be constructed at a cost of 1,000 piezas de plata per point of difficulty y a time cost of one month, plus one week per five points of difficulty or fraction thereof.
+If the Working is designed properly y enough help is had, it can be constructed at a cost of 1,000 piezas de plata per point of difficulty y a time cost of one mes, plus one semana per five points of difficulty or fraction thereof.
 If the cost is doubled, the work can be done in half this time.
 Note that this construction only applies to the magical components of the Working; if the mage means to enchant a wall, the wall must already be built.
 A mage can generally adventure y do other things while completing a Working, but if they are taken away from the site for too long, the work may halt in their absence.
@@ -970,123 +986,122 @@ It is for this reason that many of the Workings found in ancient dungeons or for
 
 \* Only demi-divine wizards can make these.
 
-## Magia Items y Enchanted Treasures
+## Objetos mágicos y tesoros encantados
 
-Statting out specific magic items is left as an exercise for the reader.
+Crear objetos mágicos específicos se deja como ejercicio al lector.
 
-Certain particular types of items do exist, however.
+Ciertos tipos de objetos mágicos habituales se describen a continuación.
 
-### Scrolls
+### Pergaminos
 
-Some scrolls, tablets, or other objects can be imbued with one or more spells by wizards who craft them.
-Each spell in a scroll can be used only once.
-A user must grasp the item firmly y spend a Acción Principal, wasting the spell if they are struck or otherwise disturbed during the action.
-The spell is then cast, with details of targeting y focus determined by the user.
+Los hechiceros pueden fabricar pergaminos, tabletas u otros objetos con uno o más hechizos imbuídos.
+Cada hechizo en un pergamino se puede usar una vez mediante una acción principal.
+Una vez se intente lanzar, el hechizo desaparece aunque sea interrumpido.
 
-Releasing a scroll safely requires a clear understanding of its magic.
+Liberar la energía almacenada en un pergamino de forma segura necesita conocimiento mágico.
+Debes tener la habilidad Magia a un nivel mínimo del nivel del hechizo menos 1.
+Si no tienes la habilidad necesaria, puedes intentar lanzarlo igualmente pero accedes a un riesgo considerable.
+Haz una prueba de Inteligencia/Magia o Carisma/Magia con dificultad igual a 8 más el nivel del hechizo.
+Si fallas por 1 o 2, el hechizo no se lanza y desaparece.
+Si fallas por más de 2, el hechizo funciona pero usa un objetivo equivocado o un efecto alterado según el GM.
+Si pasas, el hechizo se lanza exitosamente.
 
-A user must have a Magia habilidad no more than one less than the suspended spell's level in order to safely trigger it.
-If a wielder doesn't have a high enough Magia habilidad, they can attempt to use the item anyway, albeit at considerable risk.
-An Int/Magia or Cha/Magia prueba de habilidad is needed against a difficulty of 8 plus the spell level.
-If it fails by one or two points, the spell fizzles y is wasted.
-If it fails by more than two points, it goes off, but at the wrong target or with the wrong effect at the GM's discretion.
-If the check succeeds, the spell goes off as intended.
+Los lanzadores de hechizos pueden crear sus pergaminos, creando hechizos almacenados de un solo uso.
+Esto cuesta 1000 monedas de plata por nivel del hechizo y la dificultad es 7 más la mitad (redondeado arriba) del nivel del hechizo.
+Un pergamino tarda 1 semana en escribirse pero el proceso te deja exhausto (con lo que no puedes inscribir más pergaminos hasta tantas semanas como el nivel del hechizo inscrito).
 
-Spellcasters can create their own scrolls for later use, creating them as single-use items.
-The expense is 1,000 silver per spell level, y the difficulty is 7 plus half the spell level, rounded up.
-While a scroll takes only a week to inscribe, the process is exhausting, y a wizard can do it no more than once a week per spell level inscribed.
+### Pociones
 
-### Potions
+Algunos efectos mágicos se pueden contener en un líquido, aceite o incienso.
+Usar una poción requiere tenerla preparada y usar una acción principal para consumirla.
 
-Some magical effects can be contained in an ounce or two of liquid, oil, incense, or other consumable substance.
-Using a potion requires that it be Preparado y a Acción Principal be used to consume it.
+El hechizo Comprensión de la forma arcana puede dar una descripción escueta de lo que hace la poción.
+Poner una gota de fluído en la lengua puede dar alguna pista.
+A parte de eso, alguien con la habilidad Magia puede pasar un día entero analizando la poción mediante una prueba de Sabiduría/Magia o Inteligencia/Magia con dificultad igual a la que tuvo el creador para fabricarla.
+Un investigador solo tiene una oportunidad para identificarla.
 
-Apprehending the Arcane Form can give a one-sentence description of the potion's intended effect.
-Touching a single drop of the fluid against a user's tongue can sometimes give a hint as well, with a tiny flicker of its effect impressed on the user.
-Aside from these, someone with the Magia habilidad can spend a full día in careful analysis of the potion, rolling Sab/Magia or Int/Magia against the potion's creation difficulty to identify its purpose.
-A given investigator can make only one attempt to identify it.
+Los magos pueden crear pociones como objetos de un solo uso.
+El coste y la dificultad dependen del efecto que se quiera.
 
-Wizards can create potions as single-use magic items, with the base cost y difficulty varying depending on the nature of the potion's effect.
+### Armas y armaduras mágicas
 
-### Magia Armas y Armadura
+Las armas y armaduras mágicas tienen un bonificador (usualmente de +1 a +3).
+Este bono se añade a las tiradas para impactar, daño y shock de las armas.
+En el caso de las armaduras, se añade a la CA base que confieren.
+Algunas armas y armaduras tienen talentos adicionales.
 
-Magical weapons y armor have a bonus, usually +1, but sometimes as great as +3.
-This bonus adds directly to the hit roll, damage roll, y Shock of weapons, while it adds to the base Clase de Armadura of armor.
-Some weapons y armor have additional special talentos.
+Los escudos mágicos pueden tener poderes especiales pero no tienen un bono numérico como las armaduras.
 
-Magical shields with special poderes do exist, but shields do not get numeric bonuses as armor does.
+### Dispositivos mágicos
 
-4.9.4 Magical Devices Enchanted wands, magic boots, ensorceled cloaks, y other devices of magic are rare, but do exist.
-These items usually require a Acción Principal to trigger any active talentos they grant, while passive benefits are automatically granted to the wielder.
+Varitas, botas, capas y otros dispositivos mágicos son raros pero existen.
+Algunos objetos requieren el uso de una Acción Principal para activar sus talentos, mientras que otros ofrecen beneficios pasivos a quien los lleva puestos.
 
-Most magical devices are permanent, but wands, rods, y staves often have a limited number of charges.
-It is usually prohibitively difficult to recharge such devices.
+La mayoría de dispositivos son permanentes pero las varitas, cetros y bastones suelen tener un número limitado de cargas.
+Recargar los dispositivos es muy difícil y económicamente prohibitivo.
 
-## Creating Magia Items
+## Crear objetos mágicos
 
-All permanent magical items are difficult to make.
-Even if the item is nothing more than a tankard that keeps its contents perpetually chilled, making that tankard is every bit as difficult as forging an enchanted sword.
-As a consequence, very few sorcerers bother to make petty items; if it's going to be as hard to make a trifling token as a significant one, why make trifles?
-Magical items are exceedingly expensive to build.
-The rare components, expensive rituals, y costly processes involved eat up vast amounts of silver y great labor on the part of the mage.
-These components must be bought at some major city or salvaged from the dungeons or ruins that the PJs are exploring.
-They form many of the same components that are used in building Workings or researching new spells, so the same general pool of magical components can be used for any of those purposes.
+Los objetos mágicos permanentes son difíciles de fabricar.
+Aunque el objetos sea algo sencillo como una taza que mantiene su contenido caliente, esto es tan complicado como forjar una espada encantada.
+Como consecuencia de esto, pocos magos invierten sus recursos en hacer objetos mágicos menores.
 
-Magical items are also complex y difficult to create.
-A novice mage cannot fashion them y even an expert might find it difficult to get an item to come out just right.
-Flaws can creep into the construction process, forcing the PC to either start over or cope with an item that isn't exactly what was intended.
+Los objetos mágicos son increíblemente caros de construir.
+Se necesitan componentes, rituales y procesos que cuestan grandes cantidades de dinero a la par que tiempo y esfuerzo del mago.
+Los componentes se pueden comprar en cualquier ciudad grande o reciclados de mazmorras o ruinas.
+Los componentes se pueden usar para cualquier finalidad si se reusan adecuadamente sus fuentes de magia.
 
-### Designing the Objeto
+Los objetos mágicos son complejos.
+Hasta un mago experto puede tener dificultades para fabricar objetos de forma perfecta.
+Algunas imperfecciones se pueden colar durante el proceso de construcción, forzando el PC a volver a empezar o conformarse con lo que haya salido.ded.
 
-To build a magic item, the player first describes what it is that the item is supposed to do.
-It's up to the GM to decide whether or not the item fits with their campaign y is an acceptable introduction.
+### Diseñar el objeto
 
-For item designs, it's recommended that the GM be careful not to allow magic items that simply solve whole categories of problems.
-A set of magic earplugs that make it impossible to hear lies may seem clever, but it also immediately solves any challenge revolving around detecting deceit.
-Boots that grant perpetual flight, apotropaic wands that banish specific types of creatures, y other items that simply remove certain problems from the party's concerns should probably be denied.
-Even if they're charged or limit-use items, they'll probably be available whenever the party really needs them, which means those challenges that would otherwise be the most critical become the ones they most easily bypass.
+Para construir el objeto mágico, el jugador debe describir que quiere.
+El GM decide si encaja o no en la campaña.
 
-A GM should also be careful about items that simply add bonuses to the PC's rolls, whether pruebas de habilidad or combate rolls.
-Magical weapons y armor do exist, y there are some items that do simply add numbers to the PC, but these should be avoided in other cases.
+Para el diseño, se recomienda que el GM no permita objetos que solucionen categorías de problemas.
+Unos pinganillos para la oreja que hacen imposible oir mentiras puede ser inteligente, también soluciona inmediatamente cualquier problema relacionado con mentiras.
+Aunque sean de uso limitado, seguramente estarán disponibles cuando el grupo los necesite, haciendo que simplemente superen los obstaculos.
 
-There's a reason that most veteran Warriors are eager to find a magical weapon; such a weapon simply makes them better at their most important function.
-If other items exist that simply increase critical numbers, then the other players will feel obligated to hunt them down.
+El GM también tiene que llevar cuidado de dar objetos que simplemente añaden bonos a las tiradas de los PC, ya sean habilidades o de combate.
+Las armas mágicas y armaduras se asumen adecuadas pero se debe evitar otros.
 
-If the item's concept passes muster, the GM should compare it to the adjacent table to see what kind of price y minimum difficulty level should be required to make it.
-Spellcasting wizards can generally make any kind of magic item, while non-casters such as Juramentado or Healers are usually restricted to making items appropriate to their particular concepts, whether those are magical scriptures or healing elixirs.
-A GM should always feel free to adjust prices y difficulties to reflect their own sense of what's appropriate for their campaign.
+Si la descripción del objeto sobrevive el análisis del GM, se debe comparar en la tabla siguiente para estimar el precio y dificultad para fabricarlo.
+Los magos pueden crear estos objetos, mientras que otras clases no lanzadoras de conjuros (los Juramentados o Curanderos) suelen estar limitados a objetos relacionados con su concepto.
+El GM puede adaptar y ajustar la tabla según su campaña.
 
-In addition to the minimum level y money involved, permanent magic items always require at least one adventure to acquire the necessary components.
-The wizard will have researched the item sufficiently to know where they need to go y what they need to fetch, but it will always be dangerous y difficult to do so.
-Very capable underlings or hired adventurers might be able to fetch the required component, but it's up to the GM whether such efforts are successful.
+A parte del nivel mínimo y el dinero, los objetos mágicos permanentes requieren que un PC adquiera los componentes.
+El mago puede haber estudiado lo que necesita o saber donde esta pero siempre será peligroso y difícil de obtener.
+La búsqueda se puede dejar a PNJ contratados pero el GM debe considerar si su esfuerzo será suficiente.
 
-From a GM's perspective, this required adventure is to ensure that a wizard who makes a permanent magic item provides at least one session worth of adventure grist in exchange for the new gear, y it also ensures that not too many permanent magic items will be made unless the party agrees to constantly be out adventuring for parts.
+Desde el punto de vista de la narrativa, la limitación de los componentes asegura que cada objeto permanente desarrolle una sesión de contenido.
+También equilibra crear demasiados objetos mágicos a menos que el grupo se dedique constantemente a recuperar componentes.to constantly be out adventuring for parts.
 
 ### Creating the Objeto
 
-If the creator is capable, the coin is at hand, y any adventuring components have been fetched, the mage can attempt to make the item.
-They spend the time given on the adjacent table y then make an Int/Magia prueba de habilidad against the appropriate difficulty.
-If they're making a batch of limited-use items, such as a batch of magic potions, they can make two doses for a +1 difficulty or four doses for a +2 difficulty.
-If they have an apprentice to aid them, they can add +1 to their prueba de habilidad.
+Si cumple con el nivel de experiencia, tiene el dinero y los componentes, el mago puede intentar fabricar el objeto.
+Invierte el tiempo indicado en la tabla.
+Cuando finalice, haz una prueba de Inteligencia/Magia con la dificultad acordad.
+Si se fabrican objetos de 1 uso, puedes incrementar la dificultad en +1 para fabricar 2 (+2 para fabricar 4).
+Si se dispone de un ayudante, añade +1 a la prueba de habilidad.
 
-If the check is a success, the item is made.
-If it's a failure, they have a choice; they can start over from the beginning, spending the money y time anew, though not needing to repeat any adventure the item might have required.
-They can then make a second attempt at creating the item.
-If they are reluctant to do this, the item incurs some kind of flaw or unfortunate side effect to its power, suffering that hindrance to the item's eventual effect as adjusted by the GM.
-If that flaw isn't intolerable, they may spend half the time they originally took to make another prueba de habilidad to make the item at a cumulative +1 bonus.
-No additional coin need be paid.
-They can repeat this process, adding a new flaw each time y paying half the original time, until they either succeed or the flaws become intolerable.
+Si la prueba es un éxito, el objeto se fabrica.
 
-A mage can generally keep adventuring while crafting a magic item, as the work doesn't eat up all their spare time.
-Particularly massive or powerful magic items might require the use of a dedicated laboratory, forcing the wizard to remain there while the work is underway lest the process be spoiled.
-Any special tools or resources such a laboratory requires are assumed to be part of the item's creation cost.
+Si falla, puedes empezar desde cero pagando otra vez los recursos (menos la aventura para el componente).
+Opcionalmente, puedes intentar terminar el objeto.
+Cada vez que intentes terminar el objeto después de un fallo, paga la mitad del dinero necesario, añade una imperfección y obtén un bono acumulativo de +1 para terminarlo.
+Luego, vuelve a hacer la tirada original repitiendo el proceso tanto como quieras.
 
-#### Magia Objeto Creation Costs
+Un mago puede irse de aventuras mientras fabrica el objeto mágico, ya que se asume que trabaja en el durante su tiempo libre.
+Objetos muy grandes o poderosos pueden requerir que el mago use una habitación o laboratorio, forzando al mago a quedarse allí mientras trabaja.
 
-| Type of Objeto                                                       | Creation Difficulty | Creation Coste in SP | Creation Time |
-| -------------------------------------------------------------------- | ------------------- | -------------------- | ------------- |
-| A single-use item, such as a potion or scroll                        | 8–10                | 250–2,500            | 1 week        |
-| A multi-use item that still contains limited charges, such as a wand | 9–11                | 5,000–25,000         | 1 month       |
-| A low-powered but permanent magic item, such as a Sword +1           | 10                  | 12,500               | 1 month       |
-| A significant item that creates a situation-changing effect          | 12                  | 50,000               | 3 months      |
-| A powerful item or one with multiple significant talentos            | 14                  | 250,000              | 6 months      |
+#### Costes de creación de objetos mágicos
+
+| Tipo de Objeto                                                              | Dificultad de creación | Coste (monedas de plata) | Tiempo   |
+| --------------------------------------------------------------------------- | ---------------------- | ------------------------ | -------- |
+| Objeto de 1 uso como pociones o pergaminos                                  | 8–10                   | 250–2500                 | 1 semana |
+| Objeto de usos limitados como una varita                                    | 9–11                   | 5000–25000               | 1 mes    |
+| Objeto permanente de bajo poder como una espada +1                          | 10                     | 12500                    | 1 mes    |
+| Objeto de poder significativo que puede cambiar una situación con su efecto | 12                     | 50000                    | 3 meses  |
+| Objeto poderoso con 1 o más poderes                                         | 14                     | 250000                   | 6 meses  |

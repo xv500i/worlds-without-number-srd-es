@@ -48,24 +48,81 @@
         grid-gap: 0.5em;
       }
 
-      .attribute-table {
+      .combat-and-foci {
         display: grid;
-        grid-template-columns: auto 1fr 1.5fr;
-        border: 1px solid black;
+        grid-template-columns: 1fr 1fr;
+        grid-gap: 0.5em;
       }
 
-      .attribute-table > div {
-        border: 1px solid black;
-      }
-
-      .skill-table {
+      .bab-and-ac {
         display: grid;
-        grid-template-columns: 3fr 1fr 3fr 1fr 3fr 1fr;
-        border: 1px solid black;
+        grid-template-columns: 1fr 1fr;
+        grid-gap: 0.5em;
       }
 
-      .skill-table > div {
-        border: 1px solid black;
+      .weapons-and-abilities {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-gap: 0.5em;
+      }
+
+      .second-page {
+        height: 100%;
+        display: grid;
+        grid-template-rows: 8fr 10fr 3fr;
+        grid-gap: 0.5em;
+      }
+
+      .combat {
+        display: grid;
+        grid-template-rows: auto auto 1fr 1fr;
+        grid-gap: 0.5em;
+      }
+
+      .about-and-projects {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        grid-gap: 0.5em;
+      }
+
+      .about {
+        display: grid;
+        grid-template-rows: auto 1fr;
+      }
+
+      .projects {
+        display: grid;
+        grid-template-rows: auto 1fr auto auto;
+      }
+
+      .inventory-and-treasure {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        grid-gap: 0.5em;
+      }
+
+      .treasure {
+        display: grid;
+        grid-template-rows: auto 1fr;
+        grid-gap: 0.5em;
+      }
+
+      .inventory {
+        display: grid;
+        grid-template-rows: auto auto auto 1fr;
+        grid-gap: 0.5em;
+      }
+
+      .progression-and-languages {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        grid-gap: 0.5em;
+      }
+
+      .languages {
+        display: grid;
+        grid-template-rows: auto 1fr;
+        grid-gap: 0.5em;
       }
     </style>
   </head>
@@ -78,21 +135,21 @@
     <section class="sheet">
       <h1>Worlds Without Number</h1>
       <div>
-        <table>
+        <table style="width: 40%">
           <tbody>
             <tr>
               <td>Nombre</td>
-              <td>
-                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-              </td>
+              <td colspan="3"></td>
             </tr>
             <tr>
               <td>Clase</td>
-              <td></td>
+              <td style="width: 80%"></td>
+              <td>Nivel</td>
+              <td style="width: 20%"></td>
             </tr>
             <tr>
               <td>Trasfondo</td>
-              <td></td>
+              <td colspan="3"></td>
             </tr>
           </tbody>
         </table>
@@ -100,26 +157,504 @@
       <div class="columns-3">
         <div>
           <h2>Atributos</h2>
-          <div class="attribute-table">
-            <div>FUE</div>
-            <div></div>
-            <div></div>
-          </div>
+          <table style="width: 100%">
+            <tr>
+              <td>FUE</td>
+              <td style="width: 50%"></td>
+              <td style="width: 50%"></td>
+            </tr>
+            <tr>
+              <td>DES</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>CON</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>INT</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>SAB</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>CAR</td>
+              <td></td>
+              <td></td>
+            </tr>
+          </table>
         </div>
         <div>
           <h2>Habilidades</h2>
-          <div class="skill-table">
-            <div>Administrar</div>
-            <div></div>
-            <div>Liderar</div>
-            <div></div>
-            <div>Navegar</div>
-            <div></div>
+          <table style="width: 100%">
+            <tr>
+              <td>Administrar</td>
+              <td style="width: 33%"></td>
+              <td>Atletismo</td>
+              <td style="width: 33%"></td>
+              <td>Comercio</td>
+              <td style="width: 33%"></td>
+            </tr>
+            <tr>
+              <td>Contactos</td>
+              <td></td>
+              <td>Convencer</td>
+              <td></td>
+              <td>Cortar</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Curar</td>
+              <td></td>
+              <td>Descubrir</td>
+              <td></td>
+              <td>Disparar</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Fabricar</td>
+              <td></td>
+              <td>Golpear</td>
+              <td></td>
+              <td>Interpretación</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Liderar</td>
+              <td></td>
+              <td>Magia</td>
+              <td></td>
+              <td>Montar</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Profesión</td>
+              <td></td>
+              <td>Rezar</td>
+              <td></td>
+              <td>Saber</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Sigilo</td>
+              <td></td>
+              <td>Supervivencia</td>
+              <td></td>
+              <td>Surcar</td>
+              <td></td>
+            </tr>
+          </table>
+        </div>
+        <div>
+          <h2>Salvaciones</h2>
+          <table style="width: 100%">
+            <tr>
+              <td>Física</td>
+              <td style="width: 100%"></td>
+            </tr>
+            <tr>
+              <td>Evasión</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Mental</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>Suerte</td>
+              <td></td>
+            </tr>
+          </table>
+        </div>
+      </div>
+      <div class="combat-and-foci">
+        <!-- COMBAT -->
+        <div class="combat">
+          <h2>Combate</h2>
+          <div class="bab-and-ac">
+            <div>
+              <table style="width: 100%">
+                <tr>
+                  <td>Bono de ataque base</td>
+                  <td style="width: 20%"></td>
+                </tr>
+                <tr>
+                  <td>Cuerpo a cuerpo</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>A distancia</td>
+                  <td></td>
+                </tr>
+              </table>
+            </div>
+            <div>
+              <table style="width: 100%">
+                <tr>
+                  <td>CA</td>
+                  <td style="width: 33%"></td>
+                </tr>
+                <tr>
+                  <td>Sin armadura</td>
+                  <td></td>
+                </tr>
+              </table>
+            </div>
+          </div>
+          <div>
+            <table style="width: 100%; height: 100%">
+              <tr>
+                <th>Puntos de golpe</th>
+                <td style="width: 80%"></td>
+              </tr>
+            </table>
+          </div>
+          <div>
+            <table style="width: 100%; height: 100%">
+              <tr>
+                <th>Estrés corporal</th>
+                <td style="width: 80%"></td>
+              </tr>
+            </table>
           </div>
         </div>
-        <div><h2>Salvaciones</h2></div>
+
+        <!-- FOCOS -->
+        <div>
+          <h2>Focos</h2>
+          <table style="width: 100%">
+            <tr>
+              <th>Foco</th>
+              <th style="width: 4em">Nivel</th>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td></td>
+            </tr>
+          </table>
+        </div>
+      </div>
+      <div class="weapons-and-abilities">
+        <div>
+          <h2>Armas</h2>
+          <table style="width: 100%">
+            <tr style="font-size: 0.7em">
+              <th style="width: 55%">Arma</th>
+              <th>Distancia</th>
+              <th>Bono</th>
+              <th>Daño</th>
+              <th>Shock</th>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td>&nbsp;</td>
+              <td></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </table>
+        </div>
+        <div>
+          <h2>Habilidades de clase</h2>
+          <table style="width: 100%">
+            <tr>
+              <td style="width: 100%">&nbsp;</td>
+            </tr>
+            <tr>
+              <td style="width: 100%">&nbsp;</td>
+            </tr>
+            <tr>
+              <td style="width: 100%">&nbsp;</td>
+            </tr>
+            <tr>
+              <td style="width: 100%">&nbsp;</td>
+            </tr>
+          </table>
+        </div>
       </div>
     </section>
-    <section class="sheet"></section>
+
+    <section class="sheet">
+      <div class="second-page">
+        <div class="about-and-projects">
+          <div class="about">
+            <h2>Sobre ti</h2>
+            <div style="border: 1px solid black"></div>
+          </div>
+          <div class="projects">
+            <h2>Proyectos</h2>
+            <div style="border: 1px solid black"></div>
+            <h2>Movimiento</h2>
+            <div>
+              <table>
+                <tr>
+                  <th>Base</th>
+                  <td style="width: 3em">&nbsp;</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+        </div>
+        <div class="inventory-and-treasure">
+          <div class="inventory">
+            <h2>Inventario</h2>
+            <table>
+              <tr style="font-size: 0.7em">
+                <th>Prep.</th>
+                <th style="width: 50%">Objeto</th>
+                <th>Imp.</th>
+                <th>Prep.</th>
+                <th style="width: 50%">Objeto</th>
+                <th>Imp.</th>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+              </tr>
+            </table>
+            <table style="width: 100%">
+              <tr>
+                <th>Preparados</th>
+                <td style="width: 50%">&nbsp;</td>
+                <th>Almacenados</th>
+                <td style="width: 50%">&nbsp;</td>
+              </tr>
+            </table>
+          </div>
+          <div class="treasure">
+            <h2>Tesoro</h2>
+            <table style="width: 100%">
+              <tr style="height: 1em">
+                <th>PO</th>
+                <td style="width: 100%">&nbsp;</td>
+              </tr>
+              <tr style="height: 1em">
+                <th>PP</th>
+                <td>&nbsp;</td>
+              </tr>
+              <tr style="height: 1em">
+                <th>PC</th>
+                <td>&nbsp;</td>
+              </tr>
+              <tr>
+                <td colspan="2"></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="progression-and-languages">
+          <div>
+            <h2>Progresión</h2>
+            <table style="width: 100%">
+              <tr>
+                <th rowspan="2">Experiencia</th>
+                <td style="width: 50%" rowspan="2"></td>
+                <th>Siguiente</th>
+                <td style="width: 50%"></td>
+              </tr>
+              <tr>
+                <th>Renombre</th>
+                <td></td>
+              </tr>
+            </table>
+          </div>
+          <div class="languages">
+            <h2>Idiomas</h2>
+            <div
+              style="
+                border: 1px solid black;
+                display: flex;
+                justify-content: flex-end; /* Right */
+                align-items: flex-end; /* Bottom */
+              "
+            >
+              <div style="margin-right: 0.2em">
+                <label>Letrado</label>
+                <input type="checkbox" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </body>
 </html>

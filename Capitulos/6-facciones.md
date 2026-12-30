@@ -14,7 +14,7 @@ A faction with low Force isn't used to using violence to get its way, or is part
 Wealth is measured from 1 to 8 y shows the faction's general prosperity, material resources, y facility with money.
 Low Wealth means the faction is poor, disinterested in material goods, or spendthrift with what they have, while high Wealth factions are rich y familiar with using money y goods as tools for success.
 
-Magic measures the amount of magical resources available to the faction.
+Magia measures the amount of magical resources available to the faction.
 "Ninguno" is for factions that have no meaningful access to magic.
 "Low" is for those factions that have at best a few trained mages or small stores of magical goods.
 "Media" is for a faction where there is an established source of magical power for the faction, either as a sub-group of cooperative mages, a magical academy, a tradition of sorcery in the faction, or some other institutionalized aid.
@@ -28,7 +28,7 @@ Hit points work for factions much as they do for characters; when a faction is r
 Its individual members y sub-groups might not all be dead, but they're so hopelessly disorganized, dispirited, or conflict-bound that the faction ceases to exist as a coherent whole.
 
 Assets are important resources possessed by a faction, such as controlling a ring of Smugglers, or having a unit of Infantry.
-Assets all have their own statistics y hit points, y all of them require certain scores in Force, Wealth, Cunning, y Magic to purchase.
+Assets all have their own statistics y hit points, y all of them require certain scores in Force, Wealth, Cunning, y Magia to purchase.
 Assets don't cover all the resources y institutions the faction may control, but they reflect the ones that are most relevant to the faction at that moment.
 A kingdom may have more military than the Infantry unit they have, but that Infantry unit is the one that's doing something important.
 
@@ -104,7 +104,7 @@ In this case, the dice are rolled y the highest of them are used.
 These are merely some possibilities.
 The GM may devise others to suit their needs.
 
-Antimagical: Assets that require Media or higher Magic to purchase roll all attribute checks twice against this faction during an Attack y take the worst roll.
+Antimagical: Assets that require Media or higher Magia to purchase roll all attribute checks twice against this faction during an Attack y take the worst roll.
 
 Concealed: All Assets the faction purchases enter play with the Stealth quality.
 
@@ -176,7 +176,7 @@ The creating faction may attempt to block this action by defending with other As
 If the Base of Influence survives this onslaught, it operates as normal y allows the faction to purchase new Assets there with the Create Asset action.
 
 Create Asset: The faction buys one Asset at a location where they have a Base of Influence.
-They must have the minimum attribute y Magic ratings necessary to buy the Asset y must pay the listed cost in Treasure to build it.
+They must have the minimum attribute y Magia ratings necessary to buy the Asset y must pay the listed cost in Treasure to build it.
 A faction can create only one Asset per turn.
 
 A faction can have no more Assets of a particular attribute than their attribute score.
@@ -206,7 +206,7 @@ A large one would be an entire kingdom or a major province of a vast empire.
 It's perfectly acceptable to break a large institution down into a smaller faction, modeling only the branch of government or part of the organization that's actually relevant to the campaign.
 
 All factions have a Base of Influence at their primary headquarters with a hit point total equal to the faction's maximum.
-The faction's Magic rating is whatever the GM thinks suitable.
+The faction's Magia rating is whatever the GM thinks suitable.
 
 For a small faction, give them a 3 or 4 in their best attribute, a 2 or 3 in their second-best, y a 1 or 2 in their worst quality.
 
@@ -216,7 +216,7 @@ They should have two Assets in their primary attribute y two others among the ot
 Large factions should assign 7 or 8 to their strongest attribute, 6 or 7 to their second-best attribute, y 3 or 4 to their worst quality.
 
 They should have four Assets in their primary attribute, y four others spread among the other two.
-Their Magic rating will depend on whatever you think is appropriate for their scale, but remember that it's harder to concentrate effective magical resources when dealing with a whole province or nation than it is to enchant a single city-state or magical institution.
+Their Magia rating will depend on whatever you think is appropriate for their scale, but remember that it's harder to concentrate effective magical resources when dealing with a whole province or nation than it is to enchant a single city-state or magical institution.
 
 | Atributo Rating | Faction XP Coste to Purchase | Hit Point Value |
 | --------------- | ---------------------------- | --------------- |
@@ -363,53 +363,53 @@ Whenever another faction moves a Stealthed asset into a location within one move
 Cunning attack against the owning faction.
 On a success, the intruding Asset loses its Stealth after it completes the move.
 
-| Cunning 1 Asset | Coste | HP  | Magic   | Attack            | Counter    | Qualities       |
+| Cunning 1 Asset | Coste | HP  | Magia   | Attack            | Counter    | Qualities       |
 | --------------- | ----- | --- | ------- | ----------------- | ---------- | --------------- |
 | Informers       | 2     | 3   | Ninguno | C v. C/Special    | Ninguno    | Subtle, Special |
 | Petty Seers     | 2     | 2   | Media   | Ninguno           | 1d6 damage | Subtle          |
 | Smugglers       | 2     | 4   | Ninguno | C v. W/1d4 damage | Ninguno    | Subtle, Action  |
 | Useful Idiots   | 1     | 2   | Ninguno | Ninguno           | Ninguno    | Subtle, Special |
 
-| Cunning 2 Asset | Coste | HP  | Magic   | Attack            | Counter | Qualities       |
+| Cunning 2 Asset | Coste | HP  | Magia   | Attack            | Counter | Qualities       |
 | --------------- | ----- | --- | ------- | ----------------- | ------- | --------------- |
 | Blackmail       | 4     | 4   | Ninguno | C v. C/1d4 damage | Ninguno | Subtle, Special |
 | Dancing Girls   | 4     | 3   | Ninguno | C v. W/2d4 damage | Ninguno | Subtle, Special |
 | Hired Friends   | 4     | 4   | Ninguno | C v. C/1d6 damage | Ninguno | Subtle, Special |
 | Saboteurs       | 5     | 6   | Ninguno | C v. W/2d4 damage | Ninguno | Subtle, Special |
 
-| Cunning 3 Asset     | Coste | HP  | Magic   | Attack            | Counter    | Qualities       |
+| Cunning 3 Asset     | Coste | HP  | Magia   | Attack            | Counter    | Qualities       |
 | ------------------- | ----- | --- | ------- | ----------------- | ---------- | --------------- |
 | Bewitching Charmer  | 6     | 4   | Low     | C v. C/Special    | Ninguno    | Subtle, Special |
 | Covert Transporte   | 8     | 4   | Ninguno | Ninguno           | Ninguno    | Subtle, Special |
 | Occult Infiltrators | 6     | 4   | Media   | C v. C/2d6 damage | Ninguno    | Subtle, Special |
 | Spymaster           | 8     | 4   | Ninguno | C v. C/1d6 damage | 2d6 damage | Subtle          |
 
-| Cunning 4 Asset  | Coste | HP  | Magic   | Attack            | Counter    | Qualities       |
+| Cunning 4 Asset  | Coste | HP  | Magia   | Attack            | Counter    | Qualities       |
 | ---------------- | ----- | --- | ------- | ----------------- | ---------- | --------------- |
 | Court Patronage  | 8     | 8   | Ninguno | C v. C/1d6 damage | 1d6 damage | Subtle, Special |
 | Idealistic Thugs | 8     | 12  | Ninguno | C v. F/1d6 damage | 1d6 damage | Subtle          |
 | Seditionists     | 12    | 8   | Ninguno | Special           | Ninguno    | Subtle          |
 | Vigilant Agents  | 12    | 8   | Ninguno | Ninguno           | 1d4 damage | Subtle, Special |
 
-| Cunning 5 Asset    | Coste | HP  | Magic   | Attack            | Counter | Qualities       |
+| Cunning 5 Asset    | Coste | HP  | Magia   | Attack            | Counter | Qualities       |
 | ------------------ | ----- | --- | ------- | ----------------- | ------- | --------------- |
 | Cryptomancers      | 14    | 6   | Low     | C v. C/Special    | Ninguno | Subtle          |
 | Organization Moles | 8     | 10  | Ninguno | C v. C/2d6 damage | Ninguno | Subtle          |
 | Shapeshifters      | 14    | 8   | Media   | C v. C/2d6 damage | Ninguno | Subtle, Special |
 
-| Cunning 6 Asset       | Coste | HP  | Magic   | Attack            | Counter    | Qualities       |
+| Cunning 6 Asset       | Coste | HP  | Magia   | Attack            | Counter    | Qualities       |
 | --------------------- | ----- | --- | ------- | ----------------- | ---------- | --------------- |
 | Interrupted Logistics | 20    | 10  | Ninguno | Ninguno           | Ninguno    | Subtle, Special |
 | Prophet               | 20    | 10  | Ninguno | C v. C/2d8 damage | 1d8 damage | Subtle          |
 | Underground Roads     | 18    | 15  | Ninguno | Ninguno           | Ninguno    | Subtle, Special |
 
-| Cunning 7 Asset   | Coste | HP  | Magic   | Attack            | Counter    | Qualities       |
+| Cunning 7 Asset   | Coste | HP  | Magia   | Attack            | Counter    | Qualities       |
 | ----------------- | ----- | --- | ------- | ----------------- | ---------- | --------------- |
 | Experto Treachery | 10    | 5   | Ninguno | C v. C/Special    | Ninguno    | Subtle          |
 | Mindbenders       | 20    | 10  | Media   | Ninguno           | 2d8 damage | Subtle          |
 | Popular Movement  | 25    | 16  | Ninguno | C v. C/2d6 damage | 1d6 damage | Subtle, Special |
 
-| Cunning 8 Asset  | Coste | HP  | Magic   | Attack  | Counter     | Qualities       |
+| Cunning 8 Asset  | Coste | HP  | Magia   | Attack  | Counter     | Qualities       |
 | ---------------- | ----- | --- | ------- | ------- | ----------- | --------------- |
 | Just As Planned  | 40    | 15  | Ninguno | Ninguno | 1d10 damage | Subtle, Special |
 | Omniscient Seers | 30    | 10  | High    | Ninguno | 1d8 damage  | Subtle, Special |
@@ -493,53 +493,53 @@ Such forces are few y elusive enough to evade easy detection.
 
 Witch Hunters: Certain personnel are trained in sniffing out traitors y spies in the organization, along with the presence of hostile magic or hidden spellcraft.
 
-| Force 1 Asset        | Coste | HP  | Magic   | Attack              | Counter      | Qualities |
+| Force 1 Asset        | Coste | HP  | Magia   | Attack              | Counter      | Qualities |
 | -------------------- | ----- | --- | ------- | ------------------- | ------------ | --------- |
 | Fearful Intimidation | 2     | 4   | Ninguno | Ninguno             | 1d4 damage   |           |
 | Local Guard          | 3     | 4   | Ninguno | F v. F/1d3+1 damage | 1d4+1 damage |           |
 | Summoned Hunter      | 4     | 4   | Media   | C v. F/1d6 damage   | Ninguno      | Subtle    |
 | Thugs                | 2     | 1   | Ninguno | F v. C/1d6 damage   | Ninguno      | Subtle    |
 
-| Force 2 Asset       | Coste | HP  | Magic   | Attack              | Counter      | Qualities |
+| Force 2 Asset       | Coste | HP  | Magia   | Attack              | Counter      | Qualities |
 | ------------------- | ----- | --- | ------- | ------------------- | ------------ | --------- |
 | Guerrilla Populace  | 6     | 4   | Ninguno | F v. F/1d4+1 damage | Ninguno      |           |
 | Military Transporte | 4     | 6   | Ninguno | Ninguno             | Ninguno      | Action    |
 | Reserve Corps       | 4     | 4   | Ninguno | F v. F/1d6 damage   | 1d6 damage   |           |
 | Scouts              | 5     | 5   | Ninguno | F v. F/2d4 damage   | 1d4+1 damage | Subtle    |
 
-| Force 3 Asset    | Coste | HP  | Magic   | Attack              | Counter    | Qualities |
+| Force 3 Asset    | Coste | HP  | Magia   | Attack              | Counter    | Qualities |
 | ---------------- | ----- | --- | ------- | ------------------- | ---------- | --------- |
 | Enchanted Elites | 8     | 6   | Media   | F v. F/1d10 damage  | 1d6 damage | Subtle    |
 | Infantry         | 6     | 6   | Ninguno | F v. F/1d8 damage   | 1d6 damage |           |
 | Temple Fanatics  | 4     | 6   | Ninguno | F v. F/2d6 damage   | 2d6 damage | Special   |
 | Witch Hunters    | 6     | 4   | Low     | C v. C/1d4+1 damage | 1d6 damage |           |
 
-| Force 4 Asset  | Coste | HP  | Magic   | Attack            | Counter    | Qualities |
+| Force 4 Asset  | Coste | HP  | Magia   | Attack            | Counter    | Qualities |
 | -------------- | ----- | --- | ------- | ----------------- | ---------- | --------- |
 | Cavalry        | 8     | 12  | Ninguno | F v. F/2d6 damage | 1d4 damage |           |
 | Military Roads | 10    | 10  | Ninguno | Ninguno           | Ninguno    | Action    |
 | Vanguard Unit  | 10    | 10  | Ninguno | Ninguno           | 1d6 damage | Action    |
 | War Fleet      | 12    | 8   | Ninguno | F v. F/2d6 damage | 1d8 damage | Action    |
 
-| Force 5 Asset     | Coste | HP  | Magic   | Attack              | Counter    | Qualities       |
+| Force 5 Asset     | Coste | HP  | Magia   | Attack              | Counter    | Qualities       |
 | ----------------- | ----- | --- | ------- | ------------------- | ---------- | --------------- |
 | Demonic Slayer    | 12    | 4   | High    | C v. C/2d6+2 damage | Ninguno    | Subtle, Special |
 | Magical Logistics | 14    | 6   | Media   | Ninguno             | Ninguno    | Special         |
 | Siege Expertos    | 10    | 8   | Ninguno | F v. W/1d6 damage   | 1d6 damage |                 |
 
-| Force 6 Asset         | Coste | HP  | Magic   | Attack               | Counter     | Qualities |
+| Force 6 Asset         | Coste | HP  | Magia   | Attack               | Counter     | Qualities |
 | --------------------- | ----- | --- | ------- | -------------------- | ----------- | --------- |
 | Fortification Program | 20    | 18  | Ninguno | Ninguno              | 2d6 damage  | Action    |
 | Knights               | 18    | 16  | Ninguno | F v. F/2d8 damage    | 2d6 damage  |           |
 | War Machines          | 25    | 14  | Media   | F v. F/2d10+4 damage | 1d10 damage |           |
 
-| Force 7 Asset     | Coste | HP  | Magic   | Attack              | Counter      | Qualities       |
+| Force 7 Asset     | Coste | HP  | Magia   | Attack              | Counter      | Qualities       |
 | ----------------- | ----- | --- | ------- | ------------------- | ------------ | --------------- |
 | Brilliant General | 25    | 8   | Ninguno | C v. F/1d8 damage   | Ninguno      | Subtle, Special |
 | Purity Rites      | 20    | 10  | Low     | Ninguno             | 2d8+2 damage | Special         |
 | Warshaped         | 30    | 16  | High    | F v. F/2d8+2 damage | 2d8 damage   | Subtle          |
 
-| Force 8 Asset     | Coste | HP  | Magic   | Attack               | Counter       | Qualities |
+| Force 8 Asset     | Coste | HP  | Magia   | Attack               | Counter       | Qualities |
 | ----------------- | ----- | --- | ------- | -------------------- | ------------- | --------- |
 | Apocalypse Engine | 35    | 20  | Media   | F v. F/3d10+4 damage | Ninguno       |           |
 | Invincible Legion | 40    | 30  | Ninguno | F v. F/2d10+4 damage | 2d10+4 damage | Special   |
@@ -552,8 +552,8 @@ Whenever an Asset in the same location must roll to make a profit, such as Farme
 Ancient Workshop: A workshop has been refitted with ancient magical tools, allowing prodigies of production, albeit not always safely.
 As a free action, once per turn, the Ancient Workshop takes 1d6 damage y the owning faction gains 1d6 Treasure.
 
-Arcane Laboratory: The faction's overall Magic is counted as one step higher for the purposes of creating Assets in the same location as the laboratory.
-Multiple Arcane Laboratories in the same location can increase the Magic boost by multiple steps.
+Arcane Laboratory: The faction's overall Magia is counted as one step higher for the purposes of creating Assets in the same location as the laboratory.
+Multiple Arcane Laboratories in the same location can increase the Magia boost by multiple steps.
 
 Armed Guards: Hired caravan guards, bodyguards, or other armed minions serve the faction.
 
@@ -590,10 +590,10 @@ This faction must be paid 2 Treasure at the start of each turn as upkeep, or els
 
 This Asset cannot be voluntarily sold or disbanded.
 
-Lead or Silver: If Lead or Silver's Attack reduces an enemy Asset to zero hit points, this Asset's owner may immediately pay half the target's purchase cost to claim it as their own, reviving it with 1 hit point.
+Liderar or Silver: If Liderar or Silver's Attack reduces an enemy Asset to zero hit points, this Asset's owner may immediately pay half the target's purchase cost to claim it as their own, reviving it with 1 hit point.
 
 Mad Genius: As a free action, once per turn, the Mad Genius may move.
-As a free action, once per turn, the Mad Genius may be sacrificed to treat the Magic rating in their location as High for the purpose of buying Assets that require such resources.
+As a free action, once per turn, the Mad Genius may be sacrificed to treat the Magia rating in their location as High for the purpose of buying Assets that require such resources.
 This boost lasts only until the next Asset is purchased in that location.
 
 Manufactory: Once per turn, as a free action, the Asset's owner may roll 1d6; on a 1, one point of Treasure is lost, on a 2-5, one point is gained, y on a 6, two points are gained.
@@ -603,7 +603,7 @@ Merchant Prince: A canny master of trade, the Merchant Prince may be triggered a
 
 Monopoly: Once per turn, as a free action, the Monopoly Asset can target an Asset in the same location; that Asset's owning faction must either pay the Monopoly's owner 1 Treasure or lose the targeted Asset.
 
-Occult Countermeasures: This asset can only Attack or inflict Counterattack damage on Assets that require at least a Low Magic rating to purchase.
+Occult Countermeasures: This asset can only Attack or inflict Counterattack damage on Assets that require at least a Low Magia rating to purchase.
 
 Pleaders: Whether lawyers, skalds, lawspeakers, sage elders, or other legal specialists, Pleaders can turn the local society's laws against the enemies of the faction.
 However, Pleaders can neither Attack nor inflict Counterattack damage on Force Assets.
@@ -616,7 +616,7 @@ Wealth check against an Asset in the same location.
 
 On a success, the owning faction must sacrifice Treasure equal to half the target Asset's purchase cost, or else it is disabled y useless until this price is paid.
 
-Trade Company: Bold traders undertake potentially lucrative- or catastrophic- new business opportunities.
+Comercio Company: Bold traders undertake potentially lucrative- or catastrophic- new business opportunities.
 As a free action, once per turn, the owner of the Asset may roll accept 1d4 damage done to the Asset in exchange for earning 1d6-1 Treasure points.
 
 Transporte Network: A vast array of carters, ships, smugglers, y official caravans are under the faction's control.
@@ -628,53 +628,53 @@ Each time the Usurers are used for this benefit, they suffer 1d4 damage from pop
 
 Worker Mob: The roughest, most brutal laborers in service with the faction have been quietly organized to sternly discipline the enemies of the group.
 
-| Wealth 1 Asset         | Coste | HP  | Magic   | Attack              | Counter      | Qualities       |
+| Wealth 1 Asset         | Coste | HP  | Magia   | Attack              | Counter      | Qualities       |
 | ---------------------- | ----- | --- | ------- | ------------------- | ------------ | --------------- |
 | Armed Guards           | 1     | 3   | Ninguno | W v. F/1d3 damage   | 1d4 damage   |                 |
 | Cooperative Businesses | 1     | 2   | Ninguno | W v. W/1d4-1 damage | Ninguno      | Subtle, Special |
 | Farmers                | 2     | 4   | Ninguno | Ninguno             | 1d4 damage   | Action          |
 | Front Merchant         | 2     | 3   | Ninguno | W v. W/1d4 damage   | 1d4-1 damage | Subtle          |
 
-| Wealth 2 Asset | Coste | HP  | Magic   | Attack              | Counter    | Qualities       |
+| Wealth 2 Asset | Coste | HP  | Magia   | Attack              | Counter    | Qualities       |
 | -------------- | ----- | --- | ------- | ------------------- | ---------- | --------------- |
 | Caravan        | 5     | 4   | Ninguno | W v. W/1d4 damage   | Ninguno    | Action          |
 | Dragomans      | 4     | 4   | Ninguno | Ninguno             | 1d4 damage | Subtle, Special |
 | Pleaders       | 6     | 4   | Ninguno | C v. W/2d4 damage   | 1d6 damage | Special         |
 | Worker Mob     | 4     | 6   | Ninguno | W v. F/1d4+1 damage | 1d4 damage |                 |
 
-| Wealth 3 Asset     | Coste | HP  | Magic   | Attack              | Counter    | Qualities       |
+| Wealth 3 Asset     | Coste | HP  | Magia   | Attack              | Counter    | Qualities       |
 | ------------------ | ----- | --- | ------- | ------------------- | ---------- | --------------- |
 | Ancient Mechanisms | 8     | 4   | Media   | Ninguno             | Ninguno    | Special         |
 | Arcane Laboratory  | 6     | 4   | Ninguno | Ninguno             | Ninguno    | Special         |
 | Free Company       | 8     | 6   | Ninguno | W v. F/2d4+2 damage | 1d6 damage | Action, Special |
 | Manufactory        | 8     | 4   | Ninguno | Ninguno             | 1d4 damage | Action          |
 
-| Wealth 4 Asset         | Coste | HP  | Magic   | Attack             | Counter     | Qualities |
+| Wealth 4 Asset         | Coste | HP  | Magia   | Attack             | Counter     | Qualities |
 | ---------------------- | ----- | --- | ------- | ------------------ | ----------- | --------- |
 | Healers                | 12    | 8   | Ninguno | Ninguno            | Ninguno     | Action    |
 | Monopoly               | 8     | 12  | Ninguno | W v. W/1d6 damage  | 1d6 damage  | Action    |
 | Occult Countermeasures | 10    | 8   | Low     | W v. C/2d10 damage | 1d10 damage | Special   |
 | Usurers                | 12    | 8   | Ninguno | W v. W/1d10 damage | Ninguno     | Action    |
 
-| Wealth 5 Asset      | Coste | HP  | Magic   | Attack            | Counter | Qualities      |
+| Wealth 5 Asset      | Coste | HP  | Magia   | Attack            | Counter | Qualities      |
 | ------------------- | ----- | --- | ------- | ----------------- | ------- | -------------- |
 | Mad Genius          | 6     | 2   | Ninguno | W v. C/1d6 damage | Ninguno | Action         |
 | Smuggling Fleet     | 12    | 6   | Ninguno | W v. F/2d6 damage | Ninguno | Subtle, Action |
 | Supply Interruption | 10    | 8   | Ninguno | C v. W/1d6 damage | Ninguno | Subtle, Action |
 
-| Wealth 6 Asset      | Coste | HP  | Magic   | Attack            | Counter    | Qualities      |
+| Wealth 6 Asset      | Coste | HP  | Magia   | Attack            | Counter    | Qualities      |
 | ------------------- | ----- | --- | ------- | ----------------- | ---------- | -------------- |
 | Economic Disruption | 25    | 10  | Ninguno | W v. W/2d6 damage | Ninguno    | Subtle, Action |
 | Merchant Prince     | 20    | 10  | Ninguno | W v. W/2d8 damage | 1d8 damage | Action         |
-| Trade Company       | 15    | 10  | Ninguno | W v. W/2d6 damage | 1d6 damage | Action         |
+| Comercio Company    | 15    | 10  | Ninguno | W v. W/2d6 damage | 1d6 damage | Action         |
 
-| Wealth 7 Asset     | Coste | HP  | Magic   | Attack             | Counter    | Qualities |
+| Wealth 7 Asset     | Coste | HP  | Magia   | Attack             | Counter    | Qualities |
 | ------------------ | ----- | --- | ------- | ------------------ | ---------- | --------- |
 | Ancient Workshop   | 25    | 16  | Media   | Ninguno            | Ninguno    |           |
-| Lead or Silver     | 20    | 10  | Ninguno | W v. W/2d10 damage | 2d8 damage |           |
+| Liderar or Silver  | 20    | 10  | Ninguno | W v. W/2d10 damage | 2d8 damage |           |
 | Transporte Network | 15    | 5   | Ninguno | W v. W/1d12 damage | Ninguno    | Action    |
 
-| Wealth 8 Asset    | Coste | HP  | Magic   | Attack              | Counter     | Qualities |
+| Wealth 8 Asset    | Coste | HP  | Magia   | Attack              | Counter     | Qualities |
 | ----------------- | ----- | --- | ------- | ------------------- | ----------- | --------- |
 | Golden Prosperity | 40    | 30  | Media   | Ninguno             | 2d10 damage |           |
 | Hired Legion      | 30    | 20  | Ninguno | W v F/2d10+4 damage | 2d10 damage | Action    |

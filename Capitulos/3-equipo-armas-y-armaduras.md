@@ -307,33 +307,33 @@ Las hojas arrojadizas son pequeños metales afilados que se pueden llevar escond
 Un ataque desarmado incluye un puñetazo o una patada y añaden la habilidad de Golpear del usuario a la tirada de daño.
 Los ataques mejorados de los juramentados funcionan según sus artes y focos.
 
-| Arma                    | Daño      | Shock   | Atributo | Rango (pies) | Características                       | Coste  | Impedimenta |
-| ----------------------- | --------- | ------- | -------- | ------------ | ------------------------------------- | ------ | ----------- |
-| Alabarda                | 1d10      | 2/CA 15 | Fue      | -            | A Dos Manos, Larga                    | 50 pp  | 2           |
-| Arco corto              | 1d6       | Ninguno | Des      | 50/300       | A Dos Manos, Recarga, Ejecutora       | 20 pp  | 1           |
-| Arco largo              | 1d8       | Ninguno | Des      | 100/600      | A Dos Manos, Recarga, Ejecutora       | 20 pp  | 2           |
-| Ataque desarmado        | 1d2+Skill | Ninguno | Fue/Des  | -            | Menos Letal                           | -      | -           |
-| Ballesta                | 1d10      | Ninguno | Des      | 100/300      | A Dos Manos, Recarga Lenta, Ejecutora | 10 pp  | 1           |
-| Bastón                  | 1d6       | 1/CA 13 | Fue/Des  | -            | A Dos Manos, Menos Letal              | 1 pp   | 1           |
-| Daga                    | 1d4       | 1/CA 15 | Fue/Des  | 30/60        | Sutil, Arrojadiza, Ejecutora          | 3 pp   | 1           |
-| Espada corta            | 1d6       | 2/CA 15 | Fue/Des  | -            |                                       | 10 pp  | 1           |
-| Espada larga            | 1d8       | 2/CA 13 | Fue/Des  | -            |                                       | 100 pp | 1           |
-| Garras                  | 1d6       | 2/CA 13 | Fue/Des  | -            | Sutil                                 | 10 pp  | 1           |
-| Golpe de escudo grande  | 1d6       | 1/CA 13 | Fue      | -            | Menos Letal                           | -      | -           |
-| Golpe de escudo pequeño | 1d4       | Ninguno | Fue/Des  | -            | Menos Letal                           | -      | -           |
-| Hacha de mano           | 1d6       | 1/CA 15 | Fue/Des  | 10/30        | Arrojadiza                            | 10 pp  | 1           |
-| Hacha de guerra         | 1d10      | 3/CA 15 | Fue      | -            | A Dos Manos                           | 50 pp  | 2           |
-| Hoja arrojadiza         | 1d4       | Ninguno | Des      | 30/60        | Sutil, Arrojadiza, Agrupable          | 3 pp   | 1           |
-| Lanza ligera            | 1d6       | 2/CA 13 | Fue/Des  | 30/60        | Arrojadiza                            | 5 pp   | 1           |
-| Lanza pesada            | 1d10      | 2/CA 15 | Fue      | -            | A Dos Manos                           | 10 pp  | 2           |
-| Manodoble               | 1d12      | 2/CA 15 | Fue      | -            | A Dos Manos                           | 250 pp | 2           |
-| Martillo de guerra      | 1d8       | 1/CA 18 | Fue      | -            |                                       | 30 pp  | 1           |
-| Martillo grande         | 1d10      | 2/CA 18 | Fue      | -            | A Dos Manos                           | 50 pp  | 2           |
-| Maza                    | 1d6       | 1/CA 18 | Fue      | -            | Menos Letal                           | 15 pp  | 1           |
-| Porra                   | 1d4       | Ninguno | Fue/Des  | 10/30        | Arrojadiza, Menos Letal               | -      | 1           |
-| Porra grande            | 1d10      | 2/CA 15 | Fue      | -            | A Dos Manos                           | 1 pp   | 2           |
-| Pica                    | 1d8       | 1/CA 18 | Fue      | -            | A Dos Manos, Larga                    | 10 pp  | 2           |
-| Stiletto                | 1d4       | 1/CA 18 | Des      | -            | Sutil, Ejecutora                      | 10 pp  | 1           |
+| Arma                    | Daño          | Shock   | Atributo | Rango (pies) | Características                       | Coste  | Impedimenta |
+| ----------------------- | ------------- | ------- | -------- | ------------ | ------------------------------------- | ------ | ----------- |
+| Alabarda                | 1d10          | 2/CA 15 | Fue      | -            | A Dos Manos, Larga                    | 50 pp  | 2           |
+| Arco corto              | 1d6           | Ninguno | Des      | 50/300       | A Dos Manos, Recarga, Ejecutora       | 20 pp  | 1           |
+| Arco largo              | 1d8           | Ninguno | Des      | 100/600      | A Dos Manos, Recarga, Ejecutora       | 20 pp  | 2           |
+| Ataque desarmado        | 1d2+Habilidad | Ninguno | Fue/Des  | -            | Menos Letal                           | -      | -           |
+| Ballesta                | 1d10          | Ninguno | Des      | 100/300      | A Dos Manos, Recarga Lenta, Ejecutora | 10 pp  | 1           |
+| Bastón                  | 1d6           | 1/CA 13 | Fue/Des  | -            | A Dos Manos, Menos Letal              | 1 pp   | 1           |
+| Daga                    | 1d4           | 1/CA 15 | Fue/Des  | 30/60        | Sutil, Arrojadiza, Ejecutora          | 3 pp   | 1           |
+| Espada corta            | 1d6           | 2/CA 15 | Fue/Des  | -            |                                       | 10 pp  | 1           |
+| Espada larga            | 1d8           | 2/CA 13 | Fue/Des  | -            |                                       | 100 pp | 1           |
+| Garras                  | 1d6           | 2/CA 13 | Fue/Des  | -            | Sutil                                 | 10 pp  | 1           |
+| Golpe de escudo grande  | 1d6           | 1/CA 13 | Fue      | -            | Menos Letal                           | -      | -           |
+| Golpe de escudo pequeño | 1d4           | Ninguno | Fue/Des  | -            | Menos Letal                           | -      | -           |
+| Hacha de mano           | 1d6           | 1/CA 15 | Fue/Des  | 10/30        | Arrojadiza                            | 10 pp  | 1           |
+| Hacha de guerra         | 1d10          | 3/CA 15 | Fue      | -            | A Dos Manos                           | 50 pp  | 2           |
+| Hoja arrojadiza         | 1d4           | Ninguno | Des      | 30/60        | Sutil, Arrojadiza, Agrupable          | 3 pp   | 1           |
+| Lanza ligera            | 1d6           | 2/CA 13 | Fue/Des  | 30/60        | Arrojadiza                            | 5 pp   | 1           |
+| Lanza pesada            | 1d10          | 2/CA 15 | Fue      | -            | A Dos Manos                           | 10 pp  | 2           |
+| Manodoble               | 1d12          | 2/CA 15 | Fue      | -            | A Dos Manos                           | 250 pp | 2           |
+| Martillo de guerra      | 1d8           | 1/CA 18 | Fue      | -            |                                       | 30 pp  | 1           |
+| Martillo grande         | 1d10          | 2/CA 18 | Fue      | -            | A Dos Manos                           | 50 pp  | 2           |
+| Maza                    | 1d6           | 1/CA 18 | Fue      | -            | Menos Letal                           | 15 pp  | 1           |
+| Porra                   | 1d4           | Ninguno | Fue/Des  | 10/30        | Arrojadiza, Menos Letal               | -      | 1           |
+| Porra grande            | 1d10          | 2/CA 15 | Fue      | -            | A Dos Manos                           | 1 pp   | 2           |
+| Pica                    | 1d8           | 1/CA 18 | Fue      | -            | A Dos Manos, Larga                    | 10 pp  | 2           |
+| Stiletto                | 1d4           | 1/CA 18 | Des      | -            | Sutil, Ejecutora                      | 10 pp  | 1           |
 
 ### Características de las Armas
 

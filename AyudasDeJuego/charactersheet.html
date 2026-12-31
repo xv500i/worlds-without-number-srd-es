@@ -124,6 +124,54 @@
         grid-template-rows: auto 1fr;
         grid-gap: 0.5em;
       }
+
+      .arts {
+        display: grid;
+        grid-template-rows: auto auto 1fr;
+        grid-gap: 0.5em;
+      }
+
+      .traditions {
+        display: grid;
+        grid-template-columns: auto auto;
+        grid-gap: 0.5em;
+      }
+
+      .art-table {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-gap: 0.5em;
+      }
+
+      .spells {
+        display: grid;
+        grid-template-rows: auto auto 1fr;
+        grid-gap: 0.5em;
+      }
+
+      .spell-resources {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-gap: 0.5em;
+      }
+
+      .spell-list {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-gap: 0.5em;
+      }
+
+      .spells-left {
+        display: grid;
+        grid-template-rows: auto auto;
+        grid-gap: 0.5em;
+      }
+
+      .spells-right {
+        display: grid;
+        grid-template-rows: auto auto auto;
+        grid-gap: 0.5em;
+      }
     </style>
   </head>
 
@@ -158,10 +206,15 @@
         <div>
           <h2>Atributos</h2>
           <table style="width: 100%">
+            <tr style="font-size: 0.7em">
+              <td></td>
+              <th style="width: 50%">Valor</th>
+              <th style="width: 50%">Modificador</th>
+            </tr>
             <tr>
               <td>FUE</td>
-              <td style="width: 50%"></td>
-              <td style="width: 50%"></td>
+              <td></td>
+              <td></td>
             </tr>
             <tr>
               <td>DES</td>
@@ -651,6 +704,415 @@
                 <label>Letrado</label>
                 <input type="checkbox" />
               </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet">
+      <div class="arts" style="height: 100%">
+        <h2>Artes</h2>
+        <div class="traditions">
+          <div>
+            <table>
+              <tr>
+                <th>Tradición</th>
+                <td style="width: 100%"></td>
+              </tr>
+            </table>
+            <table style="width: 100%">
+              <tr style="font-size: 0.7em">
+                <td></td>
+                <th>Escena</th>
+                <th>Día</th>
+                <th>Infinito</th>
+                <th>Total</th>
+              </tr>
+              <tr>
+                <th>Esfuerzo</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+            </table>
+          </div>
+          <div>
+            <table>
+              <tr>
+                <th>Tradición</th>
+                <td style="width: 100%"></td>
+              </tr>
+            </table>
+            <table style="width: 100%">
+              <tr style="font-size: 0.7em">
+                <td></td>
+                <th>Escena</th>
+                <th>Día</th>
+                <th>Infinito</th>
+                <th>Total</th>
+              </tr>
+              <tr>
+                <th>Esfuerzo</th>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="art-table">
+          <table>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+          </table>
+          <table>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet">
+      <div class="spells" style="height: 100%">
+        <h2>Hechizos</h2>
+        <div class="spell-resources">
+          <table>
+            <tr>
+              <th>Tradición</th>
+              <td style="width: 100%"></td>
+            </tr>
+            <tr>
+              <th>Tradición</th>
+              <td></td>
+            </tr>
+          </table>
+          <table>
+            <tr>
+              <th>Preparados</th>
+              <td style="width: 100%"></td>
+            </tr>
+            <tr>
+              <th>Lanzamientos</th>
+              <td></td>
+            </tr>
+          </table>
+        </div>
+        <div class="spell-list">
+          <div class="spells-left">
+            <div>
+              <h3>Nivel 1</h3>
+              <table style="width: 100%">
+                <tr>
+                  <th>Prep.</th>
+                  <th style="width: 100%">Hechizo</th>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+              </table>
+            </div>
+            <div>
+              <h3>Nivel 2</h3>
+              <table style="width: 100%">
+                <tr>
+                  <th>Prep.</th>
+                  <th style="width: 100%">Hechizo</th>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+              </table>
+            </div>
+          </div>
+          <div class="spells-right">
+            <div>
+              <h3>Nivel 3</h3>
+              <table style="width: 100%">
+                <tr>
+                  <th>Prep.</th>
+                  <th style="width: 100%">Hechizo</th>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+              </table>
+            </div>
+            <div>
+              <h3>Nivel 4</h3>
+              <table style="width: 100%">
+                <tr>
+                  <th>Prep.</th>
+                  <th style="width: 100%">Hechizo</th>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+              </table>
+            </div>
+            <div>
+              <h3>Nivel 5</h3>
+              <table style="width: 100%">
+                <tr>
+                  <th>Prep.</th>
+                  <th style="width: 100%">Hechizo</th>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>&nbsp;</td>
+                  <td></td>
+                </tr>
+              </table>
             </div>
           </div>
         </div>
